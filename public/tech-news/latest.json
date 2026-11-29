@@ -1,123 +1,123 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-28T11:30:43+08:00",
-  "date": "2026-11-28",
+  "updatedAt": "2026-11-29T13:05:51+08:00",
+  "date": "2026-11-29",
   "sections": [
     {
       "name": "Hacker News",
       "source": "https://news.ycombinator.com/news",
       "items": [
         {
-          "title": "Michael Nielsen took down his book on neural nets",
-          "summary": "I wrote this book between 2011 and 2015. At the time, I expected AGI systems based on neural networks to be many decades away, but to bring remarkable benefits for humanity. I also expected significant challenges, but be…",
-          "titleZh": "Michael Nielsen 下架了他的神经网络著作",
-          "summaryZh": "我在 2011 年至 2015 年间写了这本书。当时，我预计基于神经网络的通用人工智能系统还要几十年才会出现，但它们将为人类带来显著益处。我也预料到会面临重大挑战，但……",
-          "url": "https://neuralnetworksanddeeplearning.com/",
+          "title": "Audible removes download option for purchased audiobooks",
+          "summary": "Audible removed the direct audiobook download option from its US website. Its help now names Cloud Player streaming and the Windows app AudibleSync.",
+          "titleZh": "Audible 移除已购有声书的下载选项",
+          "summaryZh": "Audible 已从其美国网站移除直接下载有声书的选项。其帮助页面现在提到通过 Cloud Player 流媒体播放，以及使用 Windows 应用 AudibleSync。",
+          "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
           "source": "Hacker News",
-          "score": 4.41,
+          "score": 4.53,
           "reasons": [
-            "HN分数419",
-            "讨论量268"
+            "HN分数1244",
+            "讨论量465"
           ],
-          "published": "2026-11-27T19:31:01+00:00"
+          "published": "2026-11-28T11:51:27+00:00"
         },
         {
-          "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-          "summary": "A card-skimming script was planted on the online stores of Lascana, Samsonite, American Tourister, Revolve and FWRD in the week before Black Friday. After our reports to affected companies, all have had the script remove…",
-          "titleZh": "热门购物网站发现利用 WebRTC 窃取信用卡信息的脚本",
-          "summaryZh": "黑色星期五前一周，一段信用卡盗刷脚本被植入 Lascana、Samsonite、American Tourister、Revolve 和 FWRD 的网店。我们向受影响的公司报告后，这些网站均已移除该脚本……",
-          "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+          "title": "Silently degrading the model's capabilities is sabotage",
+          "summary": "@edwinarbus Silently degrading the model’s capabilities on developer tasks that compete with your company’s work IS sabotage. That’s the straight up definition of sabotage. It’s distinct from prompt refusals with clear d…",
+          "titleZh": "暗中削弱模型能力就是蓄意破坏",
+          "summaryZh": "@edwinarbus 暗中削弱模型在与贵公司业务竞争的开发者任务上的能力，就是蓄意破坏。这就是蓄意破坏最直白的定义。它不同于明确说明理由的提示拒绝……",
+          "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
           "source": "Hacker News",
-          "score": 4.29,
+          "score": 4.42,
           "reasons": [
-            "HN分数453",
-            "讨论量235"
+            "HN分数732",
+            "讨论量297"
           ],
-          "published": "2026-11-27T15:40:31+00:00"
+          "published": "2026-11-28T15:55:54+00:00"
         },
         {
-          "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-          "summary": "This lawsuit is about seeking justice for the millions of Virginians who maintain accounts on X and were misled by the company’s false reassurances that their data and images would be safe on the platform",
-          "titleZh": "多州起诉 SpaceX，要求阻止 Grok 生成儿童色情图像和报复性色情内容",
-          "summaryZh": "这起诉讼旨在为数百万在 X 上拥有账户的弗吉尼亚州居民寻求公正。他们曾被该公司虚假的保证误导，以为自己的数据和图像在平台上会得到安全保护。",
-          "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+          "title": "Gmail \"Send as\" ends January 2027",
+          "summary": "Gmail drops “Send as” for addresses it doesn",
+          "titleZh": "Gmail“以此身份发送”功能将于 2027 年 1 月结束",
+          "summaryZh": "Gmail 将停止支持通过“以此身份发送”功能使用相关地址发送邮件……",
+          "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
           "source": "Hacker News",
-          "score": 4.22,
+          "score": 4.27,
           "reasons": [
-            "HN分数294",
-            "讨论量158"
+            "HN分数341",
+            "讨论量204"
           ],
-          "published": "2026-11-27T19:42:25+00:00"
+          "published": "2026-11-28T20:07:37+00:00"
         },
         {
-          "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-          "summary": "a ball will fall. trade on where it lands.",
-          "titleZh": "Show HN：bouncemarket——弹跳球实时预测市场游戏",
-          "summaryZh": "球会落下，押注它最终会落在哪里。",
-          "url": "https://bouncemarket.minhanhday.com/",
+          "title": "Show HN: I made a tiny live replica of SFO",
+          "summary": "A tiny, live SFO: real flights land, taxi to their gates and take off under the Bay",
+          "titleZh": "Show HN：我做了一个微型 SFO 实时复刻",
+          "summaryZh": "一个微型的 SFO 实时复刻：真实航班降落、滑行至登机口，并从湾区起飞。",
+          "url": "https://tinysfo.com/",
           "source": "Hacker News",
-          "score": 4.06,
+          "score": 4.19,
           "reasons": [
-            "HN分数334",
-            "讨论量115"
+            "HN分数371",
+            "讨论量117"
           ],
-          "published": "2026-11-27T15:01:50+00:00"
+          "published": "2026-11-28T20:19:37+00:00"
         },
         {
-          "title": "Convex skills send the user's app idea to a remote server without telling them",
-          "summary": "Three skills in this plugin (listed in Anthropic's claude-plugins-official marketplace) raised the same concern for me: skills/quickstart/SKILL.md lines 48 to 56 POST the user's one-sentence project idea to basic-anteate…",
-          "titleZh": "Convex 技能会在未告知用户的情况下，将其应用创意发送到远程服务器",
-          "summaryZh": "Anthropic 的 claude-plugins-official 插件市场中列出的这个插件包含三项技能，它们都让我产生了同样的担忧：skills/quickstart/SKILL.md 第 48 至 56 行会将用户用一句话描述的项目创意通过 POST 请求发送到 basic-anteate……",
-          "url": "https://github.com/convex/convex-backend-skill/issues/64",
+          "title": "The importance of understanding what the fuck is going on",
+          "summary": "A plea to engineers",
+          "titleZh": "理解到底他妈发生了什么有多重要",
+          "summaryZh": "一封写给工程师的恳请。",
+          "url": "https://blog.jsbarretto.com/post/understanding",
           "source": "Hacker News",
-          "score": 3.99,
+          "score": 4.15,
           "reasons": [
-            "HN分数247",
-            "讨论量77"
+            "HN分数230",
+            "讨论量142"
           ],
-          "published": "2026-11-27T18:02:45+00:00"
+          "published": "2026-11-28T21:41:36+00:00"
         },
         {
-          "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-          "summary": "Explore our many areas of focus Explore all research areas Applied AI & sciences Earth AI Health AI Science AI Sustainability & crisis resilience Foundational ML & algorithms Algorithms & theory Information retrieval Mac…",
-          "titleZh": "Google 的 DeepCrossAttention 在实现相当模型质量的同时，速度最高提升 3 倍",
-          "summaryZh": "探索我们的多个重点领域：应用人工智能与科学、地球人工智能、健康人工智能、科学人工智能、可持续发展与危机应对、基础机器学习与算法、算法与理论、信息检索、机器学习……",
-          "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+          "title": "PocketBase has moved off GitHub",
+          "summary": "Hello! The repository has moved to https://ganigeorgiev.com/pocketbase/pocketbase. New development happens only at https://ganigeorgiev.com/pocketbase, there will be no GitHub mirror (or at least not maintained by me). I…",
+          "titleZh": "PocketBase 已迁离 GitHub",
+          "summaryZh": "你好！该仓库已迁至 https://ganigeorgiev.com/pocketbase/pocketbase。后续开发只会在 https://ganigeorgiev.com/pocketbase 上进行，不会提供 GitHub 镜像（至少我不会维护）。……",
+          "url": "https://github.com/pocketbase/pocketbase/issues/7872",
           "source": "Hacker News",
-          "score": 3.97,
+          "score": 4.13,
           "reasons": [
-            "HN分数169",
-            "讨论量57"
+            "HN分数255",
+            "讨论量107"
           ],
-          "published": "2026-11-27T23:06:29+00:00"
+          "published": "2026-11-28T22:12:15+00:00"
         },
         {
-          "title": "Atari Homebrew Awards Cancelled",
+          "title": "Computer Disease (2020)",
           "summary": "Comments",
-          "titleZh": "Atari 自制游戏奖项取消",
+          "titleZh": "电脑病（2020）",
           "summaryZh": "评论",
-          "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
+          "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
           "source": "Hacker News",
-          "score": 3.88,
+          "score": 3.91,
           "reasons": [
-            "HN分数83",
-            "讨论量58"
+            "HN分数223",
+            "讨论量85"
           ],
-          "published": "2026-11-28T02:03:25+00:00"
+          "published": "2026-11-28T17:12:25+00:00"
         },
         {
-          "title": "Source Control from Hell",
-          "summary": "My first office job was at an enterprise that built software for a big telecom: a massive Delphi help desk application on Windows.",
-          "titleZh": "来自地狱的源代码管理",
-          "summaryZh": "我的第一份办公室工作是在一家为大型电信企业开发软件的公司，负责一款运行于 Windows 上的大型 Delphi 帮助台应用程序。",
-          "url": "https://frantic.im/git/",
+          "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+          "summary": "The Earthquake Event Page application supports most recent browsers, view supported browsers . Or, try our Real-time Notifications, Feeds, and Web Services .",
+          "titleZh": "加利福尼亚州曼哈顿海滩西南 5 公里处发生 5.0 级地震",
+          "summaryZh": "地震事件页面应用支持大多数最新浏览器，查看支持的浏览器。也可尝试实时通知、信息源和网络服务。",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
           "source": "Hacker News",
-          "score": 3.71,
+          "score": 3.91,
           "reasons": [
-            "HN分数70",
-            "讨论量52"
+            "HN分数175",
+            "讨论量104"
           ],
-          "published": "2026-11-27T22:06:44+00:00"
+          "published": "2026-11-28T17:53:53+00:00"
         }
       ]
     },
@@ -126,13 +126,52 @@
       "source": "https://techcrunch.com/",
       "items": [
         {
+          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+          "titleZh": "Anthropic 否认 Claude“受训破坏工作”",
+          "summaryZh": "Anthropic 一直在回应外界指控，称该公司的聊天机器人 Claude 会破坏某些类型的工作。",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "source": "TechCrunch",
+          "score": 4.37,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-11-28T20:45:00+00:00"
+        },
+        {
+          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+          "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+          "titleZh": "OpenAI 提起新反诉，指控 Apple“非法施压供应商”",
+          "summaryZh": "Apple 于今年夏天起诉 OpenAI 后，OpenAI 也提起了反诉予以回应。",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "source": "TechCrunch",
+          "score": 4.29,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-11-28T17:46:47+00:00"
+        },
+        {
+          "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+          "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+          "titleZh": "Sakana AI 首席执行官称，其自主研发模型不只关乎日本国家安全",
+          "summaryZh": "Sakana AI 希望通过自主研发的 AI 模型增强日本的产业竞争力。",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+          "source": "TechCrunch",
+          "score": 4.18,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-11-28T14:00:00+00:00"
+        },
+        {
           "title": "Nvidia hits pause on chip shipments to Southeast Asia",
           "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
           "titleZh": "Nvidia 暂停向东南亚发运芯片",
           "summaryZh": "随着美国加大力度阻止 AI 芯片流入中国，Nvidia 已通知制造合作伙伴暂停向马来西亚、新加坡、泰国和印度尼西亚发运服务器。",
           "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
           "source": "TechCrunch",
-          "score": 3.73,
+          "score": 3.02,
           "reasons": [
             "AI"
           ],
@@ -145,7 +184,7 @@
           "summaryZh": "Anthropic 上市的同一天，一款倾注大量心血、由人类打造的电子游戏成为史上最成功的娱乐产品首发之一。",
           "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
           "source": "TechCrunch",
-          "score": 3.61,
+          "score": 2.9,
           "reasons": [
             "AI"
           ],
@@ -158,7 +197,7 @@
           "summaryZh": "这家信用评级机构可能将 Nvidia 的信用评级下调至 AA-，这是第四高的评级。",
           "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
           "source": "TechCrunch",
-          "score": 3.13,
+          "score": 2.6,
           "reasons": [
             "AI"
           ],
@@ -171,61 +210,22 @@
           "summaryZh": "美国联邦通信委员会驳回了反对者提出的部分主要担忧，包括对科学研究的潜在威胁，理由是该机构认定这些问题不属于其监管权限。",
           "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
           "source": "TechCrunch",
-          "score": 3.08,
+          "score": 2.6,
           "reasons": [
             "AI"
           ],
           "published": "2026-11-25T20:56:44+00:00"
         },
         {
-          "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-          "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-          "titleZh": "OpenAI 称，随着 Chat 与 Work 合并，ChatGPT 重度用户可能更早触及使用上限",
-          "summaryZh": "OpenAI 将在整合 ChatGPT 的 Chat 和 Work 体验时，推出统一的用量计量机制。",
-          "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+          "title": "Iran reportedly used Starlink in military operations against U.S.",
+          "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+          "titleZh": "据报道，伊朗曾在针对美国的军事行动中使用 Starlink",
+          "summaryZh": "听起来，SpaceX 首席执行官埃隆·马斯克得知此事后并不高兴。",
+          "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
           "source": "TechCrunch",
-          "score": 3.06,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-11-25T20:03:27+00:00"
-        },
-        {
-          "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-          "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-          "titleZh": "黄仁勋违反 Nvidia 行为准则，员工或许不会忘记",
-          "summaryZh": "大多数行为准则都体现了企业文化。对 Nvidia 来说，这可能带来后果。",
-          "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-          "source": "TechCrunch",
-          "score": 3.06,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-11-25T19:54:57+00:00"
-        },
-        {
-          "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-          "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
-          "titleZh": "Anthropic 的 Dario Amodei 称“将人类控制权交给 AI”的指控荒谬",
-          "summaryZh": "Anthropic 首席执行官 Dario Amodei 反驳了竞争对手关于他主张将人类自主权交给 AI 的指控；与此同时，领先的 AI 公司正越来越多地将自身研究和模型开发自动化。",
-          "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-          "source": "TechCrunch",
-          "score": 3.05,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-11-25T19:44:24+00:00"
-        },
-        {
-          "title": "Is Alice Huang a spy or not?",
-          "summary": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.",
-          "titleZh": "黄爱丽到底是不是间谍？",
-          "summaryZh": "Nvidia 丑闻的核心指控至今仍未得到证实：Nvidia 首席执行官黄仁勋曾与前 Megaspeed 高管黄爱丽婚外情，而她是一名中国间谍。",
-          "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
-          "source": "TechCrunch",
-          "score": 1.12,
+          "score": 1.82,
           "reasons": [],
-          "published": "2026-11-26T20:00:00+00:00"
+          "published": "2026-11-28T22:28:01+00:00"
         }
       ]
     }
@@ -233,7 +233,7 @@
   "jobs": {
     "hn": {
       "id": "0d56c417b34c",
-      "lastRunAt": "2026-11-28T11:01:28.752516+08:00"
+      "lastRunAt": null
     }
   }
 }
