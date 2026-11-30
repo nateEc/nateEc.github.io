@@ -1,123 +1,124 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-29T13:05:51+08:00",
-  "date": "2026-11-29",
+  "updatedAt": "2026-11-30T11:31:25+08:00",
+  "date": "2026-11-30",
   "sections": [
     {
       "name": "Hacker News",
       "source": "https://news.ycombinator.com/news",
       "items": [
         {
-          "title": "Audible removes download option for purchased audiobooks",
-          "summary": "Audible removed the direct audiobook download option from its US website. Its help now names Cloud Player streaming and the Windows app AudibleSync.",
-          "titleZh": "Audible 移除已购有声书的下载选项",
-          "summaryZh": "Audible 已从其美国网站移除直接下载有声书的选项。其帮助页面现在提到通过 Cloud Player 流媒体播放，以及使用 Windows 应用 AudibleSync。",
-          "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+          "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+          "summary": "Abstract page for arXiv paper 2611.33896: Looped Models are Fast Multi-Token Predictors",
+          "titleZh": "研究人员在不改变输出的情况下，将 AI 文本生成速度提升至 7.5 倍",
+          "summaryZh": "arXiv 论文 2611.33896 摘要页：循环模型是快速的多令牌预测器",
+          "url": "https://arxiv.org/abs/2611.33896",
           "source": "Hacker News",
-          "score": 4.53,
+          "score": 5.65,
           "reasons": [
-            "HN分数1244",
-            "讨论量465"
+            "AI",
+            "HN分数28",
+            "讨论量3"
           ],
-          "published": "2026-11-28T11:51:27+00:00"
+          "published": "2026-11-30T01:08:47+00:00"
         },
         {
-          "title": "Silently degrading the model's capabilities is sabotage",
-          "summary": "@edwinarbus Silently degrading the model’s capabilities on developer tasks that compete with your company’s work IS sabotage. That’s the straight up definition of sabotage. It’s distinct from prompt refusals with clear d…",
-          "titleZh": "暗中削弱模型能力就是蓄意破坏",
-          "summaryZh": "@edwinarbus 暗中削弱模型在与贵公司业务竞争的开发者任务上的能力，就是蓄意破坏。这就是蓄意破坏最直白的定义。它不同于明确说明理由的提示拒绝……",
-          "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+          "title": "Why I can't sell you a €1 email inbox",
+          "summary": "I built a €1, fully European email inbox for small publishers. NIS2 treats email like a phone network, so selling it would mean registering in 25 EU countries.",
+          "titleZh": "为什么我无法以 1 欧元的价格卖给你一个邮箱",
+          "summaryZh": "我为小型出版商打造了一个 1 欧元、完全位于欧洲的邮箱。NIS2 将电子邮件视同电话网络，因此要销售这项服务，就必须在欧盟 25 个国家注册。",
+          "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
           "source": "Hacker News",
-          "score": 4.42,
+          "score": 4.55,
           "reasons": [
-            "HN分数732",
-            "讨论量297"
+            "HN分数702",
+            "讨论量327"
           ],
-          "published": "2026-11-28T15:55:54+00:00"
+          "published": "2026-11-29T18:35:02+00:00"
         },
         {
-          "title": "Gmail \"Send as\" ends January 2027",
-          "summary": "Gmail drops “Send as” for addresses it doesn",
-          "titleZh": "Gmail“以此身份发送”功能将于 2027 年 1 月结束",
-          "summaryZh": "Gmail 将停止支持通过“以此身份发送”功能使用相关地址发送邮件……",
-          "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+          "title": "Banned from Google?",
+          "summary": "Choose whether you have been banned or are planning ahead, then replace Gmail, Google sign-in, Photos, Drive, passwords, and other Google dependencies with clear migration steps.",
+          "titleZh": "被 Google 封禁了？",
+          "summaryZh": "选择你是已经被封禁，还是在未雨绸缪；然后按照清晰的迁移步骤，替换 Gmail、Google 登录、Google 相册、云端硬盘、密码管理及其他对 Google 服务的依赖。",
+          "url": "https://bannedfromgoogle.com/",
           "source": "Hacker News",
-          "score": 4.27,
+          "score": 4.33,
           "reasons": [
-            "HN分数341",
-            "讨论量204"
+            "HN分数333",
+            "讨论量152"
           ],
-          "published": "2026-11-28T20:07:37+00:00"
+          "published": "2026-11-29T23:02:27+00:00"
         },
         {
-          "title": "Show HN: I made a tiny live replica of SFO",
-          "summary": "A tiny, live SFO: real flights land, taxi to their gates and take off under the Bay",
-          "titleZh": "Show HN：我做了一个微型 SFO 实时复刻",
-          "summaryZh": "一个微型的 SFO 实时复刻：真实航班降落、滑行至登机口，并从湾区起飞。",
-          "url": "https://tinysfo.com/",
+          "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+          "summary": "Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop - convened…",
+          "titleZh": "Anthropic 在理论密码分析方面取得重大突破",
+          "summaryZh": "Anthropic 在理论密码分析方面取得重大突破。相关成果于不到两周前的 11 月 17 日，在一场名为 Lattice Frontier Workshop 的闭门邀请活动上公布；该活动由……召集。",
+          "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
           "source": "Hacker News",
-          "score": 4.19,
+          "score": 4.29,
           "reasons": [
-            "HN分数371",
-            "讨论量117"
+            "HN分数287",
+            "讨论量223"
           ],
-          "published": "2026-11-28T20:19:37+00:00"
+          "published": "2026-11-29T19:54:02+00:00"
         },
         {
-          "title": "The importance of understanding what the fuck is going on",
-          "summary": "A plea to engineers",
-          "titleZh": "理解到底他妈发生了什么有多重要",
-          "summaryZh": "一封写给工程师的恳请。",
-          "url": "https://blog.jsbarretto.com/post/understanding",
+          "title": "Claude and I found a dwarf planet candidate",
+          "summary": "It's the ~50th largest known object in our entire solar system.",
+          "titleZh": "Claude 和我发现了一颗矮行星候选天体",
+          "summaryZh": "它是整个太阳系已知天体中，体积排名约第 50 的天体。",
+          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
           "source": "Hacker News",
-          "score": 4.15,
+          "score": 4.11,
           "reasons": [
-            "HN分数230",
-            "讨论量142"
+            "HN分数193",
+            "讨论量89"
           ],
-          "published": "2026-11-28T21:41:36+00:00"
+          "published": "2026-11-29T23:39:37+00:00"
         },
         {
-          "title": "PocketBase has moved off GitHub",
-          "summary": "Hello! The repository has moved to https://ganigeorgiev.com/pocketbase/pocketbase. New development happens only at https://ganigeorgiev.com/pocketbase, there will be no GitHub mirror (or at least not maintained by me). I…",
-          "titleZh": "PocketBase 已迁离 GitHub",
-          "summaryZh": "你好！该仓库已迁至 https://ganigeorgiev.com/pocketbase/pocketbase。后续开发只会在 https://ganigeorgiev.com/pocketbase 上进行，不会提供 GitHub 镜像（至少我不会维护）。……",
-          "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+          "title": "If you want failover to work well, use it often",
+          "summary": "Exercise failover during normal changes to expose stale dependencies, capacity gaps, and operational surprises before an emergency demands it.",
+          "titleZh": "想让故障切换顺畅运行，就要经常演练",
+          "summaryZh": "在日常变更期间演练故障切换，及时发现过时的依赖项、容量缺口和运维中的意外，避免等到紧急情况发生时才措手不及。",
+          "url": "https://bencane.com/posts/2026-11-25-failover-often/",
           "source": "Hacker News",
-          "score": 4.13,
+          "score": 4.04,
           "reasons": [
-            "HN分数255",
-            "讨论量107"
+            "HN分数321",
+            "讨论量83"
           ],
-          "published": "2026-11-28T22:12:15+00:00"
+          "published": "2026-11-29T17:02:54+00:00"
         },
         {
-          "title": "Computer Disease (2020)",
-          "summary": "Comments",
-          "titleZh": "电脑病（2020）",
-          "summaryZh": "评论",
-          "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+          "title": "Microplastics in household dust",
+          "summary": "Donate now securely via betterplace.org Navigation --- Offers --- News Events Experts Pictures Social Media --- My idw --- Login Register --- About idw --- About us Membership Membership directory Quality assurance idw A…",
+          "titleZh": "家庭灰尘中的微塑料",
+          "summaryZh": "可通过 betterplace.org 安全捐款。导航——服务——新闻、活动、专家、图片、社交媒体——我的 idw——登录、注册——关于 idw——关于我们、会员、会员名录、质量保障、idw……",
+          "url": "https://idw-online.de/en/news881452",
           "source": "Hacker News",
-          "score": 3.91,
+          "score": 4.02,
           "reasons": [
-            "HN分数223",
-            "讨论量85"
+            "HN分数155",
+            "讨论量166"
           ],
-          "published": "2026-11-28T17:12:25+00:00"
+          "published": "2026-11-29T17:48:42+00:00"
         },
         {
-          "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-          "summary": "The Earthquake Event Page application supports most recent browsers, view supported browsers . Or, try our Real-time Notifications, Feeds, and Web Services .",
-          "titleZh": "加利福尼亚州曼哈顿海滩西南 5 公里处发生 5.0 级地震",
-          "summaryZh": "地震事件页面应用支持大多数最新浏览器，查看支持的浏览器。也可尝试实时通知、信息源和网络服务。",
-          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+          "title": "Nearly 2B credentials exposed in a publicly accessible database",
+          "summary": "Nearly 2 billion credentials, including passwords, session tokens, cookies, and email logins, were exposed in an unsecured database discovered by researcher Jeremiah Fowler.",
+          "titleZh": "近 20 亿条账户凭证暴露在可公开访问的数据库中",
+          "summaryZh": "近 20 亿条账户凭证，包括密码、会话令牌、Cookie 和邮箱登录信息，暴露在一个未设防的数据库中。该数据库由研究人员 Jeremiah Fowler 发现。",
+          "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
           "source": "Hacker News",
-          "score": 3.91,
+          "score": 3.97,
           "reasons": [
-            "HN分数175",
-            "讨论量104"
+            "HN分数204",
+            "讨论量100"
           ],
-          "published": "2026-11-28T17:53:53+00:00"
+          "published": "2026-11-29T17:26:09+00:00"
         }
       ]
     },
@@ -126,106 +127,104 @@
       "source": "https://techcrunch.com/",
       "items": [
         {
+          "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+          "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+          "titleZh": "从智能隐形眼镜到智能绷带，科技正越来越贴近人体",
+          "summaryZh": "两家初创公司正探索可穿戴技术的下一个前沿，将电子设备直接贴合在人眼和皮肤上。",
+          "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+          "source": "TechCrunch",
+          "score": 4.44,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-11-29T21:54:57+00:00"
+        },
+        {
+          "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+          "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+          "titleZh": "无论你如何使用 AI，都别用它偷偷录下约会对象",
+          "summaryZh": "一名对优化追求恋爱过程痴迷不已的对冲基金经理，竟偷偷录下了自己的约会对象。",
+          "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+          "source": "TechCrunch",
+          "score": 4.43,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-11-29T21:29:31+00:00"
+        },
+        {
+          "title": "Is the newsletter business slowing down?",
+          "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+          "titleZh": "新闻简报业务是否正在放缓？",
+          "summaryZh": "Substack 和 Beehiiv 等平台正应对收件箱竞争加剧、行业日趋成熟以及 AI 带来的挑战。",
+          "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+          "source": "TechCrunch",
+          "score": 4.4,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-11-29T20:20:12+00:00"
+        },
+        {
+          "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+          "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+          "titleZh": "TechCrunch Mobility：Uber 和 Nuro 进军 Waymo 的地盘",
+          "summaryZh": "欢迎回到 TechCrunch Mobility——这里聚焦交通运输的未来，如今也越来越关注 AI 在其中扮演的角色。",
+          "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+          "source": "TechCrunch",
+          "score": 4.31,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-11-29T17:06:00+00:00"
+        },
+        {
+          "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+          "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+          "titleZh": "印度公司 Rocket——Lovable 和 Replit 的竞争对手——即将关停",
+          "summaryZh": "Rocket 获得了 Accel 和 Salesforce Ventures 的投资支持。该公司称，投资者取消原定融资后，资金仅够维持数月。",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "source": "TechCrunch",
+          "score": 4.27,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-11-29T15:36:00+00:00"
+        },
+        {
           "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
           "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
           "titleZh": "Anthropic 否认 Claude“受训破坏工作”",
           "summaryZh": "Anthropic 一直在回应外界指控，称该公司的聊天机器人 Claude 会破坏某些类型的工作。",
           "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
           "source": "TechCrunch",
-          "score": 4.37,
+          "score": 3.75,
           "reasons": [
             "AI"
           ],
           "published": "2026-11-28T20:45:00+00:00"
         },
         {
-          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-          "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-          "titleZh": "OpenAI 提起新反诉，指控 Apple“非法施压供应商”",
-          "summaryZh": "Apple 于今年夏天起诉 OpenAI 后，OpenAI 也提起了反诉予以回应。",
-          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+          "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+          "titleZh": "印度 Astrobase 融资 7500 万美元，计划打造 SpaceX 式可重复使用火箭",
+          "summaryZh": "这家总部位于班加罗尔的初创公司计划在 2029 年首次进行轨道发射，其火箭发动机采用与 SpaceX 猛禽发动机相同的燃烧循环。",
+          "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
           "source": "TechCrunch",
-          "score": 4.29,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-11-28T17:46:47+00:00"
-        },
-        {
-          "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-          "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-          "titleZh": "Sakana AI 首席执行官称，其自主研发模型不只关乎日本国家安全",
-          "summaryZh": "Sakana AI 希望通过自主研发的 AI 模型增强日本的产业竞争力。",
-          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-          "source": "TechCrunch",
-          "score": 4.18,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-11-28T14:00:00+00:00"
-        },
-        {
-          "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-          "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-          "titleZh": "Nvidia 暂停向东南亚发运芯片",
-          "summaryZh": "随着美国加大力度阻止 AI 芯片流入中国，Nvidia 已通知制造合作伙伴暂停向马来西亚、新加坡、泰国和印度尼西亚发运服务器。",
-          "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-          "source": "TechCrunch",
-          "score": 3.02,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-11-26T20:03:54+00:00"
-        },
-        {
-          "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-          "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-          "titleZh": "《侠盗猎车手 VI》证明效率并非美德",
-          "summaryZh": "Anthropic 上市的同一天，一款倾注大量心血、由人类打造的电子游戏成为史上最成功的娱乐产品首发之一。",
-          "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-          "source": "TechCrunch",
-          "score": 2.9,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-11-26T16:00:00+00:00"
-        },
-        {
-          "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-          "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-          "titleZh": "标普考虑因治理和“关键人物”风险下调 Nvidia 信用评级",
-          "summaryZh": "这家信用评级机构可能将 Nvidia 的信用评级下调至 AA-，这是第四高的评级。",
-          "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-          "source": "TechCrunch",
-          "score": 2.6,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-11-25T22:44:32+00:00"
-        },
-        {
-          "title": "FCC approves SpaceX plan to put AI data centers in space",
-          "summary": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.",
-          "titleZh": "美国联邦通信委员会批准 SpaceX 将 AI 数据中心送入太空的计划",
-          "summaryZh": "美国联邦通信委员会驳回了反对者提出的部分主要担忧，包括对科学研究的潜在威胁，理由是该机构认定这些问题不属于其监管权限。",
-          "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-          "source": "TechCrunch",
-          "score": 2.6,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-11-25T20:56:44+00:00"
-        },
-        {
-          "title": "Iran reportedly used Starlink in military operations against U.S.",
-          "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-          "titleZh": "据报道，伊朗曾在针对美国的军事行动中使用 Starlink",
-          "summaryZh": "听起来，SpaceX 首席执行官埃隆·马斯克得知此事后并不高兴。",
-          "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-          "source": "TechCrunch",
-          "score": 1.82,
+          "score": 1.9,
           "reasons": [],
-          "published": "2026-11-28T22:28:01+00:00"
+          "published": "2026-11-30T00:00:00+00:00"
+        },
+        {
+          "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+          "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+          "titleZh": "SpaceX 否认 Starlink 曾被伊朗军方用于对美军事行动",
+          "summaryZh": "看来 SpaceX 首席执行官埃隆·马斯克得知此事后并不高兴。",
+          "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+          "source": "TechCrunch",
+          "score": 1.78,
+          "reasons": [],
+          "published": "2026-11-29T19:46:59+00:00"
         }
       ]
     }
@@ -233,7 +232,7 @@
   "jobs": {
     "hn": {
       "id": "0d56c417b34c",
-      "lastRunAt": null
+      "lastRunAt": "2026-11-30T11:02:03.286521+08:00"
     }
   }
 }
