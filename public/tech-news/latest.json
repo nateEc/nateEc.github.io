@@ -1,124 +1,124 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-30T11:31:25+08:00",
-  "date": "2026-11-30",
+  "updatedAt": "2026-12-01T11:30:51+08:00",
+  "date": "2026-12-01",
   "sections": [
     {
       "name": "Hacker News",
       "source": "https://news.ycombinator.com/news",
       "items": [
         {
-          "title": "Researchers make AI text generation up to 7.5x faster without changing output",
-          "summary": "Abstract page for arXiv paper 2611.33896: Looped Models are Fast Multi-Token Predictors",
-          "titleZh": "研究人员在不改变输出的情况下，将 AI 文本生成速度提升至 7.5 倍",
-          "summaryZh": "arXiv 论文 2611.33896 摘要页：循环模型是快速的多令牌预测器",
-          "url": "https://arxiv.org/abs/2611.33896",
+          "title": "CrowdGPT – A Collaboratively Trained AI",
+          "summary": "View roadmap × C CrowdGPT home install about status leaderboard submit beta contact English Français Deutsch Español Türkçe 简体中文 source C CrowdGPT home install about status leaderboard submit beta contact Source on GitHu…",
+          "titleZh": "CrowdGPT——协作训练的 AI",
+          "summaryZh": "查看路线图、首页、安装、关于、状态、排行榜、提交测试申请、联系方式；支持英语、法语、德语、西班牙语、土耳其语和简体中文。源代码托管于 GitHub。",
+          "url": "https://www.crowdgpt.net/",
           "source": "Hacker News",
-          "score": 5.65,
+          "score": 6.82,
           "reasons": [
             "AI",
-            "HN分数28",
-            "讨论量3"
+            "HN分数339",
+            "讨论量129"
           ],
-          "published": "2026-11-30T01:08:47+00:00"
+          "published": "2026-11-30T19:48:01+00:00"
         },
         {
-          "title": "Why I can't sell you a €1 email inbox",
-          "summary": "I built a €1, fully European email inbox for small publishers. NIS2 treats email like a phone network, so selling it would mean registering in 25 EU countries.",
-          "titleZh": "为什么我无法以 1 欧元的价格卖给你一个邮箱",
-          "summaryZh": "我为小型出版商打造了一个 1 欧元、完全位于欧洲的邮箱。NIS2 将电子邮件视同电话网络，因此要销售这项服务，就必须在欧盟 25 个国家注册。",
-          "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+          "title": "Cryptanalytic result from Anthropic: paper title leaked",
+          "summary": "\"Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings\"",
+          "titleZh": "Anthropic 的密码分析结果：论文标题泄露",
+          "summaryZh": "《小秩幂二分圆环上整数格与模格的准多项式量子算法》",
+          "url": "https://twitter.com/justalexoki/status/2127397764250456277",
           "source": "Hacker News",
-          "score": 4.55,
+          "score": 4.56,
           "reasons": [
-            "HN分数702",
-            "讨论量327"
+            "HN分数531",
+            "讨论量720"
           ],
-          "published": "2026-11-29T18:35:02+00:00"
+          "published": "2026-11-30T15:41:36+00:00"
         },
         {
-          "title": "Banned from Google?",
-          "summary": "Choose whether you have been banned or are planning ahead, then replace Gmail, Google sign-in, Photos, Drive, passwords, and other Google dependencies with clear migration steps.",
-          "titleZh": "被 Google 封禁了？",
-          "summaryZh": "选择你是已经被封禁，还是在未雨绸缪；然后按照清晰的迁移步骤，替换 Gmail、Google 登录、Google 相册、云端硬盘、密码管理及其他对 Google 服务的依赖。",
-          "url": "https://bannedfromgoogle.com/",
+          "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+          "summary": "Contribute to QuixiAI/nvdriver development by creating an account on GitHub.",
+          "titleZh": "Nvdriver 是一款面向 Nvidia GPU 的简洁、开源 Rust Linux 内核驱动",
+          "summaryZh": "在 GitHub 创建账户，为 QuixiAI/nvdriver 的开发贡献代码。",
+          "url": "https://github.com/QuixiAI/nvdriver",
           "source": "Hacker News",
-          "score": 4.33,
+          "score": 4.46,
           "reasons": [
-            "HN分数333",
-            "讨论量152"
+            "HN分数821",
+            "讨论量415"
           ],
-          "published": "2026-11-29T23:02:27+00:00"
+          "published": "2026-11-30T12:24:47+00:00"
         },
         {
-          "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-          "summary": "Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop - convened…",
-          "titleZh": "Anthropic 在理论密码分析方面取得重大突破",
-          "summaryZh": "Anthropic 在理论密码分析方面取得重大突破。相关成果于不到两周前的 11 月 17 日，在一场名为 Lattice Frontier Workshop 的闭门邀请活动上公布；该活动由……召集。",
-          "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+          "title": "We Must Pace the Frontier, Part 2",
+          "summary": "Dario Amodei is the CEO of Anthropic, a public benefit corporation dedicated to building AI systems that are steerable, interpretable and safe.",
+          "titleZh": "我们必须为前沿发展设定节奏，第二部分",
+          "summaryZh": "Dario Amodei 是 Anthropic 的首席执行官。Anthropic 是一家公益公司，致力于构建可引导、可解释且安全的 AI 系统。",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
           "source": "Hacker News",
-          "score": 4.29,
+          "score": 4.45,
           "reasons": [
-            "HN分数287",
-            "讨论量223"
+            "HN分数391",
+            "讨论量821"
           ],
-          "published": "2026-11-29T19:54:02+00:00"
+          "published": "2026-11-30T13:35:52+00:00"
         },
         {
-          "title": "Claude and I found a dwarf planet candidate",
-          "summary": "It's the ~50th largest known object in our entire solar system.",
-          "titleZh": "Claude 和我发现了一颗矮行星候选天体",
-          "summaryZh": "它是整个太阳系已知天体中，体积排名约第 50 的天体。",
-          "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+          "summary": "A statement by the Cryptography Incident Review Group on Anthropic’s findings on lattice cryptography.",
+          "titleZh": "关于 Anthropic 格密码学研究结果的初步评估（CIRG）",
+          "summaryZh": "密码学事件审查小组就 Anthropic 关于格密码学的研究结果发表声明。",
+          "url": "https://cirg.org/statements/1/?dedupe",
           "source": "Hacker News",
-          "score": 4.11,
+          "score": 4.44,
           "reasons": [
-            "HN分数193",
-            "讨论量89"
+            "HN分数367",
+            "讨论量236"
           ],
-          "published": "2026-11-29T23:39:37+00:00"
+          "published": "2026-11-30T22:55:32+00:00"
         },
         {
-          "title": "If you want failover to work well, use it often",
-          "summary": "Exercise failover during normal changes to expose stale dependencies, capacity gaps, and operational surprises before an emergency demands it.",
-          "titleZh": "想让故障切换顺畅运行，就要经常演练",
-          "summaryZh": "在日常变更期间演练故障切换，及时发现过时的依赖项、容量缺口和运维中的意外，避免等到紧急情况发生时才措手不及。",
-          "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+          "title": "Best Buy will officially sell physical media in stores again",
+          "summary": "When Best Buy phased out DVD and Blu-ray sales at the start of 2024, it seemed like the end of an era for physical media collectors. Nearly three years later, the continued demand for physical copies of movies and TV sho…",
+          "titleZh": "Best Buy 将正式在门店重新销售实体影音制品",
+          "summaryZh": "Best Buy 于 2024 年初停止销售 DVD 和蓝光光盘时，实体影音收藏者似乎迎来了一个时代的终结。近三年后，消费者对电影和电视节目实体版本的持续需求……",
+          "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
           "source": "Hacker News",
-          "score": 4.04,
+          "score": 4.23,
           "reasons": [
-            "HN分数321",
-            "讨论量83"
+            "HN分数223",
+            "讨论量148"
           ],
-          "published": "2026-11-29T17:02:54+00:00"
+          "published": "2026-11-30T22:58:26+00:00"
         },
         {
-          "title": "Microplastics in household dust",
-          "summary": "Donate now securely via betterplace.org Navigation --- Offers --- News Events Experts Pictures Social Media --- My idw --- Login Register --- About idw --- About us Membership Membership directory Quality assurance idw A…",
-          "titleZh": "家庭灰尘中的微塑料",
-          "summaryZh": "可通过 betterplace.org 安全捐款。导航——服务——新闻、活动、专家、图片、社交媒体——我的 idw——登录、注册——关于 idw——关于我们、会员、会员名录、质量保障、idw……",
-          "url": "https://idw-online.de/en/news881452",
+          "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+          "summary": "An LLM writes the program that builds most of a language model",
+          "titleZh": "我构建了一个 LLM，其初始权重由 Gemini 4 编写成代码",
+          "summaryZh": "一个 LLM 编写程序，用于构建语言模型的大部分内容。",
+          "url": "https://weights-as-code.pages.dev/",
           "source": "Hacker News",
-          "score": 4.02,
+          "score": 4.17,
           "reasons": [
-            "HN分数155",
-            "讨论量166"
+            "HN分数490",
+            "讨论量164"
           ],
-          "published": "2026-11-29T17:48:42+00:00"
+          "published": "2026-11-30T13:00:19+00:00"
         },
         {
-          "title": "Nearly 2B credentials exposed in a publicly accessible database",
-          "summary": "Nearly 2 billion credentials, including passwords, session tokens, cookies, and email logins, were exposed in an unsecured database discovered by researcher Jeremiah Fowler.",
-          "titleZh": "近 20 亿条账户凭证暴露在可公开访问的数据库中",
-          "summaryZh": "近 20 亿条账户凭证，包括密码、会话令牌、Cookie 和邮箱登录信息，暴露在一个未设防的数据库中。该数据库由研究人员 Jeremiah Fowler 发现。",
-          "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+          "title": "People must remain in control of the future",
+          "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+          "titleZh": "未来必须由人类掌控",
+          "summaryZh": "OpenAI 提出一套共同 AI 安全标准的起点，以帮助确保随着 AI 能力增强，人类仍能掌控局面。",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
           "source": "Hacker News",
-          "score": 3.97,
+          "score": 4.16,
           "reasons": [
-            "HN分数204",
-            "讨论量100"
+            "HN分数169",
+            "讨论量262"
           ],
-          "published": "2026-11-29T17:26:09+00:00"
+          "published": "2026-11-30T18:49:06+00:00"
         }
       ]
     },
@@ -127,104 +127,106 @@
       "source": "https://techcrunch.com/",
       "items": [
         {
-          "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-          "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-          "titleZh": "从智能隐形眼镜到智能绷带，科技正越来越贴近人体",
-          "summaryZh": "两家初创公司正探索可穿戴技术的下一个前沿，将电子设备直接贴合在人眼和皮肤上。",
-          "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-          "source": "TechCrunch",
-          "score": 4.44,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-11-29T21:54:57+00:00"
-        },
-        {
-          "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-          "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-          "titleZh": "无论你如何使用 AI，都别用它偷偷录下约会对象",
-          "summaryZh": "一名对优化追求恋爱过程痴迷不已的对冲基金经理，竟偷偷录下了自己的约会对象。",
-          "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+          "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+          "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+          "titleZh": "OpenAI 呼应 Anthropic 控制 AI 发展节奏的呼吁，但未谈具体细节",
+          "summaryZh": "Anthropic 的 Dario Amodei 提议通过法律为 AI 发展设定节奏数小时后，OpenAI 的 Sam Altman 和 Greg Brockman 呼吁限制超级智能，却没有提出政府应发挥的作用或执行机制。",
+          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
           "source": "TechCrunch",
           "score": 4.43,
           "reasons": [
             "AI"
           ],
-          "published": "2026-11-29T21:29:31+00:00"
+          "published": "2026-11-30T21:17:40+00:00"
         },
         {
-          "title": "Is the newsletter business slowing down?",
-          "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
-          "titleZh": "新闻简报业务是否正在放缓？",
-          "summaryZh": "Substack 和 Beehiiv 等平台正应对收件箱竞争加剧、行业日趋成熟以及 AI 带来的挑战。",
-          "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+          "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+          "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+          "titleZh": "OpenAI 最新模型破解一桩历史谜案，也为未来敲响警钟",
+          "summaryZh": "OpenAI 最新模型找出了 1808 年一本匿名速写本背后那位鲜为人知的法国贵族。",
+          "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
           "source": "TechCrunch",
           "score": 4.4,
           "reasons": [
             "AI"
           ],
-          "published": "2026-11-29T20:20:12+00:00"
+          "published": "2026-11-30T20:09:28+00:00"
         },
         {
-          "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
-          "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-          "titleZh": "TechCrunch Mobility：Uber 和 Nuro 进军 Waymo 的地盘",
-          "summaryZh": "欢迎回到 TechCrunch Mobility——这里聚焦交通运输的未来，如今也越来越关注 AI 在其中扮演的角色。",
-          "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+          "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
+          "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
+          "titleZh": "英国称养老金部门遭遇的网络攻击“由 AI 助力”",
+          "summaryZh": "英国首相 Andy Burnham 告诉议员，针对英国福利部门的黑客攻击是“一起严重事件”。",
+          "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+          "source": "TechCrunch",
+          "score": 4.32,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-11-30T17:28:24+00:00"
+        },
+        {
+          "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+          "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+          "titleZh": "AI 驱动的新化学发现指向“异星科学”",
+          "summaryZh": "Google 与 Molecule.one 利用 AI 发现了一种具有商业价值的化学反应，展现出自动化实验室颠覆药物发现、材料科学等领域的潜力。",
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
           "source": "TechCrunch",
           "score": 4.31,
           "reasons": [
             "AI"
           ],
-          "published": "2026-11-29T17:06:00+00:00"
+          "published": "2026-11-30T17:00:00+00:00"
         },
         {
-          "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-          "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-          "titleZh": "印度公司 Rocket——Lovable 和 Replit 的竞争对手——即将关停",
-          "summaryZh": "Rocket 获得了 Accel 和 Salesforce Ventures 的投资支持。该公司称，投资者取消原定融资后，资金仅够维持数月。",
-          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "title": "Google backtracks on controversial AI training policy",
+          "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+          "titleZh": "Google 撤回备受争议的 AI 训练政策",
+          "summaryZh": "此番逆转发生在消费者权益倡导者提出批评，以及一家律师事务所调查 Google 的 AI 训练做法之后。",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
           "source": "TechCrunch",
-          "score": 4.27,
+          "score": 4.3,
           "reasons": [
             "AI"
           ],
-          "published": "2026-11-29T15:36:00+00:00"
+          "published": "2026-11-30T16:44:41+00:00"
         },
         {
-          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-          "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-          "titleZh": "Anthropic 否认 Claude“受训破坏工作”",
-          "summaryZh": "Anthropic 一直在回应外界指控，称该公司的聊天机器人 Claude 会破坏某些类型的工作。",
-          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+          "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+          "titleZh": "Nvidia 通过新聘人员和追踪要求收紧芯片管控",
+          "summaryZh": "该公司表示：“我们期待与国会和政府合作，打击走私和违规转运。”",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
           "source": "TechCrunch",
-          "score": 3.75,
+          "score": 4.29,
           "reasons": [
             "AI"
           ],
-          "published": "2026-11-28T20:45:00+00:00"
+          "published": "2026-11-30T16:15:45+00:00"
         },
         {
-          "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
-          "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
-          "titleZh": "印度 Astrobase 融资 7500 万美元，计划打造 SpaceX 式可重复使用火箭",
-          "summaryZh": "这家总部位于班加罗尔的初创公司计划在 2029 年首次进行轨道发射，其火箭发动机采用与 SpaceX 猛禽发动机相同的燃烧循环。",
-          "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+          "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+          "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+          "titleZh": "Amodei 呼吁立法放缓前沿发展之际，Anthropic 推迟下一款 AI 模型",
+          "summaryZh": "Anthropic 将下一款模型的预训练推迟了六周，但批评者称，该公司的游说行动和泄露的法案草案却呈现出另一番景象。",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
           "source": "TechCrunch",
-          "score": 1.9,
-          "reasons": [],
-          "published": "2026-11-30T00:00:00+00:00"
+          "score": 4.28,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-11-30T15:59:45+00:00"
         },
         {
-          "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
-          "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-          "titleZh": "SpaceX 否认 Starlink 曾被伊朗军方用于对美军事行动",
-          "summaryZh": "看来 SpaceX 首席执行官埃隆·马斯克得知此事后并不高兴。",
-          "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+          "title": "Allstate’s tech outage enters second week as some systems come back online",
+          "summary": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
+          "titleZh": "Allstate 技术故障进入第二周，部分系统已恢复上线",
+          "summaryZh": "由于这家保险公司尚未公开说明故障原因，员工转而在 Reddit 上寻求技术支持。",
+          "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
           "source": "TechCrunch",
-          "score": 1.78,
+          "score": 1.89,
           "reasons": [],
-          "published": "2026-11-29T19:46:59+00:00"
+          "published": "2026-11-30T23:27:25+00:00"
         }
       ]
     }
@@ -232,7 +234,7 @@
   "jobs": {
     "hn": {
       "id": "0d56c417b34c",
-      "lastRunAt": "2026-11-30T11:02:03.286521+08:00"
+      "lastRunAt": "2026-12-01T11:02:42.015927+08:00"
     }
   }
 }
