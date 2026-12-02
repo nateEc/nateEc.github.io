@@ -1,124 +1,123 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-01T11:30:51+08:00",
-  "date": "2026-12-01",
+  "updatedAt": "2026-12-02T11:30:57+08:00",
+  "date": "2026-12-02",
   "sections": [
     {
       "name": "Hacker News",
       "source": "https://news.ycombinator.com/news",
       "items": [
         {
-          "title": "CrowdGPT – A Collaboratively Trained AI",
-          "summary": "View roadmap × C CrowdGPT home install about status leaderboard submit beta contact English Français Deutsch Español Türkçe 简体中文 source C CrowdGPT home install about status leaderboard submit beta contact Source on GitHu…",
-          "titleZh": "CrowdGPT——协作训练的 AI",
-          "summaryZh": "查看路线图、首页、安装、关于、状态、排行榜、提交测试申请、联系方式；支持英语、法语、德语、西班牙语、土耳其语和简体中文。源代码托管于 GitHub。",
-          "url": "https://www.crowdgpt.net/",
+          "title": "Warren Buffett has died",
+          "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
+          "titleZh": "沃伦·巴菲特去世",
+          "summaryZh": "和蔼可亲的商业巨擘、慈善家沃伦·巴菲特，曾是全球最富有、最受尊敬的投资者之一。",
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
           "source": "Hacker News",
-          "score": 6.82,
+          "score": 4.9,
           "reasons": [
-            "AI",
-            "HN分数339",
-            "讨论量129"
+            "HN分数1252",
+            "讨论量492"
           ],
-          "published": "2026-11-30T19:48:01+00:00"
+          "published": "2026-12-01T23:04:12+00:00"
         },
         {
-          "title": "Cryptanalytic result from Anthropic: paper title leaked",
-          "summary": "\"Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings\"",
-          "titleZh": "Anthropic 的密码分析结果：论文标题泄露",
-          "summaryZh": "《小秩幂二分圆环上整数格与模格的准多项式量子算法》",
-          "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+          "summary": "A fast, cost-effective frontier open-weights model for software engineering and agentic workflows.",
+          "titleZh": "Amazon Ergo：快速、经济高效的开放权重模型",
+          "summaryZh": "一款快速、经济高效的前沿开放权重模型，适用于软件工程和智能体工作流。",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
           "source": "Hacker News",
-          "score": 4.56,
+          "score": 4.71,
           "reasons": [
-            "HN分数531",
-            "讨论量720"
+            "HN分数1102",
+            "讨论量448"
           ],
-          "published": "2026-11-30T15:41:36+00:00"
+          "published": "2026-12-01T17:52:30+00:00"
         },
         {
-          "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-          "summary": "Contribute to QuixiAI/nvdriver development by creating an account on GitHub.",
-          "titleZh": "Nvdriver 是一款面向 Nvidia GPU 的简洁、开源 Rust Linux 内核驱动",
-          "summaryZh": "在 GitHub 创建账户，为 QuixiAI/nvdriver 的开发贡献代码。",
-          "url": "https://github.com/QuixiAI/nvdriver",
+          "title": "Cryptopocalypse",
+          "summary": "The irresponsible rumor mongering about AI companies cracking encryption.",
+          "titleZh": "加密末日",
+          "summaryZh": "关于人工智能公司破解加密技术的轻率谣言传播。",
+          "url": "https://www.argmin.net/p/cryptopocalypse",
           "source": "Hacker News",
-          "score": 4.46,
+          "score": 4.36,
           "reasons": [
-            "HN分数821",
-            "讨论量415"
+            "HN分数510",
+            "讨论量285"
           ],
-          "published": "2026-11-30T12:24:47+00:00"
+          "published": "2026-12-01T15:37:49+00:00"
         },
         {
-          "title": "We Must Pace the Frontier, Part 2",
-          "summary": "Dario Amodei is the CEO of Anthropic, a public benefit corporation dedicated to building AI systems that are steerable, interpretable and safe.",
-          "titleZh": "我们必须为前沿发展设定节奏，第二部分",
-          "summaryZh": "Dario Amodei 是 Anthropic 的首席执行官。Anthropic 是一家公益公司，致力于构建可引导、可解释且安全的 AI 系统。",
-          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "title": "Ty 1.0: Fast Python type checker and language server",
+          "summary": "ty, Astral's Python type checker and language server, is now stable and ready for production use.",
+          "titleZh": "Ty 1.0：快速的 Python 类型检查器和语言服务器",
+          "summaryZh": "Astral 的 Python 类型检查器和语言服务器 ty 现已稳定，可用于生产环境。",
+          "url": "https://astral.sh/blog/ty-1.0",
           "source": "Hacker News",
-          "score": 4.45,
+          "score": 4.2,
           "reasons": [
-            "HN分数391",
-            "讨论量821"
+            "HN分数481",
+            "讨论量116"
           ],
-          "published": "2026-11-30T13:35:52+00:00"
+          "published": "2026-12-01T16:55:20+00:00"
         },
         {
-          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
-          "summary": "A statement by the Cryptography Incident Review Group on Anthropic’s findings on lattice cryptography.",
-          "titleZh": "关于 Anthropic 格密码学研究结果的初步评估（CIRG）",
-          "summaryZh": "密码学事件审查小组就 Anthropic 关于格密码学的研究结果发表声明。",
-          "url": "https://cirg.org/statements/1/?dedupe",
-          "source": "Hacker News",
-          "score": 4.44,
-          "reasons": [
-            "HN分数367",
-            "讨论量236"
-          ],
-          "published": "2026-11-30T22:55:32+00:00"
-        },
-        {
-          "title": "Best Buy will officially sell physical media in stores again",
-          "summary": "When Best Buy phased out DVD and Blu-ray sales at the start of 2024, it seemed like the end of an era for physical media collectors. Nearly three years later, the continued demand for physical copies of movies and TV sho…",
-          "titleZh": "Best Buy 将正式在门店重新销售实体影音制品",
-          "summaryZh": "Best Buy 于 2024 年初停止销售 DVD 和蓝光光盘时，实体影音收藏者似乎迎来了一个时代的终结。近三年后，消费者对电影和电视节目实体版本的持续需求……",
-          "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
-          "source": "Hacker News",
-          "score": 4.23,
-          "reasons": [
-            "HN分数223",
-            "讨论量148"
-          ],
-          "published": "2026-11-30T22:58:26+00:00"
-        },
-        {
-          "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-          "summary": "An LLM writes the program that builds most of a language model",
-          "titleZh": "我构建了一个 LLM，其初始权重由 Gemini 4 编写成代码",
-          "summaryZh": "一个 LLM 编写程序，用于构建语言模型的大部分内容。",
-          "url": "https://weights-as-code.pages.dev/",
-          "source": "Hacker News",
-          "score": 4.17,
-          "reasons": [
-            "HN分数490",
-            "讨论量164"
-          ],
-          "published": "2026-11-30T13:00:19+00:00"
-        },
-        {
-          "title": "People must remain in control of the future",
-          "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-          "titleZh": "未来必须由人类掌控",
-          "summaryZh": "OpenAI 提出一套共同 AI 安全标准的起点，以帮助确保随着 AI 能力增强，人类仍能掌控局面。",
-          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+          "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+          "summary": "Across 30 days of coding-agent traffic, Claude lost 15.2% of its bill to 5 to 30 minute pauses. GPT lost 0.8%.",
+          "titleZh": "Claude 5 分钟提示缓存与 GPT 30 分钟缓存：暂停的代价",
+          "summaryZh": "在 30 天的编程智能体流量中，Claude 因 5 至 30 分钟的暂停损失了 15.2% 的账单金额，GPT 则损失了 0.8%。",
+          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
           "source": "Hacker News",
           "score": 4.16,
           "reasons": [
-            "HN分数169",
-            "讨论量262"
+            "HN分数346",
+            "讨论量153"
           ],
-          "published": "2026-11-30T18:49:06+00:00"
+          "published": "2026-12-01T16:27:59+00:00"
+        },
+        {
+          "title": "ATProto's private data protocol is now in beta",
+          "summary": "The biggest expansion of the AT Protocol since inception is now ready for a new generation of apps.",
+          "titleZh": "ATProto 的私有数据协议现已开启测试",
+          "summaryZh": "自 AT Protocol 创立以来最大的一次扩展，如今已准备好服务新一代应用。",
+          "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+          "source": "Hacker News",
+          "score": 4.1,
+          "reasons": [
+            "HN分数256",
+            "讨论量114"
+          ],
+          "published": "2026-12-01T19:07:37+00:00"
+        },
+        {
+          "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+          "summary": "The risk of death from flights, jobs, sports and surgery, from the Shinkansen to Russian roulette, in micromorts. Every number is sourced, and the data is open.",
+          "titleZh": "微死亡风险：可视化日常活动中的死亡概率",
+          "summaryZh": "用微死亡单位衡量乘飞机、工作、运动和手术的死亡风险，从乘坐新干线到玩俄罗斯轮盘。每个数字都有来源，数据也开放。",
+          "url": "https://hugo0.com/micromorts",
+          "source": "Hacker News",
+          "score": 4.1,
+          "reasons": [
+            "HN分数317",
+            "讨论量169"
+          ],
+          "published": "2026-12-01T14:13:59+00:00"
+        },
+        {
+          "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+          "summary": "Researchers from UC San Diego and McGill University have identified new microbial signatures for inflammatory bowel disease; thousands of video gamers helped them do it.",
+          "titleZh": "研究人员借助玩家发现与炎症性肠病相关的细菌",
+          "summaryZh": "加州大学圣迭戈分校和麦吉尔大学的研究人员发现了炎症性肠病的新型微生物特征，数千名电子游戏玩家协助完成了这项研究。",
+          "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+          "source": "Hacker News",
+          "score": 3.85,
+          "reasons": [
+            "HN分数166",
+            "讨论量43"
+          ],
+          "published": "2026-12-01T20:39:45+00:00"
         }
       ]
     },
@@ -127,106 +126,108 @@
       "source": "https://techcrunch.com/",
       "items": [
         {
-          "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-          "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-          "titleZh": "OpenAI 呼应 Anthropic 控制 AI 发展节奏的呼吁，但未谈具体细节",
-          "summaryZh": "Anthropic 的 Dario Amodei 提议通过法律为 AI 发展设定节奏数小时后，OpenAI 的 Sam Altman 和 Greg Brockman 呼吁限制超级智能，却没有提出政府应发挥的作用或执行机制。",
-          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+          "title": "The unfolding Jensen Huang scandal: a timeline",
+          "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+          "titleZh": "黄仁勋风波持续发酵：事件时间线",
+          "summaryZh": "我们更新了这份时间线，梳理英伟达联合创始人兼首席执行官黄仁勋辞职并复职以来发生的事情。",
+          "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+          "source": "TechCrunch",
+          "score": 4.5,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-01T23:45:58+00:00"
+        },
+        {
+          "title": "You can now use Claude by talking to your Apple Watch",
+          "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+          "titleZh": "现在可以通过对 Apple Watch 说话来使用 Claude",
+          "summaryZh": "全新的 Claude Apple Watch 专属应用，让用户可以通过简单的语音指令与聊天机器人互动。",
+          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+          "source": "TechCrunch",
+          "score": 4.49,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-01T23:25:16+00:00"
+        },
+        {
+          "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+          "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+          "titleZh": "SpaceX 计划每年向太空发射价值 190 亿美元的芯片",
+          "summaryZh": "SpaceX 和英伟达公布了埃隆·马斯克未来的 Starmind 星座所采用的芯片配置。",
+          "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
           "source": "TechCrunch",
           "score": 4.43,
           "reasons": [
             "AI"
           ],
-          "published": "2026-11-30T21:17:40+00:00"
+          "published": "2026-12-01T21:31:12+00:00"
         },
         {
-          "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-          "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-          "titleZh": "OpenAI 最新模型破解一桩历史谜案，也为未来敲响警钟",
-          "summaryZh": "OpenAI 最新模型找出了 1808 年一本匿名速写本背后那位鲜为人知的法国贵族。",
-          "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+          "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidd…",
+          "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+          "titleZh": "曾估值超 10 亿美元、如今破产的 Character.AI 或将以 1000 万美元向匿名竞标者出售用户数据",
+          "summaryZh": "42 个州的总检察长正试图阻止 Character.AI 的数据出售交易，理由是买方没有义务遵守该聊天机器人的隐私政策。",
+          "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+          "source": "TechCrunch",
+          "score": 4.43,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-01T21:21:29+00:00"
+        },
+        {
+          "title": "There’s a lot of open-source robotics data all of a sudden",
+          "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+          "titleZh": "开源机器人数据突然大幅增加",
+          "summaryZh": "在 Hugging Face 半年度《开源现状》报告中，一项数据格外引人注目：分享机器人数据的人数大幅增长。",
+          "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+          "source": "TechCrunch",
+          "score": 4.42,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-01T20:50:04+00:00"
+        },
+        {
+          "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+          "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+          "titleZh": "SpaceX 想规避主要污染源的空气污染法规，为 Starmind 数据中心供电",
+          "summaryZh": "SpaceX 将购买逾 1.3 万个 Bloom 燃料电池为 Starmind 供电，但空气污染法规可能会阻碍这一计划。",
+          "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
           "source": "TechCrunch",
           "score": 4.4,
           "reasons": [
             "AI"
           ],
-          "published": "2026-11-30T20:09:28+00:00"
+          "published": "2026-12-01T20:16:23+00:00"
         },
         {
-          "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
-          "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
-          "titleZh": "英国称养老金部门遭遇的网络攻击“由 AI 助力”",
-          "summaryZh": "英国首相 Andy Burnham 告诉议员，针对英国福利部门的黑客攻击是“一起严重事件”。",
-          "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+          "title": "Meta’s Muse Charm is officially on sale",
+          "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+          "titleZh": "Meta 的 Muse Charm 正式开售",
+          "summaryZh": "这家社交媒体巨头推出的新款 AI 可穿戴设备系列现已上市，也是今年价格较高的圣诞袜填充礼物之一。",
+          "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
           "source": "TechCrunch",
-          "score": 4.32,
+          "score": 4.4,
           "reasons": [
             "AI"
           ],
-          "published": "2026-11-30T17:28:24+00:00"
+          "published": "2026-12-01T20:11:18+00:00"
         },
         {
-          "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-          "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-          "titleZh": "AI 驱动的新化学发现指向“异星科学”",
-          "summaryZh": "Google 与 Molecule.one 利用 AI 发现了一种具有商业价值的化学反应，展现出自动化实验室颠覆药物发现、材料科学等领域的潜力。",
-          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "title": "AI data startup Eon raises $250M at $7B valuation",
+          "summary": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
+          "titleZh": "AI 数据初创公司 Eon 融资 2.5 亿美元，估值达 70 亿美元",
+          "summaryZh": "Eon 的估值达到 70 亿美元，而一年前其估值为 40 亿美元。",
+          "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
           "source": "TechCrunch",
-          "score": 4.31,
+          "score": 4.38,
           "reasons": [
             "AI"
           ],
-          "published": "2026-11-30T17:00:00+00:00"
-        },
-        {
-          "title": "Google backtracks on controversial AI training policy",
-          "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-          "titleZh": "Google 撤回备受争议的 AI 训练政策",
-          "summaryZh": "此番逆转发生在消费者权益倡导者提出批评，以及一家律师事务所调查 Google 的 AI 训练做法之后。",
-          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-          "source": "TechCrunch",
-          "score": 4.3,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-11-30T16:44:41+00:00"
-        },
-        {
-          "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-          "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
-          "titleZh": "Nvidia 通过新聘人员和追踪要求收紧芯片管控",
-          "summaryZh": "该公司表示：“我们期待与国会和政府合作，打击走私和违规转运。”",
-          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-          "source": "TechCrunch",
-          "score": 4.29,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-11-30T16:15:45+00:00"
-        },
-        {
-          "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-          "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-          "titleZh": "Amodei 呼吁立法放缓前沿发展之际，Anthropic 推迟下一款 AI 模型",
-          "summaryZh": "Anthropic 将下一款模型的预训练推迟了六周，但批评者称，该公司的游说行动和泄露的法案草案却呈现出另一番景象。",
-          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-          "source": "TechCrunch",
-          "score": 4.28,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-11-30T15:59:45+00:00"
-        },
-        {
-          "title": "Allstate’s tech outage enters second week as some systems come back online",
-          "summary": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
-          "titleZh": "Allstate 技术故障进入第二周，部分系统已恢复上线",
-          "summaryZh": "由于这家保险公司尚未公开说明故障原因，员工转而在 Reddit 上寻求技术支持。",
-          "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
-          "source": "TechCrunch",
-          "score": 1.89,
-          "reasons": [],
-          "published": "2026-11-30T23:27:25+00:00"
+          "published": "2026-12-01T19:38:52+00:00"
         }
       ]
     }
@@ -234,7 +235,7 @@
   "jobs": {
     "hn": {
       "id": "0d56c417b34c",
-      "lastRunAt": "2026-12-01T11:02:42.015927+08:00"
+      "lastRunAt": "2026-12-02T11:01:47.910981+08:00"
     }
   }
 }
