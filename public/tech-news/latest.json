@@ -1,125 +1,124 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-03T11:31:11+08:00",
-  "date": "2026-12-03",
+  "updatedAt": "2026-12-04T11:30:43+08:00",
+  "date": "2026-12-04",
   "sections": [
     {
       "name": "Hacker News",
       "source": "https://news.ycombinator.com/news",
       "items": [
         {
-          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-          "summary": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth Jason A. Donenfeld jason at zx2c4.com Wed Dec 2 21:05:49 UTC 2026 Previous message (by thread): [PATCH net v4] wireguard: drain per-peer queues w…",
-          "titleZh": "后量子 WireGuard、WireGuard v2、持续涌现的 AI 新发现，等等",
-          "summaryZh": "后量子 WireGuard、WireGuard v2、持续涌现的 AI 新发现，等等。Jason A. Donenfeld（jason at zx2c4.com），2026 年 12 月 2 日星期三 21:05:49 UTC。上一条相关消息：[PATCH net v4] wireguard：清空每个对等端的队列……",
-          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+          "title": "I quit big tech to build with AI",
+          "summary": "I Quit My Big Tech Job to Build with AI. Here's What I Learned.",
+          "titleZh": "我离开大科技公司，投身 AI 创业",
+          "summaryZh": "我辞去了大科技公司的工作，开始用 AI 创业。以下是我的收获。",
+          "url": "https://drawsolve.com/blog/building-with-ai",
           "source": "Hacker News",
-          "score": 6.97,
+          "score": 6.79,
           "reasons": [
             "AI",
-            "HN分数527",
-            "讨论量129"
+            "HN分数183",
+            "讨论量120"
           ],
-          "published": "2026-12-02T21:26:00+00:00"
+          "published": "2026-12-04T00:55:48+00:00"
         },
         {
-          "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-          "summary": "An update on the policies and guidelines set in place for GameMaker in the future of AI-Assisted programming.",
-          "titleZh": "GameMaker 采用 Godot 的 AI 政策，希望实现一致性",
-          "summaryZh": "介绍 GameMaker 为应对 AI 辅助编程的未来而制定的政策和指南。",
-          "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+          "title": "How far behind are open-weight models?",
+          "summary": "A comparison of open-weight and proprietary LLMs from 2024 to 2026, measuring in days how long it took open-weight models to reach earlier frontier scores.",
+          "titleZh": "开放权重模型落后了多少？",
+          "summaryZh": "比较 2024 至 2026 年的开放权重与专有大语言模型，并以天数衡量开放权重模型追上此前前沿模型成绩所需的时间。",
+          "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
           "source": "Hacker News",
-          "score": 6.66,
+          "score": 4.49,
           "reasons": [
-            "AI",
-            "HN分数208",
-            "讨论量218"
+            "HN分数555",
+            "讨论量452"
           ],
-          "published": "2026-12-02T14:48:05+00:00"
+          "published": "2026-12-03T16:22:57+00:00"
         },
         {
-          "title": "NSA advises immediate transition to post-quantum cryptography",
+          "title": "Prelude 9B open European model",
+          "summary": "We're proud to announce Prelude 9B, the first official model from the OpenEuroLLM consortium.",
+          "titleZh": "Prelude 9B：欧洲开放模型",
+          "summaryZh": "我们很自豪地宣布推出 Prelude 9B，这是 OpenEuroLLM 联盟的首个官方模型。",
+          "url": "https://openeurollm.eu/blog/prelude-announcement",
+          "source": "Hacker News",
+          "score": 4.47,
+          "reasons": [
+            "HN分数829",
+            "讨论量208"
+          ],
+          "published": "2026-12-03T17:32:51+00:00"
+        },
+        {
+          "title": "Rex is now available to everyone",
+          "summary": "We",
+          "titleZh": "Rex 现已向所有人开放",
+          "summaryZh": "我们",
+          "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+          "source": "Hacker News",
+          "score": 4.46,
+          "reasons": [
+            "HN分数704",
+            "讨论量244"
+          ],
+          "published": "2026-12-03T17:20:53+00:00"
+        },
+        {
+          "title": "Cloudflare will be fully post-quantum in 2027",
+          "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quant…",
+          "titleZh": "Cloudflare 将于 2027 年全面实现后量子安全",
+          "summaryZh": "近十年来，Cloudflare 一直致力于推动业界采用后量子密码学。如今，AI 加速的研究让转向后量子技术变得更加迫切，因此我们提前了全面实现后量子安全的期限……",
+          "url": "https://blog.cloudflare.com/project-quantum-leap/",
+          "source": "Hacker News",
+          "score": 4.45,
+          "reasons": [
+            "HN分数778",
+            "讨论量411"
+          ],
+          "published": "2026-12-03T12:26:38+00:00"
+        },
+        {
+          "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
           "summary": "Comments",
-          "titleZh": "NSA 建议立即转向后量子密码学",
+          "titleZh": "黄仁勋在参议院委员会听证会上态度强硬",
           "summaryZh": "评论",
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
           "source": "Hacker News",
-          "score": 4.9,
+          "score": 4.27,
           "reasons": [
-            "HN分数1723",
-            "讨论量891"
-          ],
-          "published": "2026-12-02T15:52:27+00:00"
-        },
-        {
-          "title": "Anthropic and OpenAI should release their secret internal models",
-          "summary": "Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!",
-          "titleZh": "Anthropic 和 OpenAI 应发布其秘密内部模型",
-          "summaryZh": "Amodei 先生，如果你追求透明度，如果你希望 Anthropic 和 OpenAI 控制发展节奏，如果你追求对齐，就请来到这扇门前。Amodei 先生，打开这扇门！Amodei 先生，拆掉这堵墙！",
-          "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-          "source": "Hacker News",
-          "score": 4.59,
-          "reasons": [
-            "HN分数586",
-            "讨论量380"
-          ],
-          "published": "2026-12-02T20:28:54+00:00"
-        },
-        {
-          "title": "Nvidia partners with SpaceX to launch datacenters into space",
-          "summary": "It is going to be difficult for anyone in the greater Washington DC area this week to escape Nvidia’ ...",
-          "titleZh": "Nvidia 与 SpaceX 合作，将数据中心送入太空",
-          "summaryZh": "本周，大华盛顿特区地区恐怕很难有人能避开 Nvidia……",
-          "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-          "source": "Hacker News",
-          "score": 4.52,
-          "reasons": [
-            "HN分数346",
-            "讨论量1025"
-          ],
-          "published": "2026-12-02T15:41:51+00:00"
-        },
-        {
-          "title": "What to Make of the NSA Advisory",
-          "summary": "Reading between the lines of today's NSA advisory, that implies 256-bit elliptic curves are likely broken or significantly weaker than we thought.",
-          "titleZh": "如何解读 NSA 的安全建议",
-          "summaryZh": "仔细解读 NSA 今天发布的安全建议，可以推断出 256 位椭圆曲线可能已被破解，或其安全性显著低于我们此前的预期。",
-          "url": "https://words.filippo.io/nsa-advisory/",
-          "source": "Hacker News",
-          "score": 4.43,
-          "reasons": [
-            "HN分数623",
-            "讨论量190"
-          ],
-          "published": "2026-12-02T19:24:41+00:00"
-        },
-        {
-          "title": "The end of freelance web development",
-          "summary": "I've been freelancing for 17 years, but I think I'm about to shut down my web development business.",
-          "titleZh": "自由职业网页开发的终结",
-          "summaryZh": "我做自由职业已经 17 年了，但我想自己可能快要关掉网页开发业务了。",
-          "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-          "source": "Hacker News",
-          "score": 4.41,
-          "reasons": [
-            "HN分数389",
+            "HN分数127",
             "讨论量362"
           ],
-          "published": "2026-12-02T18:00:41+00:00"
+          "published": "2026-12-03T23:09:47+00:00"
         },
         {
-          "title": "After a year of tinkering, my factory is finally running smoothly",
-          "summary": "I've been working with software factories every day since I launched Gas Town on January 1st. It was arguably the first software factory in the world. I'm on my sixth factory now, having burned down the previous five. I'…",
-          "titleZh": "折腾了一年后，我的工厂终于运转顺畅",
-          "summaryZh": "自 1 月 1 日推出 Gas Town 以来，我每天都在使用软件工厂。可以说，它是世界上第一个软件工厂。现在我已经运营到第六家工厂，之前五家都已关闭。我……",
-          "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+          "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+          "summary": "macOS 27.3 introduces a new flow for granting what was formerly known as Accessibility permission.",
+          "titleZh": "macOS 27.3：新的“辅助功能”权限警告",
+          "summaryZh": "macOS 27.3 引入了新的授权流程，用于授予此前称为“辅助功能”的权限。",
+          "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
           "source": "Hacker News",
-          "score": 4.04,
+          "score": 4.24,
           "reasons": [
-            "HN分数104",
-            "讨论量178"
+            "HN分数235",
+            "讨论量172"
           ],
-          "published": "2026-12-02T21:52:43+00:00"
+          "published": "2026-12-03T21:41:18+00:00"
+        },
+        {
+          "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+          "summary": "Contribute to MiniMax-AI/MiniMax-M4 development by creating an account on GitHub.",
+          "titleZh": "MiniMax-M4：开放权重、原生多模态的混合专家模型",
+          "summaryZh": "在 GitHub 创建账号，即可参与 MiniMax-AI/MiniMax-M4 的开发。",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+          "source": "Hacker News",
+          "score": 4.2,
+          "reasons": [
+            "HN分数435",
+            "讨论量149"
+          ],
+          "published": "2026-12-03T15:52:34+00:00"
         }
       ]
     },
@@ -128,100 +127,102 @@
       "source": "https://techcrunch.com/",
       "items": [
         {
-          "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-          "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-          "titleZh": "与 SpaceX 达成新协议后，OpenAI 撤回切断 Cursor 服务的决定",
-          "summaryZh": "尽管这两家公司领导人的关系长期以来一波三折，OpenAI 最终决定不再抛弃 Cursor。",
-          "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+          "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+          "titleZh": "英伟达 CEO 黄仁勋在参议院的公信力遭质疑",
+          "summaryZh": "两党参议员都质疑英伟达 CEO 黄仁勋的可信度，追问芯片走私到中国、他与特朗普的关系，以及他与前 Megaspeed 高管的婚外情。",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
           "source": "TechCrunch",
-          "score": 4.56,
+          "score": 4.52,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-03T02:10:36+00:00"
+          "published": "2026-12-04T00:35:52+00:00"
         },
         {
-          "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
-          "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
-          "titleZh": "AI 法律初创公司 Manifest 收购精品律师事务所，或掀起更大规模的行业整合潮",
-          "summaryZh": "AI 已大举进入法律行业。如今，AI 律所 Manifest——该公司于 4 月完成 A 轮融资——收购了一家成立 14 年、根基稳固的纽约律所。",
-          "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+          "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+          "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+          "titleZh": "沃伦称黄仁勋对国会撒谎，应当受到起诉",
+          "summaryZh": "参议院银行委员会的民主党首席成员表示，她将与同僚讨论是否把黄仁勋移交司法部，以考虑对其提起刑事诉讼。",
+          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
           "source": "TechCrunch",
-          "score": 4.55,
+          "score": 4.51,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-03T01:44:59+00:00"
+          "published": "2026-12-04T00:14:12+00:00"
         },
         {
-          "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe…",
-          "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-          "titleZh": "Bernie Sanders 宣布 AI 构成“国家紧急状态”，呼吁国会“防止人类遭遇灾难……",
-          "summaryZh": "这位参议员发出警告之际，AI 正成为国会山关注的焦点，Nvidia 首席执行官 Jensen Huang 正在接受多位议员的质询。",
-          "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+          "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+          "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+          "titleZh": "氛围编程初创公司借助广告寻求增长，但垃圾信息风险隐现",
+          "summaryZh": "谷歌投资的 Emergent 和硅谷初创公司 Replit 正将 Google Ads 整合进其 AI 编程平台，帮助用户吸引客户。",
+          "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
           "source": "TechCrunch",
-          "score": 4.41,
+          "score": 4.46,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-02T20:46:53+00:00"
+          "published": "2026-12-03T22:22:38+00:00"
         },
         {
-          "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-          "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-          "titleZh": "Perplexity 抓到一名试图窃取令牌的自主 AI 黑客",
-          "summaryZh": "针对 Perplexity 的网络攻击使用了一个名为 Cairn 的开源工具框架，其运作方式类似广泛使用的 Artex 黑客工具。",
-          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+          "title": "The most important indicator in AI hasn’t turned red yet",
+          "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+          "titleZh": "AI 领域最重要的指标尚未亮起红灯",
+          "summaryZh": "备受关注的 GPU 租赁价格保持稳定，算力市场正评估英伟达的现状。",
+          "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
           "source": "TechCrunch",
-          "score": 4.38,
+          "score": 4.39,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-02T19:29:16+00:00"
+          "published": "2026-12-03T19:59:55+00:00"
         },
         {
-          "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
-          "summary": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the…",
-          "titleZh": "Apple 的 iPhone Duo 上市之路仍不顺，零售门店面临屏幕短缺",
-          "summaryZh": "iPhone Duo 的上市过程并非一帆风顺，据报，针对屏幕破裂手机的替换零件短缺又带来新的波折。不过，Duo 销量依然强劲，市场热度持续上升……",
-          "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+          "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+          "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+          "titleZh": "英伟达 CEO 黄仁勋将芯片走私归咎于供应链“漏洞”",
+          "summaryZh": "英伟达 CEO 黄仁勋周四在参议院听证会上作证称，如果客户转售芯片，公司就无法可靠地追踪这些芯片。",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+          "source": "TechCrunch",
+          "score": 4.39,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-03T19:52:11+00:00"
+        },
+        {
+          "title": "T. Rowe Price raises $880M for late-stage startups",
+          "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+          "titleZh": "T. Rowe Price 为后期初创公司募资 8.8 亿美元",
+          "summaryZh": "以共同基金闻名的 T. Rowe Price 成立已有 89 年，刚刚募集约 8.8 亿美元，计划投资 Anthropic、Databricks 等大型初创公司，在它们上市前入股。",
+          "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+          "source": "TechCrunch",
+          "score": 1.92,
+          "reasons": [],
+          "published": "2026-12-04T00:38:56+00:00"
+        },
+        {
+          "title": "Inference startup Baseten raises $3B at $30B valuation",
+          "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+          "titleZh": "推理初创公司 Baseten 融资 30 亿美元，估值达 300 亿美元",
+          "summaryZh": "这轮融资距离其上一次大额融资仅六个月，估值也增长了一倍以上。",
+          "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+          "source": "TechCrunch",
+          "score": 1.9,
+          "reasons": [],
+          "published": "2026-12-03T23:49:46+00:00"
+        },
+        {
+          "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+          "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
+          "titleZh": "特朗普支持国会调查英伟达 CEO 黄仁勋",
+          "summaryZh": "特朗普总统表示支持对英伟达展开“强硬、严厉且简明”的调查。深陷争议的英伟达 CEO 黄仁勋一直是特朗普执政期间的重要盟友。",
+          "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
           "source": "TechCrunch",
           "score": 1.87,
           "reasons": [],
-          "published": "2026-12-02T22:44:41+00:00"
-        },
-        {
-          "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
-          "summary": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
-          "titleZh": "Jeff Dean 的新创公司 Discovery Loop 获 12 亿美元巨额种子轮融资",
-          "summaryZh": "这位知名创始人没有透露 Discovery Loop 希望销售哪些产品的细节，但表示团队借助智能体从零搭建了全部基础设施。",
-          "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-          "source": "TechCrunch",
-          "score": 1.84,
-          "reasons": [],
-          "published": "2026-12-02T21:42:03+00:00"
-        },
-        {
-          "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
-          "summary": "Teens can now hail Waymo robotaxis in eight cities total.",
-          "titleZh": "Waymo 将在另外 6 座城市向青少年开放机器人出租车服务",
-          "summaryZh": "如今，青少年可以在总共 8 座城市呼叫 Waymo 机器人出租车。",
-          "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
-          "source": "TechCrunch",
-          "score": 1.84,
-          "reasons": [],
-          "published": "2026-12-02T21:41:32+00:00"
-        },
-        {
-          "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
-          "summary": "Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates.",
-          "titleZh": "有人制作了一个网站，帮你寻找 Spotify Wrapped 音乐知音",
-          "summaryZh": "已有数千名 Spotify 听众使用这款非官方配对工具，寻找与自己音乐品味相投的人。",
-          "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
-          "source": "TechCrunch",
-          "score": 1.82,
-          "reasons": [],
-          "published": "2026-12-02T20:53:33+00:00"
+          "published": "2026-12-03T22:46:02+00:00"
         }
       ]
     }
@@ -229,7 +230,7 @@
   "jobs": {
     "hn": {
       "id": "0d56c417b34c",
-      "lastRunAt": "2026-12-03T11:01:49.250792+08:00"
+      "lastRunAt": "2026-12-04T11:01:20.203787+08:00"
     }
   }
 }
