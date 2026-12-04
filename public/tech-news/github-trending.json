@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T14:30:54+08:00",
-  "date": "2026-12-03",
+  "updatedAt": "2026-12-04T14:30:33+08:00",
+  "date": "2026-12-04",
   "period": "daily",
   "source": "https://github.com/trending?since=daily",
   "repositories": [
@@ -11,9 +11,9 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "starsToday": 1595,
-      "totalStars": 33470,
-      "forks": 3316,
+      "starsToday": 1422,
+      "totalStars": 34727,
+      "forks": 3396,
       "url": "https://github.com/elementalsouls/Claude-BugHunter"
     },
     {
@@ -22,9 +22,9 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89E051",
-      "starsToday": 973,
-      "totalStars": 331647,
-      "forks": 29672,
+      "starsToday": 904,
+      "totalStars": 332417,
+      "forks": 29754,
       "url": "https://github.com/obra/superpowers"
     },
     {
@@ -33,9 +33,9 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
       "languageColor": "#3572A5",
-      "starsToday": 577,
-      "totalStars": 70125,
-      "forks": 6580,
+      "starsToday": 585,
+      "totalStars": 70698,
+      "forks": 6637,
       "url": "https://github.com/HKUDS/CLI-Anything"
     },
     {
@@ -44,9 +44,9 @@
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "starsToday": 557,
-      "totalStars": 74986,
-      "forks": 9932,
+      "starsToday": 513,
+      "totalStars": 75415,
+      "forks": 9999,
       "url": "https://github.com/jingyaogong/minimind"
     },
     {
@@ -55,9 +55,9 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178C6",
-      "starsToday": 232,
-      "totalStars": 21187,
-      "forks": 2514,
+      "starsToday": 290,
+      "totalStars": 21454,
+      "forks": 2549,
       "url": "https://github.com/cursor/plugins"
     },
     {
@@ -66,9 +66,9 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "languageColor": "#3178C6",
-      "starsToday": 839,
-      "totalStars": 215643,
-      "forks": 11496,
+      "starsToday": 966,
+      "totalStars": 216477,
+      "forks": 11560,
       "url": "https://github.com/firecrawl/firecrawl"
     },
     {
@@ -77,9 +77,9 @@
       "description": "The official NGINX Open Source repository.",
       "language": "C",
       "languageColor": "#555555",
-      "starsToday": 132,
-      "totalStars": 34274,
-      "forks": 8691,
+      "starsToday": 119,
+      "totalStars": 34385,
+      "forks": 8704,
       "url": "https://github.com/nginx/nginx"
     },
     {
@@ -88,9 +88,9 @@
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "language": "C++",
       "languageColor": "#F34B7D",
-      "starsToday": 157,
-      "totalStars": 13644,
-      "forks": 4040,
+      "starsToday": 126,
+      "totalStars": 13776,
+      "forks": 4062,
       "url": "https://github.com/openvinotoolkit/openvino"
     },
     {
@@ -99,9 +99,9 @@
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
       "languageColor": "#E34C26",
-      "starsToday": 809,
-      "totalStars": 78083,
-      "forks": 5435,
+      "starsToday": 759,
+      "totalStars": 78743,
+      "forks": 5491,
       "url": "https://github.com/cathrynlavery/diagram-design"
     },
     {
@@ -110,9 +110,9 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "starsToday": 693,
-      "totalStars": 79743,
-      "forks": 7312,
+      "starsToday": 689,
+      "totalStars": 80373,
+      "forks": 7425,
       "url": "https://github.com/mvanhorn/last30days-skill"
     }
   ],
