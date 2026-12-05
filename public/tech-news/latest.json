@@ -1,124 +1,125 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-04T11:30:43+08:00",
-  "date": "2026-12-04",
+  "updatedAt": "2026-12-05T14:33:35+08:00",
+  "date": "2026-12-05",
   "sections": [
     {
       "name": "Hacker News",
       "source": "https://news.ycombinator.com/news",
       "items": [
         {
-          "title": "I quit big tech to build with AI",
-          "summary": "I Quit My Big Tech Job to Build with AI. Here's What I Learned.",
-          "titleZh": "我离开大科技公司，投身 AI 创业",
-          "summaryZh": "我辞去了大科技公司的工作，开始用 AI 创业。以下是我的收获。",
-          "url": "https://drawsolve.com/blog/building-with-ai",
+          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "summary": "The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use”1, namely elliptic curve cryptography (ECC)23. This discovery is separate from the galactic quantum attack4 on…",
+          "titleZh": "人工智能是否重新发现了 NSA 自 2015 年就已知的密码攻击？",
+          "summaryZh": "NSA 宣布了“影响当前部分密码系统安全性的最新发现”¹，具体涉及椭圆曲线密码学（ECC）²³。这项发现与针对……的银河量子攻击⁴无关。",
+          "url": "https://an.dywa.ng/ecc.html",
           "source": "Hacker News",
-          "score": 6.79,
+          "score": 7.16,
           "reasons": [
             "AI",
-            "HN分数183",
-            "讨论量120"
+            "HN分数849",
+            "讨论量587"
           ],
-          "published": "2026-12-04T00:55:48+00:00"
+          "published": "2026-12-04T16:00:11+00:00"
         },
         {
-          "title": "How far behind are open-weight models?",
-          "summary": "A comparison of open-weight and proprietary LLMs from 2024 to 2026, measuring in days how long it took open-weight models to reach earlier frontier scores.",
-          "titleZh": "开放权重模型落后了多少？",
-          "summaryZh": "比较 2024 至 2026 年的开放权重与专有大语言模型，并以天数衡量开放权重模型追上此前前沿模型成绩所需的时间。",
-          "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+          "title": "Intellectual Debt After Generative AI",
+          "summary": "Who bears the cost when people and institutions stop cultivating real expertise?",
+          "titleZh": "生成式人工智能时代的知识债务",
+          "summaryZh": "当个人和机构不再培养真正的专业能力，代价由谁承担？",
+          "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
           "source": "Hacker News",
-          "score": 4.49,
+          "score": 6.72,
           "reasons": [
-            "HN分数555",
-            "讨论量452"
+            "AI",
+            "HN分数542",
+            "讨论量372"
           ],
-          "published": "2026-12-03T16:22:57+00:00"
+          "published": "2026-12-04T07:24:44+00:00"
         },
         {
-          "title": "Prelude 9B open European model",
-          "summary": "We're proud to announce Prelude 9B, the first official model from the OpenEuroLLM consortium.",
-          "titleZh": "Prelude 9B：欧洲开放模型",
-          "summaryZh": "我们很自豪地宣布推出 Prelude 9B，这是 OpenEuroLLM 联盟的首个官方模型。",
-          "url": "https://openeurollm.eu/blog/prelude-announcement",
+          "title": "My OpenAI Dot made a discovery without me asking",
+          "summary": "Since OpenAI unveiled dots in September 2026, I have been largely indifferent to the concept of an always-on agent. Dots were hyped as a “ new way to work with AI ” that “ should change the way you work ”, but I saw litt…",
+          "titleZh": "我没开口，OpenAI Dot 就有了新发现",
+          "summaryZh": "自 OpenAI 于 2026 年 9 月推出 Dots 以来，我对这种始终在线的智能体概念一直兴致不高。Dots 被吹捧为“一种与人工智能协作的新方式”，据说“应该改变你的工作方式”，但我没看到太多……",
+          "url": "https://echo.ls/dots-cwc/",
           "source": "Hacker News",
-          "score": 4.47,
+          "score": 4.39,
           "reasons": [
-            "HN分数829",
-            "讨论量208"
+            "HN分数431",
+            "讨论量179"
           ],
-          "published": "2026-12-03T17:32:51+00:00"
+          "published": "2026-12-05T00:32:42+00:00"
         },
         {
-          "title": "Rex is now available to everyone",
-          "summary": "We",
-          "titleZh": "Rex 现已向所有人开放",
-          "summaryZh": "我们",
-          "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+          "title": "Into which trinitarian heresy hath ye fallen?",
+          "summary": "A quiz in the form of an illuminated manuscript. Test your theological and Christological firmness, if you dare!",
+          "titleZh": "你陷入了哪一种三位一体论异端？",
+          "summaryZh": "这是一份以彩绘手抄本形式呈现的测验。若你敢接受挑战，就来测试自己在神学与基督论上的坚定程度吧！",
+          "url": "https://blesswrong.com",
           "source": "Hacker News",
-          "score": 4.46,
+          "score": 4.33,
           "reasons": [
-            "HN分数704",
-            "讨论量244"
+            "HN分数439",
+            "讨论量332"
           ],
-          "published": "2026-12-03T17:20:53+00:00"
+          "published": "2026-12-04T17:48:54+00:00"
         },
         {
-          "title": "Cloudflare will be fully post-quantum in 2027",
-          "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quant…",
-          "titleZh": "Cloudflare 将于 2027 年全面实现后量子安全",
-          "summaryZh": "近十年来，Cloudflare 一直致力于推动业界采用后量子密码学。如今，AI 加速的研究让转向后量子技术变得更加迫切，因此我们提前了全面实现后量子安全的期限……",
-          "url": "https://blog.cloudflare.com/project-quantum-leap/",
+          "title": "I just heard from a reliable source that ECC P-256 was broken",
+          "summary": "The NSA just published a press release—”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have engaged with the U.S. government to responsibly disc…",
+          "titleZh": "我刚从可靠消息源得知，ECC P-256 已被破解",
+          "summaryZh": "NSA 刚发布了一份新闻稿，题为“NSA 建议立即转向后量子密码学，以保护国家安全系统”：多家前沿人工智能公司已与美国政府合作，负责任地披露……",
+          "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
           "source": "Hacker News",
-          "score": 4.45,
+          "score": 4.26,
           "reasons": [
-            "HN分数778",
-            "讨论量411"
+            "HN分数376",
+            "讨论量173"
           ],
-          "published": "2026-12-03T12:26:38+00:00"
+          "published": "2026-12-04T21:25:29+00:00"
         },
         {
-          "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
-          "summary": "Comments",
-          "titleZh": "黄仁勋在参议院委员会听证会上态度强硬",
-          "summaryZh": "评论",
-          "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+          "title": "Claude still falls for old jailbreak exploits",
+          "summary": "Inside the anthropic IPO security debate, hidden AI exploits expose chilling real-world risks for weapons, infrastructure, and enterprise systems.",
+          "titleZh": "Claude 仍会中招于老式越狱攻击",
+          "summaryZh": "在 Anthropic IPO 的安全争议中，隐蔽的人工智能漏洞暴露出令人不安的现实风险，可能影响武器、基础设施和企业系统。",
+          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
           "source": "Hacker News",
-          "score": 4.27,
+          "score": 4.16,
           "reasons": [
-            "HN分数127",
-            "讨论量362"
+            "HN分数340",
+            "讨论量192"
           ],
-          "published": "2026-12-03T23:09:47+00:00"
+          "published": "2026-12-04T18:03:19+00:00"
         },
         {
-          "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
-          "summary": "macOS 27.3 introduces a new flow for granting what was formerly known as Accessibility permission.",
-          "titleZh": "macOS 27.3：新的“辅助功能”权限警告",
-          "summaryZh": "macOS 27.3 引入了新的授权流程，用于授予此前称为“辅助功能”的权限。",
-          "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+          "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+          "summary": "Your TV, minus the ads. Debloat any Android TV or Google TV over Wi-Fi and swap the ad-filled home screen for a clean Apple TV-style launcher. No root, fully reversible.",
+          "titleZh": "CleanYourTV：移除 Android TV 和 Google TV 上的广告与臃肿软件",
+          "summaryZh": "让电视告别广告。通过 Wi-Fi 为任何 Android TV 或 Google TV 精简系统，并将充斥广告的主屏幕换成清爽的 Apple TV 风格启动器。无需 root，且完全可还原。",
+          "url": "https://cleanyour.tv",
           "source": "Hacker News",
-          "score": 4.24,
+          "score": 4.16,
           "reasons": [
-            "HN分数235",
-            "讨论量172"
+            "HN分数480",
+            "讨论量167"
           ],
-          "published": "2026-12-03T21:41:18+00:00"
+          "published": "2026-12-04T15:44:29+00:00"
         },
         {
-          "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-          "summary": "Contribute to MiniMax-AI/MiniMax-M4 development by creating an account on GitHub.",
-          "titleZh": "MiniMax-M4：开放权重、原生多模态的混合专家模型",
-          "summaryZh": "在 GitHub 创建账号，即可参与 MiniMax-AI/MiniMax-M4 的开发。",
-          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+          "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "summary": "Contribute to openai/math development by creating an account on GitHub.",
+          "titleZh": "OpenAI：光滑四维庞加莱猜想被推翻 [PDF]",
+          "summaryZh": "在 GitHub 上创建账户，为 openai/math 项目贡献代码。",
+          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
           "source": "Hacker News",
-          "score": 4.2,
+          "score": 4.02,
           "reasons": [
-            "HN分数435",
-            "讨论量149"
+            "HN分数152",
+            "讨论量84"
           ],
-          "published": "2026-12-03T15:52:34+00:00"
+          "published": "2026-12-05T01:56:13+00:00"
         }
       ]
     },
@@ -127,102 +128,104 @@
       "source": "https://techcrunch.com/",
       "items": [
         {
-          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-          "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-          "titleZh": "英伟达 CEO 黄仁勋在参议院的公信力遭质疑",
-          "summaryZh": "两党参议员都质疑英伟达 CEO 黄仁勋的可信度，追问芯片走私到中国、他与特朗普的关系，以及他与前 Megaspeed 高管的婚外情。",
-          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-          "source": "TechCrunch",
-          "score": 4.52,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-04T00:35:52+00:00"
-        },
-        {
-          "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-          "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-          "titleZh": "沃伦称黄仁勋对国会撒谎，应当受到起诉",
-          "summaryZh": "参议院银行委员会的民主党首席成员表示，她将与同僚讨论是否把黄仁勋移交司法部，以考虑对其提起刑事诉讼。",
-          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-          "source": "TechCrunch",
-          "score": 4.51,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-04T00:14:12+00:00"
-        },
-        {
-          "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-          "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-          "titleZh": "氛围编程初创公司借助广告寻求增长，但垃圾信息风险隐现",
-          "summaryZh": "谷歌投资的 Emergent 和硅谷初创公司 Replit 正将 Google Ads 整合进其 AI 编程平台，帮助用户吸引客户。",
-          "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+          "titleZh": "黄仁勋调查仍在继续，Nvidia 在新的 SEC 文件中指责自家高管",
+          "summaryZh": "公司解释季度报告为何延迟时，将问题归咎于“高层基调”。",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
           "source": "TechCrunch",
           "score": 4.46,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-03T22:22:38+00:00"
+          "published": "2026-12-05T01:29:08+00:00"
         },
         {
-          "title": "The most important indicator in AI hasn’t turned red yet",
-          "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-          "titleZh": "AI 领域最重要的指标尚未亮起红灯",
-          "summaryZh": "备受关注的 GPU 租赁价格保持稳定，算力市场正评估英伟达的现状。",
-          "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+          "titleZh": "据报道，OpenAI 年化营收徘徊在 500 亿美元",
+          "summaryZh": "据报道，公司本季度营收停滞；但公司表示，两款新前沿模型的计费出现问题，广告收入则可能正在改善。",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
           "source": "TechCrunch",
-          "score": 4.39,
+          "score": 4.42,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-03T19:59:55+00:00"
+          "published": "2026-12-05T00:14:47+00:00"
         },
         {
-          "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-          "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-          "titleZh": "英伟达 CEO 黄仁勋将芯片走私归咎于供应链“漏洞”",
-          "summaryZh": "英伟达 CEO 黄仁勋周四在参议院听证会上作证称，如果客户转售芯片，公司就无法可靠地追踪这些芯片。",
-          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+          "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+          "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+          "titleZh": "芯片需求旺盛，TSMC 向亚利桑那工厂追加 1000 亿美元投资",
+          "summaryZh": "想要芯片？TSMC 将再向其位于亚利桑那州的新芯片工厂投入 1000 亿美元。",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
           "source": "TechCrunch",
-          "score": 4.39,
+          "score": 4.37,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-03T19:52:11+00:00"
+          "published": "2026-12-04T22:07:35+00:00"
         },
         {
-          "title": "T. Rowe Price raises $880M for late-stage startups",
-          "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
-          "titleZh": "T. Rowe Price 为后期初创公司募资 8.8 亿美元",
-          "summaryZh": "以共同基金闻名的 T. Rowe Price 成立已有 89 年，刚刚募集约 8.8 亿美元，计划投资 Anthropic、Databricks 等大型初创公司，在它们上市前入股。",
-          "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+          "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+          "titleZh": "Apollo Research 高管称，OpenAI 正在限制独立评估人员",
+          "summaryZh": "OpenAI 在其研究实验室接待独立评估人员的试点项目，已经招致批评。",
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
           "source": "TechCrunch",
-          "score": 1.92,
-          "reasons": [],
-          "published": "2026-12-04T00:38:56+00:00"
+          "score": 4.34,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-04T21:02:42+00:00"
         },
         {
-          "title": "Inference startup Baseten raises $3B at $30B valuation",
-          "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
-          "titleZh": "推理初创公司 Baseten 融资 30 亿美元，估值达 300 亿美元",
-          "summaryZh": "这轮融资距离其上一次大额融资仅六个月，估值也增长了一倍以上。",
-          "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+          "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+          "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+          "titleZh": "黄仁勋的证词让 Nvidia 的麻烦变得更大",
+          "summaryZh": "黄仁勋前往国会山，试图平息芯片走私风波，结果却适得其反。",
+          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
           "source": "TechCrunch",
-          "score": 1.9,
-          "reasons": [],
-          "published": "2026-12-03T23:49:46+00:00"
+          "score": 4.28,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-04T18:52:15+00:00"
         },
         {
-          "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
-          "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
-          "titleZh": "特朗普支持国会调查英伟达 CEO 黄仁勋",
-          "summaryZh": "特朗普总统表示支持对英伟达展开“强硬、严厉且简明”的调查。深陷争议的英伟达 CEO 黄仁勋一直是特朗普执政期间的重要盟友。",
-          "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+          "title": "The biggest obstacle to runaway AI is paying for compute",
+          "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+          "titleZh": "失控式人工智能发展的最大障碍，是算力费用",
+          "summaryZh": "一个出人意料的现实障碍，或许正阻止人工智能智能体不受约束地扩散：找到并支付维持其运行所需的算力。",
+          "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
           "source": "TechCrunch",
-          "score": 1.87,
+          "score": 4.11,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-04T13:00:00+00:00"
+        },
+        {
+          "title": "Yo is back to remind us of a time when the internet was fun",
+          "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+          "titleZh": "Yo 回归，带我们重温互联网曾经有趣的时光",
+          "summaryZh": "这款 2014 年曾风靡一时、只能发送一个词的消息应用 Yo 如今以现代版本回归，加入端到端加密、小组件等功能。",
+          "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+          "source": "TechCrunch",
+          "score": 1.77,
           "reasons": [],
-          "published": "2026-12-03T22:46:02+00:00"
+          "published": "2026-12-04T22:22:13+00:00"
+        },
+        {
+          "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+          "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+          "titleZh": "Tiger Global 受挫后，印度为全球初创企业投资者提供更清晰的税务指引",
+          "summaryZh": "经过数月的行业游说，海外投资者如何在印度申请税收协定优惠终于有了明确说法。",
+          "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+          "source": "TechCrunch",
+          "score": 1.73,
+          "reasons": [],
+          "published": "2026-12-04T20:51:06+00:00"
         }
       ]
     }
@@ -230,7 +233,7 @@
   "jobs": {
     "hn": {
       "id": "0d56c417b34c",
-      "lastRunAt": "2026-12-04T11:01:20.203787+08:00"
+      "lastRunAt": null
     }
   }
 }
