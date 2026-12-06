@@ -1,151 +1,139 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T14:30:33+08:00",
-  "date": "2026-12-04",
+  "updatedAt": "2026-12-06T14:30:54+08:00",
+  "date": "2026-12-06",
   "period": "daily",
   "source": "https://github.com/trending?since=daily",
   "repositories": [
     {
       "rank": 1,
-      "fullName": "elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 1422,
-      "totalStars": 34727,
-      "forks": 3396,
-      "url": "https://github.com/elementalsouls/Claude-BugHunter"
+      "fullName": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "starsToday": 499,
+      "totalStars": 32121,
+      "forks": 2731,
+      "url": "https://github.com/Infisical/infisical"
     },
     {
       "rank": 2,
-      "fullName": "obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "languageColor": "#89E051",
-      "starsToday": 904,
-      "totalStars": 332417,
-      "forks": 29754,
-      "url": "https://github.com/obra/superpowers"
+      "fullName": "jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "starsToday": 81,
+      "totalStars": 24542,
+      "forks": 2362,
+      "url": "https://github.com/jundot/omlx"
     },
     {
       "rank": 3,
-      "fullName": "HKUDS/CLI-Anything",
-      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "fullName": "unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "starsToday": 585,
-      "totalStars": 70698,
-      "forks": 6637,
-      "url": "https://github.com/HKUDS/CLI-Anything"
+      "starsToday": 181,
+      "totalStars": 81319,
+      "forks": 7682,
+      "url": "https://github.com/unslothai/unsloth"
     },
     {
       "rank": 4,
-      "fullName": "jingyaogong/minimind",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 513,
-      "totalStars": 75415,
-      "forks": 9999,
-      "url": "https://github.com/jingyaogong/minimind"
+      "fullName": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "languageColor": "#89E051",
+      "starsToday": 1125,
+      "totalStars": 340674,
+      "forks": 28912,
+      "url": "https://github.com/mattpocock/skills"
     },
     {
       "rank": 5,
+      "fullName": "bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "languageColor": "#F34B7D",
+      "starsToday": 307,
+      "totalStars": 91365,
+      "forks": 39667,
+      "url": "https://github.com/bitcoin/bitcoin"
+    },
+    {
+      "rank": 6,
+      "fullName": "Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "languageColor": "#F34B7D",
+      "starsToday": 804,
+      "totalStars": 52288,
+      "forks": 6056,
+      "url": "https://github.com/Niko1221/Strata"
+    },
+    {
+      "rank": 7,
+      "fullName": "ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "language": "C++",
+      "languageColor": "#F34B7D",
+      "starsToday": 173,
+      "totalStars": 137733,
+      "forks": 26689,
+      "url": "https://github.com/ggml-org/llama.cpp"
+    },
+    {
+      "rank": 8,
       "fullName": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178C6",
-      "starsToday": 290,
-      "totalStars": 21454,
-      "forks": 2549,
+      "starsToday": 274,
+      "totalStars": 21963,
+      "forks": 2764,
       "url": "https://github.com/cursor/plugins"
     },
     {
-      "rank": 6,
-      "fullName": "firecrawl/firecrawl",
-      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "rank": 9,
+      "fullName": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178C6",
-      "starsToday": 966,
-      "totalStars": 216477,
-      "forks": 11560,
-      "url": "https://github.com/firecrawl/firecrawl"
-    },
-    {
-      "rank": 7,
-      "fullName": "nginx/nginx",
-      "description": "The official NGINX Open Source repository.",
-      "language": "C",
-      "languageColor": "#555555",
-      "starsToday": 119,
-      "totalStars": 34385,
-      "forks": 8704,
-      "url": "https://github.com/nginx/nginx"
-    },
-    {
-      "rank": 8,
-      "fullName": "openvinotoolkit/openvino",
-      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-      "language": "C++",
-      "languageColor": "#F34B7D",
-      "starsToday": 126,
-      "totalStars": 13776,
-      "forks": 4062,
-      "url": "https://github.com/openvinotoolkit/openvino"
-    },
-    {
-      "rank": 9,
-      "fullName": "cathrynlavery/diagram-design",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "language": "HTML",
-      "languageColor": "#E34C26",
-      "starsToday": 759,
-      "totalStars": 78743,
-      "forks": 5491,
-      "url": "https://github.com/cathrynlavery/diagram-design"
+      "starsToday": 964,
+      "totalStars": 18459,
+      "forks": 1350,
+      "url": "https://github.com/thesysdev/openui"
     },
     {
       "rank": 10,
-      "fullName": "mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "fullName": "Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS frie",
       "language": "Python",
       "languageColor": "#3572A5",
-      "starsToday": 689,
-      "totalStars": 80373,
-      "forks": 7425,
-      "url": "https://github.com/mvanhorn/last30days-skill"
+      "starsToday": 397,
+      "totalStars": 77480,
+      "forks": 12107,
+      "url": "https://github.com/Alishahryar1/free-claude-code"
     }
   ],
   "languages": [
     {
+      "name": "C++",
+      "count": 3,
+      "share": 30,
+      "color": "#F34B7D"
+    },
+    {
       "name": "Python",
-      "count": 4,
-      "share": 40,
+      "count": 3,
+      "share": 30,
       "color": "#3572A5"
     },
     {
       "name": "TypeScript",
-      "count": 2,
-      "share": 20,
+      "count": 3,
+      "share": 30,
       "color": "#3178C6"
-    },
-    {
-      "name": "C",
-      "count": 1,
-      "share": 10,
-      "color": "#555555"
-    },
-    {
-      "name": "C++",
-      "count": 1,
-      "share": 10,
-      "color": "#F34B7D"
-    },
-    {
-      "name": "HTML",
-      "count": 1,
-      "share": 10,
-      "color": "#E34C26"
     },
     {
       "name": "Shell",
@@ -156,31 +144,28 @@
   ],
   "themes": [
     {
-      "name": "Agent systems",
-      "count": 4,
-      "repositories": [
-        "HKUDS/CLI-Anything",
-        "firecrawl/firecrawl",
-        "cathrynlavery/diagram-design",
-        "mvanhorn/last30days-skill"
-      ]
-    },
-    {
       "name": "AI infrastructure",
-      "count": 3,
+      "count": 5,
       "repositories": [
-        "jingyaogong/minimind",
-        "openvinotoolkit/openvino",
-        "mvanhorn/last30days-skill"
+        "Infisical/infisical",
+        "jundot/omlx",
+        "Niko1221/Strata",
+        "ggml-org/llama.cpp"
       ]
     },
     {
-      "name": "Developer tools",
-      "count": 3,
+      "name": "Agent systems",
+      "count": 2,
       "repositories": [
-        "elementalsouls/Claude-BugHunter",
-        "HKUDS/CLI-Anything",
-        "cathrynlavery/diagram-design"
+        "Infisical/infisical",
+        "mattpocock/skills"
+      ]
+    },
+    {
+      "name": "Data & systems",
+      "count": 1,
+      "repositories": [
+        "jundot/omlx"
       ]
     }
   ]
