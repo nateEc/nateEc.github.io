@@ -1,122 +1,128 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T14:30:54+08:00",
-  "date": "2026-12-06",
+  "updatedAt": "2026-12-07T14:30:46+08:00",
+  "date": "2026-12-07",
   "period": "daily",
   "source": "https://github.com/trending?since=daily",
   "repositories": [
     {
       "rank": 1,
-      "fullName": "Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "language": "TypeScript",
-      "languageColor": "#3178C6",
-      "starsToday": 499,
-      "totalStars": 32121,
-      "forks": 2731,
-      "url": "https://github.com/Infisical/infisical"
-    },
-    {
-      "rank": 2,
-      "fullName": "jundot/omlx",
-      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 81,
-      "totalStars": 24542,
-      "forks": 2362,
-      "url": "https://github.com/jundot/omlx"
-    },
-    {
-      "rank": 3,
-      "fullName": "unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 181,
-      "totalStars": 81319,
-      "forks": 7682,
-      "url": "https://github.com/unslothai/unsloth"
-    },
-    {
-      "rank": 4,
-      "fullName": "mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "languageColor": "#89E051",
-      "starsToday": 1125,
-      "totalStars": 340674,
-      "forks": 28912,
-      "url": "https://github.com/mattpocock/skills"
-    },
-    {
-      "rank": 5,
-      "fullName": "bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "language": "C++",
-      "languageColor": "#F34B7D",
-      "starsToday": 307,
-      "totalStars": 91365,
-      "forks": 39667,
-      "url": "https://github.com/bitcoin/bitcoin"
-    },
-    {
-      "rank": 6,
       "fullName": "Niko1221/Strata",
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#F34B7D",
-      "starsToday": 804,
-      "totalStars": 52288,
-      "forks": 6056,
+      "starsToday": 1170,
+      "totalStars": 54697,
+      "forks": 6310,
       "url": "https://github.com/Niko1221/Strata"
     },
     {
-      "rank": 7,
-      "fullName": "ggml-org/llama.cpp",
-      "description": "LLM inference in C/C++",
+      "rank": 2,
+      "fullName": "bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "languageColor": "#F34B7D",
-      "starsToday": 173,
-      "totalStars": 137733,
-      "forks": 26689,
-      "url": "https://github.com/ggml-org/llama.cpp"
+      "starsToday": 276,
+      "totalStars": 91836,
+      "forks": 39753,
+      "url": "https://github.com/bitcoin/bitcoin"
+    },
+    {
+      "rank": 3,
+      "fullName": "andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "starsToday": 427,
+      "totalStars": 21578,
+      "forks": 3177,
+      "url": "https://github.com/andrewyng/openworker"
+    },
+    {
+      "rank": 4,
+      "fullName": "jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "starsToday": 306,
+      "totalStars": 24834,
+      "forks": 2457,
+      "url": "https://github.com/jundot/omlx"
+    },
+    {
+      "rank": 5,
+      "fullName": "jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "languageColor": "#F34B7D",
+      "starsToday": 304,
+      "totalStars": 3584,
+      "forks": 666,
+      "url": "https://github.com/jesdga95/basalt"
+    },
+    {
+      "rank": 6,
+      "fullName": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "starsToday": 702,
+      "totalStars": 32723,
+      "forks": 2833,
+      "url": "https://github.com/Infisical/infisical"
+    },
+    {
+      "rank": 7,
+      "fullName": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "starsToday": 405,
+      "totalStars": 61462,
+      "forks": 5133,
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
     },
     {
       "rank": 8,
-      "fullName": "cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "language": "TypeScript",
-      "languageColor": "#3178C6",
-      "starsToday": 274,
-      "totalStars": 21963,
-      "forks": 2764,
-      "url": "https://github.com/cursor/plugins"
+      "fullName": "RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "starsToday": 2723,
+      "totalStars": 7613,
+      "forks": 679,
+      "url": "https://github.com/RinDig/icm-architect"
     },
     {
       "rank": 9,
+      "fullName": "unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "starsToday": 476,
+      "totalStars": 81790,
+      "forks": 7769,
+      "url": "https://github.com/unslothai/unsloth"
+    },
+    {
+      "rank": 10,
       "fullName": "thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178C6",
-      "starsToday": 964,
-      "totalStars": 18459,
-      "forks": 1350,
+      "starsToday": 1056,
+      "totalStars": 19652,
+      "forks": 1479,
       "url": "https://github.com/thesysdev/openui"
-    },
-    {
-      "rank": 10,
-      "fullName": "Alishahryar1/free-claude-code",
-      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS frie",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 397,
-      "totalStars": 77480,
-      "forks": 12107,
-      "url": "https://github.com/Alishahryar1/free-claude-code"
     }
   ],
   "languages": [
+    {
+      "name": "Python",
+      "count": 4,
+      "share": 40,
+      "color": "#3572A5"
+    },
     {
       "name": "C++",
       "count": 3,
@@ -124,41 +130,30 @@
       "color": "#F34B7D"
     },
     {
-      "name": "Python",
-      "count": 3,
-      "share": 30,
-      "color": "#3572A5"
-    },
-    {
       "name": "TypeScript",
       "count": 3,
       "share": 30,
       "color": "#3178C6"
-    },
-    {
-      "name": "Shell",
-      "count": 1,
-      "share": 10,
-      "color": "#89E051"
     }
   ],
   "themes": [
     {
       "name": "AI infrastructure",
-      "count": 5,
+      "count": 4,
       "repositories": [
-        "Infisical/infisical",
-        "jundot/omlx",
         "Niko1221/Strata",
-        "ggml-org/llama.cpp"
+        "jundot/omlx",
+        "jesdga95/basalt",
+        "Infisical/infisical"
       ]
     },
     {
       "name": "Agent systems",
-      "count": 2,
+      "count": 3,
       "repositories": [
         "Infisical/infisical",
-        "mattpocock/skills"
+        "ChromeDevTools/chrome-devtools-mcp",
+        "RinDig/icm-architect"
       ]
     },
     {
