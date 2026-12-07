@@ -1,123 +1,124 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-06T11:30:59+08:00",
-  "date": "2026-12-06",
+  "updatedAt": "2026-12-07T11:32:11+08:00",
+  "date": "2026-12-07",
   "sections": [
     {
       "name": "Hacker News",
       "source": "https://news.ycombinator.com/news",
       "items": [
         {
-          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-          "titleZh": "Anthropic 与 OpenAI 关于密码学最新进展的联合声明",
-          "summaryZh": "Anthropic 是一家专注于人工智能安全与研究的公司，致力于构建可靠、可解释且可控的人工智能系统。",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "title": "NSA weighing restrictions on AI-powered cryptography work",
+          "summary": "Comments",
+          "titleZh": "NSA 正考虑限制 AI 驱动的密码学研究",
+          "summaryZh": "评论",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
           "source": "Hacker News",
-          "score": 4.74,
+          "score": 6.74,
           "reasons": [
-            "HN分数955",
-            "讨论量685"
+            "AI",
+            "HN分数190",
+            "讨论量168"
           ],
-          "published": "2026-12-05T17:22:31+00:00"
+          "published": "2026-12-06T20:29:13+00:00"
         },
         {
-          "title": "Your Attention Costs $100k",
-          "summary": "How AI startups buy viral launches on X through agencies like Doomers AI, with screenshots of the launches, Hacker News threads, and published pricing.",
-          "titleZh": "你的注意力价值 10 万美元",
-          "summaryZh": "本文介绍人工智能初创公司如何通过 Doomers AI 等机构在 X 上策划病毒式发布，并附有发布截图、Hacker News 讨论串和公开报价。",
-          "url": "https://tornikeo.com/your-attention-costs-100k/",
+          "title": "Making open-source models reliable research assistants for mathematicians",
+          "summary": "Comments",
+          "titleZh": "打造可靠的开源模型，让其成为数学家的研究助手",
+          "summaryZh": "评论",
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
           "source": "Hacker News",
           "score": 4.5,
           "reasons": [
-            "HN分数1071",
-            "讨论量453"
+            "HN分数817",
+            "讨论量296"
           ],
-          "published": "2026-12-05T10:41:53+00:00"
+          "published": "2026-12-06T16:04:41+00:00"
         },
         {
-          "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-          "summary": "Portable OpenSSH. Contribute to openssh/openssh-portable development by creating an account on GitHub.",
-          "titleZh": "OpenSSH：将生成密钥的默认类型改为 ECDSA NISTP384",
-          "summaryZh": "便携版 OpenSSH。你可以在 GitHub 上创建账户，为 openssh/openssh-portable 项目贡献代码。",
-          "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+          "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+          "summary": "Commerce Secretary Howard Lutnick reportedly interfered in multiple investigations into Nvidia chip smuggling.",
+          "titleZh": "卢特尼克插手英伟达调查过多，副手因此向 FBI 求助",
+          "summaryZh": "据报道，商务部长霍华德·卢特尼克干预了多起针对英伟达芯片走私的调查。",
+          "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
           "source": "Hacker News",
-          "score": 4.32,
+          "score": 4.5,
           "reasons": [
-            "HN分数569",
-            "讨论量291"
+            "HN分数504",
+            "讨论量299"
           ],
-          "published": "2026-12-05T12:51:07+00:00"
+          "published": "2026-12-06T20:21:36+00:00"
         },
         {
-          "title": "RSS Still Works",
-          "summary": "A living directory of RSS readers, feed generators, monitoring tools, directories, and standards. Every link verified live.",
-          "titleZh": "RSS 依然可用",
-          "summaryZh": "一个持续更新的目录，收录 RSS 阅读器、订阅源生成器、监控工具、目录和标准。所有链接均已在线验证。",
-          "url": "https://toolbox.rss.here.now/",
+          "title": "LLM UI smells and how to avoid them",
+          "summary": "LLM UI Smells. GitHub Gist: instantly share code, notes, and snippets.",
+          "titleZh": "LLM 界面设计中的坏味道及规避方法",
+          "summaryZh": "LLM 界面设计中的坏味道。GitHub Gist：即时分享代码、笔记和代码片段。",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
           "source": "Hacker News",
-          "score": 4.14,
+          "score": 4.42,
           "reasons": [
-            "HN分数268",
-            "讨论量92"
+            "HN分数800",
+            "讨论量286"
           ],
-          "published": "2026-12-05T21:37:19+00:00"
+          "published": "2026-12-06T13:36:11+00:00"
         },
         {
-          "title": "Mistral Vibe: The coding agent for chonky codebases",
-          "summary": "Vibe (formerly Le Chat) is Mistral",
-          "titleZh": "Mistral Vibe：面向大型代码库的编程智能体",
-          "summaryZh": "Vibe（前身为 Le Chat）是 Mistral",
-          "url": "https://mistral.ai/products/vibe/",
+          "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+          "summary": "Mt. Gox halted withdrawals in 2014. Repayments began in 2024 and the deadline is now 31 Oct 2027. The full timeline, and what the estate still holds.",
+          "titleZh": "Mt. Gox 时隔 12 年仍未完成对债权人的偿付",
+          "summaryZh": "Mt. Gox 于 2014 年暂停提现。偿付于 2024 年开始，期限现已延至 2027 年 10 月 31 日。以下是完整时间线，以及该破产财团仍持有的资产。",
+          "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
           "source": "Hacker News",
           "score": 4.09,
           "reasons": [
-            "HN分数345",
-            "讨论量120"
+            "HN分数275",
+            "讨论量185"
           ],
-          "published": "2026-12-05T15:38:36+00:00"
+          "published": "2026-12-06T14:28:54+00:00"
         },
         {
-          "title": "Yes, P-256 is probably cooked",
-          "summary": "The canary has submitted its two weeks’ notice.",
-          "titleZh": "没错，P-256 很可能已经不安全了",
-          "summaryZh": "这只金丝雀已经提交了两周离职通知。",
-          "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+          "title": "Cracking the cryptogram in a Zürich law firm's window",
+          "summary": "A Zürich law firm",
+          "titleZh": "破解苏黎世一家律师事务所橱窗里的密码",
+          "summaryZh": "一家苏黎世律师事务所",
+          "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
           "source": "Hacker News",
-          "score": 4.07,
+          "score": 4.08,
           "reasons": [
-            "HN分数242",
-            "讨论量125"
+            "HN分数450",
+            "讨论量75"
           ],
-          "published": "2026-12-05T17:37:21+00:00"
+          "published": "2026-12-06T16:20:37+00:00"
         },
         {
-          "title": "The need for at least a third mobile OS option",
-          "summary": "Home About Projects Misc Feeds The need for at least a third option October 25, 2026 Written by",
-          "titleZh": "我们至少还需要第三种移动操作系统",
-          "summaryZh": "首页、关于、项目、杂项、订阅源：我们至少还需要第三种选择。发表于 2026 年 10 月 25 日，作者：",
-          "url": "https://blog.ovalerio.net/archives/3359",
+          "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+          "summary": "by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted). We are literally the product. Insane. $ANT 🤯",
+          "titleZh": "Claude 现在会消耗你的令牌来准备错误报告",
+          "summaryZh": "默认情况下，#Claude Code 现在竟然会消耗你自己的令牌，未经提示就准备发给 Anthropic 的反馈草稿。我们简直就是产品。太离谱了。$ANT 🤯",
+          "url": "https://twitter.com/game00dev/status/2129709935953076495",
           "source": "Hacker News",
-          "score": 3.97,
+          "score": 3.98,
           "reasons": [
-            "HN分数149",
-            "讨论量108"
+            "HN分数197",
+            "讨论量50"
           ],
-          "published": "2026-12-05T19:30:07+00:00"
+          "published": "2026-12-06T22:53:09+00:00"
         },
         {
-          "title": "The bitter lesson for agent memory",
-          "summary": "Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence.",
-          "titleZh": "智能体记忆的苦涩教训",
-          "summaryZh": "让智能体查询自己的事件日志，可在所有主要记忆基准测试中达到最先进水平，并随智能水平提升而扩展。",
-          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "title": "How fast can you break an elliptic curve?",
+          "summary": "A daily speedrun and live canary tracking how fast prime and pairing-friendly elliptic curves can actually be broken, from 36-bit browser solvers to TLS, Bitcoin, Ethereum, and BLS12-381.",
+          "titleZh": "你能多快破解一条椭圆曲线？",
+          "summaryZh": "每日速通挑战和实时监测，追踪素数阶及适用于配对的椭圆曲线究竟能多快被破解，涵盖从 36 位浏览器求解器到 TLS、比特币、以太坊和 BLS12-381。",
+          "url": "https://ecdlp.live/",
           "source": "Hacker News",
-          "score": 3.93,
+          "score": 3.95,
           "reasons": [
-            "HN分数152",
-            "讨论量46"
+            "HN分数238",
+            "讨论量69"
           ],
-          "published": "2026-12-06T00:06:28+00:00"
+          "published": "2026-12-06T17:44:04+00:00"
         }
       ]
     },
@@ -126,13 +127,78 @@
       "source": "https://techcrunch.com/",
       "items": [
         {
+          "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+          "titleZh": "氛围编程初创公司 Anything 在估值达 1 亿美元一年后关闭 AI 应用构建工具",
+          "summaryZh": "Anything 建议其应用构建工具的客户迁移至竞争对手 Replit。",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "source": "TechCrunch",
+          "score": 4.44,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-06T21:42:49+00:00"
+        },
+        {
+          "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+          "summary": "This was probably inevitable.",
+          "titleZh": "SNL 戏谑黄仁勋参议院听证会上的“两党联手痛击”",
+          "summaryZh": "这大概是迟早会发生的事。",
+          "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+          "source": "TechCrunch",
+          "score": 4.42,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-06T21:03:40+00:00"
+        },
+        {
+          "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+          "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+          "titleZh": "司法部长托德·布兰奇不认为英伟达犯了任何罪",
+          "summaryZh": "美国司法部长出现在多档周日新闻节目中，为英伟达辩护。",
+          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+          "source": "TechCrunch",
+          "score": 4.41,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-06T20:29:22+00:00"
+        },
+        {
+          "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+          "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+          "titleZh": "TechCrunch Mobility：Motional 首席执行官谈 Zoox、AI 及现代汽车扩大自动驾驶出租车规模的作用",
+          "summaryZh": "欢迎回到 TechCrunch Mobility——这里聚焦交通运输的未来，以及如今 AI 在其中发挥的作用。",
+          "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+          "source": "TechCrunch",
+          "score": 4.31,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-06T17:05:00+00:00"
+        },
+        {
+          "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+          "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+          "titleZh": "Pangram 首席执行官称，我们不应假装其 AI 检测器“万无一失”",
+          "summaryZh": "就连 Pangram 首席执行官马克斯·斯佩罗也认为，把这家初创公司的 AI 检测工具视为“万无一失”是错误的。",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+          "source": "TechCrunch",
+          "score": 4.29,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-06T16:32:36+00:00"
+        },
+        {
           "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
           "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
           "titleZh": "OpenAI 和 Anthropic 称新发现的密码学漏洞“不会构成即时威胁”",
           "summaryZh": "OpenAI 和 Anthropic 发布联合声明，讨论了近期一项研究；该研究显然引发了联邦安全机构的警觉。",
           "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
           "source": "TechCrunch",
-          "score": 4.4,
+          "score": 3.73,
           "reasons": [
             "AI"
           ],
@@ -145,7 +211,7 @@
           "summaryZh": "YouTube 并未进一步采取措施删除人工智能生成的音乐，也没有完全取消其变现资格。",
           "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
           "source": "TechCrunch",
-          "score": 4.36,
+          "score": 3.69,
           "reasons": [
             "AI"
           ],
@@ -158,76 +224,11 @@
           "summaryZh": "英伟达首席执行官黄仁勋在闭门国会听证会上说了 138 次“我不记得”，以及 122 次“我不知道”。",
           "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
           "source": "TechCrunch",
-          "score": 4.3,
+          "score": 3.63,
           "reasons": [
             "AI"
           ],
           "published": "2026-12-05T16:45:11+00:00"
-        },
-        {
-          "title": "Pebble’s $75 ring puts AI agents at your fingertips",
-          "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
-          "titleZh": "Pebble 的 75 美元戒指让你轻松调用人工智能智能体",
-          "summaryZh": "即使不使用人工智能，Pebble 的 Index 01 也能做好笔记和提醒。",
-          "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
-          "source": "TechCrunch",
-          "score": 4.29,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-05T16:15:00+00:00"
-        },
-        {
-          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-          "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-          "titleZh": "黄仁勋调查仍在继续，Nvidia 在新的 SEC 文件中指责自家高管",
-          "summaryZh": "公司解释季度报告为何延迟时，将问题归咎于“高层基调”。",
-          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-          "source": "TechCrunch",
-          "score": 3.88,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-05T01:29:08+00:00"
-        },
-        {
-          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-          "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-          "titleZh": "据报道，OpenAI 年化营收徘徊在 500 亿美元",
-          "summaryZh": "据报道，公司本季度营收停滞；但公司表示，两款新前沿模型的计费出现问题，广告收入则可能正在改善。",
-          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-          "source": "TechCrunch",
-          "score": 3.84,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-05T00:14:47+00:00"
-        },
-        {
-          "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-          "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-          "titleZh": "芯片需求旺盛，TSMC 向亚利桑那工厂追加 1000 亿美元投资",
-          "summaryZh": "想要芯片？TSMC 将再向其位于亚利桑那州的新芯片工厂投入 1000 亿美元。",
-          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-          "source": "TechCrunch",
-          "score": 3.78,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-04T22:07:35+00:00"
-        },
-        {
-          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-          "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-          "titleZh": "Apollo Research 高管称，OpenAI 正在限制独立评估人员",
-          "summaryZh": "OpenAI 在其研究实验室接待独立评估人员的试点项目，已经招致批评。",
-          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-          "source": "TechCrunch",
-          "score": 3.75,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-04T21:02:42+00:00"
         }
       ]
     }
@@ -235,7 +236,7 @@
   "jobs": {
     "hn": {
       "id": "0d56c417b34c",
-      "lastRunAt": "2026-12-06T11:01:38.729159+08:00"
+      "lastRunAt": "2026-12-07T11:01:30.643473+08:00"
     }
   }
 }
