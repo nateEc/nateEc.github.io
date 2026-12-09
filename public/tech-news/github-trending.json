@@ -1,177 +1,178 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T14:30:17+08:00",
-  "date": "2026-12-08",
+  "updatedAt": "2026-12-09T14:30:47+08:00",
+  "date": "2026-12-09",
   "period": "daily",
   "source": "https://github.com/trending?since=daily",
   "repositories": [
     {
       "rank": 1,
+      "fullName": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "starsToday": 398,
+      "totalStars": 62393,
+      "forks": 5265,
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    },
+    {
+      "rank": 2,
+      "fullName": "helm/helm",
+      "description": "The Kubernetes Package Manager",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "starsToday": 23,
+      "totalStars": 30779,
+      "forks": 7994,
+      "url": "https://github.com/helm/helm"
+    },
+    {
+      "rank": 3,
       "fullName": "RinDig/icm-architect",
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
       "languageColor": "#3572A5",
-      "starsToday": 1293,
-      "totalStars": 9228,
-      "forks": 869,
+      "starsToday": 1709,
+      "totalStars": 10212,
+      "forks": 983,
       "url": "https://github.com/RinDig/icm-architect"
     },
     {
-      "rank": 2,
-      "fullName": "Niko1221/Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "language": "C++",
-      "languageColor": "#F34B7D",
-      "starsToday": 2852,
-      "totalStars": 56699,
-      "forks": 6578,
-      "url": "https://github.com/Niko1221/Strata"
-    },
-    {
-      "rank": 3,
-      "fullName": "bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "language": "C++",
-      "languageColor": "#F34B7D",
-      "starsToday": 573,
-      "totalStars": 92129,
-      "forks": 39886,
-      "url": "https://github.com/bitcoin/bitcoin"
-    },
-    {
       "rank": 4,
+      "fullName": "ruvnet/ruflo",
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many m",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "starsToday": 129,
+      "totalStars": 83517,
+      "forks": 9870,
+      "url": "https://github.com/ruvnet/ruflo"
+    },
+    {
+      "rank": 5,
+      "fullName": "prettier/prettier",
+      "description": "Prettier is an opinionated code formatter.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "starsToday": 19,
+      "totalStars": 52755,
+      "forks": 5122,
+      "url": "https://github.com/prettier/prettier"
+    },
+    {
+      "rank": 6,
+      "fullName": "fluxcd/flux2",
+      "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "starsToday": 13,
+      "totalStars": 8753,
+      "forks": 867,
+      "url": "https://github.com/fluxcd/flux2"
+    },
+    {
+      "rank": 7,
+      "fullName": "rohitg00/ai-engineering-from-scratch",
+      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "starsToday": 219,
+      "totalStars": 82568,
+      "forks": 14906,
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch"
+    },
+    {
+      "rank": 8,
       "fullName": "thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178C6",
-      "starsToday": 1306,
-      "totalStars": 20909,
-      "forks": 1643,
+      "starsToday": 1187,
+      "totalStars": 21749,
+      "forks": 1699,
       "url": "https://github.com/thesysdev/openui"
     },
     {
-      "rank": 5,
-      "fullName": "Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "language": "TypeScript",
-      "languageColor": "#3178C6",
-      "starsToday": 582,
-      "totalStars": 33183,
-      "forks": 2945,
-      "url": "https://github.com/Infisical/infisical"
-    },
-    {
-      "rank": 6,
-      "fullName": "jesdga95/basalt",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "language": "C++",
-      "languageColor": "#F34B7D",
-      "starsToday": 523,
-      "totalStars": 4201,
-      "forks": 818,
-      "url": "https://github.com/jesdga95/basalt"
-    },
-    {
-      "rank": 7,
-      "fullName": "magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "language": "Rust",
-      "languageColor": "#DEA584",
-      "starsToday": 1026,
-      "totalStars": 12110,
-      "forks": 1000,
-      "url": "https://github.com/magnitudedev/magnitude"
-    },
-    {
-      "rank": 8,
-      "fullName": "unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 483,
-      "totalStars": 82225,
-      "forks": 7902,
-      "url": "https://github.com/unslothai/unsloth"
-    },
-    {
       "rank": 9,
-      "fullName": "jundot/omlx",
-      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 305,
-      "totalStars": 25062,
-      "forks": 2574,
-      "url": "https://github.com/jundot/omlx"
+      "fullName": "elastic/elasticsearch",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "language": "Java",
+      "languageColor": "#B07219",
+      "starsToday": 18,
+      "totalStars": 79148,
+      "forks": 26180,
+      "url": "https://github.com/elastic/elasticsearch"
     },
     {
       "rank": 10,
-      "fullName": "lukasz-madon/awesome-remote-job",
-      "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
-      "language": "Unknown",
-      "languageColor": "#8B949E",
-      "starsToday": 1780,
-      "totalStars": 54660,
-      "forks": 5308,
-      "url": "https://github.com/lukasz-madon/awesome-remote-job"
+      "fullName": "nodejs/node",
+      "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "starsToday": 45,
+      "totalStars": 123771,
+      "forks": 38000,
+      "url": "https://github.com/nodejs/node"
     }
   ],
   "languages": [
     {
-      "name": "C++",
-      "count": 3,
-      "share": 30,
-      "color": "#F34B7D"
-    },
-    {
-      "name": "Python",
-      "count": 3,
-      "share": 30,
-      "color": "#3572A5"
-    },
-    {
       "name": "TypeScript",
-      "count": 2,
-      "share": 20,
+      "count": 3,
+      "share": 30,
       "color": "#3178C6"
     },
     {
-      "name": "Rust",
-      "count": 1,
-      "share": 10,
-      "color": "#DEA584"
+      "name": "Go",
+      "count": 2,
+      "share": 20,
+      "color": "#00ADD8"
     },
     {
-      "name": "Unknown",
+      "name": "JavaScript",
+      "count": 2,
+      "share": 20,
+      "color": "#F1E05A"
+    },
+    {
+      "name": "Python",
+      "count": 2,
+      "share": 20,
+      "color": "#3572A5"
+    },
+    {
+      "name": "Java",
       "count": 1,
       "share": 10,
-      "color": "#8B949E"
+      "color": "#B07219"
     }
   ],
   "themes": [
     {
-      "name": "AI infrastructure",
-      "count": 5,
+      "name": "Agent systems",
+      "count": 3,
       "repositories": [
-        "Niko1221/Strata",
-        "Infisical/infisical",
-        "jesdga95/basalt",
-        "magnitudedev/magnitude"
+        "ChromeDevTools/chrome-devtools-mcp",
+        "RinDig/icm-architect",
+        "ruvnet/ruflo"
       ]
     },
     {
-      "name": "Agent systems",
+      "name": "Developer tools",
+      "count": 3,
+      "repositories": [
+        "ChromeDevTools/chrome-devtools-mcp",
+        "ruvnet/ruflo",
+        "prettier/prettier"
+      ]
+    },
+    {
+      "name": "AI infrastructure",
       "count": 2,
       "repositories": [
-        "RinDig/icm-architect",
-        "Infisical/infisical"
-      ]
-    },
-    {
-      "name": "Data & systems",
-      "count": 1,
-      "repositories": [
-        "jundot/omlx"
+        "ruvnet/ruflo",
+        "rohitg00/ai-engineering-from-scratch"
       ]
     }
   ]
