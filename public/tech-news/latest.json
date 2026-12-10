@@ -1,124 +1,123 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T11:31:35+08:00",
-  "date": "2026-12-08",
+  "updatedAt": "2026-12-10T11:31:42+08:00",
+  "date": "2026-12-10",
   "sections": [
     {
       "name": "Hacker News",
       "source": "https://news.ycombinator.com/news",
       "items": [
         {
-          "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: Is AI \"Skill\" Irrelevant? 207 points by nonethewiser 8 hours ago | past | favorite | 201 comments Last month at work we had some sharing sessio…",
-          "titleZh": "Ask HN：AI“技能”无关紧要了吗？",
-          "summaryZh": "Hacker News：最新｜过往｜评论｜提问｜展示｜招聘｜提交｜登录。Ask HN：AI“技能”无关紧要了吗？207 点，8 小时前由 nonethewiser 发布｜过往｜收藏｜201 条评论。上个月，我们在工作中举办了一些分享会……",
-          "url": "https://news.ycombinator.com/item?id=50796504",
+          "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+          "summary": "In a third amended complaint filed December 4 in California federal court, music publishers like Universal Music Publishing Group accused Anthropic CEO Dario Amodei of personally approving the June 2021 torrent of roughl…",
+          "titleZh": "诉讼文件称，达里奥·阿莫代伊批准从 LibGen 下载 500 万本书",
+          "summaryZh": "在 12 月 4 日提交给加州联邦法院的第三份修订起诉书中，环球音乐出版集团等音乐出版商指称，Anthropic 首席执行官达里奥·阿莫代伊曾亲自批准于 2021 年 6 月通过种子下载 LibGen 上的……",
+          "url": "https://twitter.com/i/trending/2130681329087906197",
           "source": "Hacker News",
-          "score": 6.67,
+          "score": 4.6,
           "reasons": [
-            "AI",
-            "HN分数207",
-            "讨论量201"
+            "HN分数722",
+            "讨论量401"
           ],
-          "published": "2026-12-07T15:39:06+00:00"
+          "published": "2026-12-09T18:43:50+00:00"
         },
         {
-          "title": "Ask HN: Is Learning a Waste of Time?",
-          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: Is Learning a Waste of Time? 414 points by dylanhouli 9 hours ago | past | favorite | 380 comments I spent the last 3 years or so and ~3.1k hou…",
-          "titleZh": "Ask HN：学习是在浪费时间吗？",
-          "summaryZh": "Hacker News：最新｜过往｜评论｜提问｜展示｜招聘｜提交｜登录。Ask HN：学习是在浪费时间吗？414 点，9 小时前由 dylanhouli 发布｜过往｜收藏｜380 条评论。过去大约 3 年里，我花了约 3100 个小时……",
-          "url": "https://news.ycombinator.com/item?id=50797973",
+          "title": "The internet needs new locks. Don't let NSA pick them",
+          "summary": "AI is exposing cracks in the encryption that protects the internet. The replacements should be the strongest, openly vetted options available, not simply whatever NSA approves.",
+          "titleZh": "互联网需要新的安全锁，别让 NSA 来挑选",
+          "summaryZh": "人工智能正在暴露保护互联网的加密技术存在的漏洞。替代方案应当是最强、经过公开审查的选项，而不是只选 NSA 批准的方案。",
+          "url": "https://soghoian.net/blog/internet-needs-new-locks/",
           "source": "Hacker News",
-          "score": 4.42,
+          "score": 4.57,
           "reasons": [
-            "HN分数414",
-            "讨论量379"
+            "HN分数822",
+            "讨论量309"
           ],
-          "published": "2026-12-07T17:37:36+00:00"
+          "published": "2026-12-09T18:16:47+00:00"
         },
         {
-          "title": "They are vibecoding in the field",
-          "summary": "My day job is helping ocean scientists see the ocean better. Today I’m at Reef Futures, where underpaid and overworked reef conservationists from around the world have hung up their wetsuits to spend the week sharing gri…",
-          "titleZh": "他们正在野外进行氛围编程",
-          "summaryZh": "我的日常工作是帮助海洋科学家更好地观察海洋。今天我来到 Reef Futures，来自世界各地、薪酬偏低且工作过劳的珊瑚礁保护工作者脱下潜水服，准备用一周时间分享经验……",
-          "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+          "title": "After Oakland installed classroom air purifiers, kids missed less school",
+          "summary": "The results led the district to place purifiers at every preschool, special education classroom, nurse’s office and main office.",
+          "titleZh": "奥克兰教室安装空气净化器后，学生缺课减少",
+          "summaryZh": "根据这些结果，学区决定在所有学前班教室、特殊教育教室、护士办公室和行政办公室安装空气净化器。",
+          "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
           "source": "Hacker News",
-          "score": 4.37,
+          "score": 4.43,
           "reasons": [
-            "HN分数471",
-            "讨论量270"
+            "HN分数431",
+            "讨论量228"
           ],
-          "published": "2026-12-07T17:00:54+00:00"
+          "published": "2026-12-09T21:16:45+00:00"
         },
         {
-          "title": "Thank You HN: Six Years of Mathematics",
-          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Thank You HN: Six Years of Mathematics 726 points by susam 8 hours ago | past | favorite | 84 comments Six years ago, the HN comment https://news.ycomb…",
-          "titleZh": "感谢 HN：六年的数学之旅",
-          "summaryZh": "Hacker News：最新｜过往｜评论｜提问｜展示｜招聘｜提交｜登录。感谢 HN：六年的数学之旅。726 点，8 小时前由 susam 发布｜过往｜收藏｜84 条评论。六年前，HN 上的这条评论……",
-          "url": "https://news.ycombinator.com/item?id=50798828",
+          "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+          "summary": "Maybe threats, tariffs, and capricious policies aren",
+          "titleZh": "欧洲对美国科技日益警惕，LibreOffice 下载量和捐款激增",
+          "summaryZh": "或许是威胁、关税和反复无常的政策……",
+          "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
           "source": "Hacker News",
-          "score": 4.29,
+          "score": 4.32,
           "reasons": [
-            "HN分数726",
-            "讨论量84"
+            "HN分数438",
+            "讨论量157"
           ],
-          "published": "2026-12-07T18:46:09+00:00"
+          "published": "2026-12-09T19:55:07+00:00"
         },
         {
-          "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-          "summary": "Products Openwall GNU/*/Linux server OS Linux Kernel Runtime Guard John the Ripper password cracker Free & Open Source for any platform in the cloud Pro for Linux Pro for macOS Wordlists for password cracking passwdqc po…",
-          "titleZh": "自 Linux 内核 4.11 起，非特权用户可劫持 TCP 端口",
-          "summaryZh": "产品：Openwall GNU/*/Linux 服务器操作系统、Linux Kernel Runtime Guard、John the Ripper 密码破解器。适用于云端任何平台的免费开源版本；Linux 专业版、macOS 专业版、密码破解字典、passwdqc……",
-          "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+          "title": "Theta – A foundation model trained on neural network weights directly",
+          "summary": "Theta: the first foundation model of neural networks, by Weight Space Labs.",
+          "titleZh": "Theta——直接以神经网络权重训练的基础模型",
+          "summaryZh": "Theta：Weight Space Labs 推出的首个神经网络基础模型。",
+          "url": "https://weightspacelabs.ai/theta/",
           "source": "Hacker News",
-          "score": 4.27,
+          "score": 4.23,
           "reasons": [
-            "HN分数434",
-            "讨论量101"
+            "HN分数501",
+            "讨论量167"
           ],
-          "published": "2026-12-07T21:06:26+00:00"
+          "published": "2026-12-09T14:59:58+00:00"
         },
         {
-          "title": "Small acts of kindness matter more than you think (2023)",
-          "summary": "Text a friend, write a thank-you note, compliment a stranger — people appreciate these gestures.",
-          "titleZh": "小小的善举比你想象的更重要（2023）",
-          "summaryZh": "给朋友发条短信、写一张感谢卡、称赞一位陌生人——人们会珍惜这些举动。",
-          "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+          "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+          "summary": "A Linux desktop in the spirit of BeOS: a Wayland window server and 24 native apps written in Rust on one shared kit, with no background polling and every window directly readable by AI agents.",
+          "titleZh": "Olo——一款具有 BeOS 风格的完整 Linux 桌面",
+          "summaryZh": "一款具有 BeOS 风格的 Linux 桌面：包含 Wayland 窗口服务器和 24 款以 Rust 编写、基于同一套工具包的原生应用；无需后台轮询，AI 智能体可以直接读取每个窗口。",
+          "url": "https://olo-desktop.com/",
           "source": "Hacker News",
-          "score": 4.17,
+          "score": 4.22,
           "reasons": [
-            "HN分数298",
-            "讨论量182"
+            "HN分数265",
+            "讨论量144"
           ],
-          "published": "2026-12-07T16:44:34+00:00"
+          "published": "2026-12-09T21:29:44+00:00"
         },
         {
-          "title": "Critical Vulnerability Chain in TeamViewer Clients",
-          "summary": "\";inherits:false;initial-value:100%}@property --tw-inset-shadow{syntax:\"*\";inherits:false;initial-value:0 0 #0000}@property --tw-inset-shadow-color{syntax:\"*\";inherits:false}@property --tw-inset-shadow-alpha{syntax:\" \";i…",
-          "titleZh": "TeamViewer 客户端存在严重漏洞利用链",
-          "summaryZh": "安全公告页面摘要中显示的是 CSS 样式代码片段，未提供可读的漏洞详情。",
-          "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+          "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+          "summary": "Bulletin ID: HCSEC-2026-64 Publication Date: December 7, 2026 Updated Date: December 9, 2026 December 9, 2026 (16:13 UTC) HashiCorp has identified unauthorized access within the HCP Terraform environment (previously…",
+          "titleZh": "HashiCorp 发现有人未经授权访问 HCP Terraform",
+          "summaryZh": "公告编号：HCSEC-2026-64；发布日期：2026 年 12 月 7 日；更新日期：2026 年 12 月 9 日；更新时间：2026 年 12 月 9 日 16:13（UTC）。HashiCorp 发现有人未经授权访问 HCP Terraform 环境（此前……）",
+          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
           "source": "Hacker News",
-          "score": 4.12,
+          "score": 4.22,
           "reasons": [
-            "HN分数529",
-            "讨论量143"
+            "HN分数425",
+            "讨论量146"
           ],
-          "published": "2026-12-07T11:35:17+00:00"
+          "published": "2026-12-09T17:01:47+00:00"
         },
         {
-          "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-          "summary": "Cohere Transcribe 2 has the lowest English word error rate of any open-weight model as of December 2026. It now comes with a 450M Nano model and word-level timestamps.",
-          "titleZh": "Cohere Transcribe 2：开放权重语音识别",
-          "summaryZh": "截至 2026 年 12 月，Cohere Transcribe 2 的英语词错误率在所有开放权重模型中最低。它现已推出 4.5 亿参数的 Nano 模型，并支持词级时间戳。",
-          "url": "https://cohere.com/blog/transcribe-2",
+          "title": "Ask HN: What are the best resources/examples for writing well?",
+          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: What are the best resources/examples for writing well? 284 points by mobiuscog 16 hours ago | past | favorite | 193 comments In this age of AI…",
+          "titleZh": "Ask HN：有哪些适合学习写作的优秀资源或范例？",
+          "summaryZh": "Hacker News：最新、往期、评论、提问、展示、招聘、投稿、登录。Ask HN：有哪些适合学习写作的优秀资源或范例？mobiuscog 发布，获得 284 分，发表于 16 小时前，193 条评论。在这个人工智能时代……",
+          "url": "https://news.ycombinator.com/item?id=50820868",
           "source": "Hacker News",
-          "score": 4.11,
+          "score": 3.99,
           "reasons": [
-            "HN分数280",
-            "讨论量94"
+            "HN分数284",
+            "讨论量193"
           ],
-          "published": "2026-12-07T19:49:54+00:00"
+          "published": "2026-12-09T10:29:58+00:00"
         }
       ]
     },
@@ -127,100 +126,108 @@
       "source": "https://techcrunch.com/",
       "items": [
         {
-          "title": "Instinct and DoorDash team up for agent-led deliveries",
-          "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-          "titleZh": "Instinct 与 DoorDash 联手推出智能体主导的配送服务",
-          "summaryZh": "想让 AI 帮你点一份卷饼吗？Instinct 与 DoorDash 达成的新合作，或将为外卖配送带来更高程度的自动化。",
-          "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+          "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+          "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+          "titleZh": "卡尔·裴称，Nothing 不甘于只做 AI 可穿戴设备领域的挑战者",
+          "summaryZh": "裴表示，Nothing 目前在工作流程上还不是一家以 AI 为核心的公司，他希望公司能加快步伐。",
+          "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
           "source": "TechCrunch",
-          "score": 4.49,
+          "score": 4.56,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-07T23:21:34+00:00"
+          "published": "2026-12-10T02:00:00+00:00"
         },
         {
-          "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-          "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-          "titleZh": "Nvidia 与北京监管部门的秘密协议助中国 AI 实验室迎头赶上",
-          "summaryZh": "DeepSeek 表示，它在 2024 年训练前沿大语言模型时，使用了受 Nvidia 与中国政府秘密协议约束的技术。",
-          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "title": "Nvidia just issued a slew of new warnings about problems with its business",
+          "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+          "titleZh": "英伟达刚发布一系列有关业务问题的新警告",
+          "summaryZh": "英伟达的官方 10-Q 文件列出大量警告，并承认业务面临的问题，涉及出口合规、中国销售和新云服务等方面。",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+          "source": "TechCrunch",
+          "score": 4.52,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-10T00:38:14+00:00"
+        },
+        {
+          "title": "Former product chief at X launches trust infrastructure startup called Foil",
+          "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+          "titleZh": "X 前产品负责人创办信任基础设施初创公司 Foil",
+          "summaryZh": "这家新创公司旨在帮助企业区分好机器人与坏机器人；随着智能体日益融入数字生活，这一需求也愈发重要。",
+          "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+          "source": "TechCrunch",
+          "score": 4.46,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-09T22:26:39+00:00"
+        },
+        {
+          "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+          "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+          "titleZh": "AI 药物发现初创公司 Valkai 获红杉、Index 和 a16z 投资，估值达 15 亿美元",
+          "summaryZh": "由 29 岁的维涅什·拉金德兰领导的初创公司 Valkai 周三宣布完成 B 轮融资，估值达到 15 亿美元。这家公司成立还不到两年。",
+          "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+          "source": "TechCrunch",
+          "score": 4.46,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-09T22:19:32+00:00"
+        },
+        {
+          "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+          "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+          "titleZh": "英伟达将首席执行官黄仁勋的薪水降至 1 美元",
+          "summaryZh": "该公司周三收盘后提交的 8-K 文件称，首席执行官黄仁勋的薪水将降至 1 美元，直至本财年结束。",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+          "source": "TechCrunch",
+          "score": 4.44,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-09T21:48:56+00:00"
+        },
+        {
+          "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+          "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+          "titleZh": "World Mechanics 获 3000 万美元启动资金，深入研究驱动机器人的 AI",
+          "summaryZh": "这家新型研究实验室表示，将深入研究神经网络，了解生成式 AI 如何理解物理世界。",
+          "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
           "source": "TechCrunch",
           "score": 4.43,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-07T21:23:35+00:00"
+          "published": "2026-12-09T21:17:22+00:00"
         },
         {
-          "title": "Suno wants to redefine what counts as AI-generated music with new label",
-          "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-          "titleZh": "Suno 希望通过新标签重新定义何为 AI 生成音乐",
-          "summaryZh": "新标签并不表示创作过程中完全没有或仅少量使用 AI。",
-          "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+          "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+          "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+          "titleZh": "参议员霍利提出数据中心暂停建设法案，成为首位提出此类法案的共和党人",
+          "summaryZh": "共和党议员可能会面临更多选民压力，因为中期选举表明，数据中心在选民中并不受欢迎。",
+          "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+          "source": "TechCrunch",
+          "score": 4.42,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-09T20:53:13+00:00"
+        },
+        {
+          "title": "AI’s Jevons paradox may be losing steam",
+          "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+          "titleZh": "AI 的杰文斯悖论或许正在失去势头",
+          "summaryZh": "Citadel Securities 和企业支出平台 Ramp 的新研究显示，曾为 AI 基础设施支出热潮提供依据的 AI 杰文斯悖论，开始显露出问题。",
+          "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
           "source": "TechCrunch",
           "score": 4.39,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-07T20:00:00+00:00"
-        },
-        {
-          "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-          "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-          "titleZh": "法官驳回封存 ChatGPT 对话的请求后，OpenAI 寻求驳回校园枪击案诉讼",
-          "summaryZh": "OpenAI 寻求驳回 Tumbler Ridge 校园枪击案相关诉讼，并否认承担法律责任；此前数日，一名联邦法官驳回了其将部分 ChatGPT 对话记录列为非公开材料的请求。",
-          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-          "source": "TechCrunch",
-          "score": 4.27,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-07T15:47:33+00:00"
-        },
-        {
-          "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
-          "summary": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
-          "titleZh": "Allstate 首席执行官称大范围技术故障“有必要”，且是“故意造成的”",
-          "summaryZh": "TechCrunch 获得的一段内部视频显示，Allstate 管理层讨论了安全威胁，但没有明确确认发生了网络攻击。",
-          "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-          "source": "TechCrunch",
-          "score": 1.84,
-          "reasons": [],
-          "published": "2026-12-07T21:52:18+00:00"
-        },
-        {
-          "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
-          "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
-          "titleZh": "认识量子金刚石显微镜：它或将很快窥探你的大脑内部",
-          "summaryZh": "Lucid Matter 正在研发量子金刚石显微镜，能够以前所未有的速度探测大脑内部的电信号。",
-          "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
-          "source": "TechCrunch",
-          "score": 1.79,
-          "reasons": [],
-          "published": "2026-12-07T19:56:22+00:00"
-        },
-        {
-          "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-          "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
-          "titleZh": "无人机配送走向普及，Wing 与 DoorDash 加速扩张",
-          "summaryZh": "Alphabet 旗下的 Wing 与 DoorDash 再度扩大无人机配送合作，并宣布计划于 2027 年在美国 10 个主要都会区的 50 个社区推出服务。",
-          "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
-          "source": "TechCrunch",
-          "score": 1.75,
-          "reasons": [],
-          "published": "2026-12-07T18:39:09+00:00"
-        },
-        {
-          "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
-          "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
-          "titleZh": "贝索斯的 Blue Origin 从硅谷与华尔街知名投资者处融资 100 亿美元",
-          "summaryZh": "这是 Blue Origin 首轮外部融资，领投方包括 Jeff Bezos 和 Coatue，参与者还包括 Nvidia、OpenAI，以及大型投资银行和风险投资公司。",
-          "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
-          "source": "TechCrunch",
-          "score": 1.75,
-          "reasons": [],
-          "published": "2026-12-07T18:37:57+00:00"
+          "published": "2026-12-09T20:04:30+00:00"
         }
       ]
     }
@@ -228,7 +235,7 @@
   "jobs": {
     "hn": {
       "id": "0d56c417b34c",
-      "lastRunAt": "2026-12-08T11:02:07.261797+08:00"
+      "lastRunAt": "2026-12-10T11:02:23.263464+08:00"
     }
   }
 }
