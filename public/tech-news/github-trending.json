@@ -1,127 +1,133 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T14:30:21+08:00",
-  "date": "2026-12-10",
+  "updatedAt": "2026-12-11T14:30:41+08:00",
+  "date": "2026-12-11",
   "period": "daily",
   "source": "https://github.com/trending?since=daily",
   "repositories": [
     {
       "rank": 1,
+      "fullName": "langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, Silic",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "starsToday": 832,
+      "totalStars": 22230,
+      "forks": 2111,
+      "url": "https://github.com/langbot-app/LangBot"
+    },
+    {
+      "rank": 2,
       "fullName": "magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#DEA584",
-      "starsToday": 1598,
-      "totalStars": 15258,
-      "forks": 1275,
+      "starsToday": 1741,
+      "totalStars": 16816,
+      "forks": 1436,
       "url": "https://github.com/magnitudedev/magnitude"
     },
     {
-      "rank": 2,
-      "fullName": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 601,
-      "totalStars": 10171,
-      "forks": 1913,
-      "url": "https://github.com/BitterSecurity/Decepticon"
-    },
-    {
       "rank": 3,
-      "fullName": "unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 344,
-      "totalStars": 82982,
-      "forks": 7982,
-      "url": "https://github.com/unslothai/unsloth"
-    },
-    {
-      "rank": 4,
-      "fullName": "hindsightai/hindsight",
-      "description": "Hindsight: Agent Memory That Learns",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 1573,
-      "totalStars": 68715,
-      "forks": 8250,
-      "url": "https://github.com/hindsightai/hindsight"
-    },
-    {
-      "rank": 5,
-      "fullName": "ruvnet/ruflo",
-      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many m",
-      "language": "TypeScript",
-      "languageColor": "#3178C6",
-      "starsToday": 465,
-      "totalStars": 83902,
-      "forks": 9891,
-      "url": "https://github.com/ruvnet/ruflo"
-    },
-    {
-      "rank": 6,
       "fullName": "mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#F1E05A",
-      "starsToday": 114,
-      "totalStars": 35516,
-      "forks": 2446,
+      "starsToday": 438,
+      "totalStars": 35977,
+      "forks": 2455,
       "url": "https://github.com/mksglu/context-mode"
     },
     {
+      "rank": 4,
+      "fullName": "forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "starsToday": 6,
+      "totalStars": 1407,
+      "forks": 489,
+      "url": "https://github.com/forcedotcom/sf-skills"
+    },
+    {
+      "rank": 5,
+      "fullName": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "starsToday": 384,
+      "totalStars": 270388,
+      "forks": 61790,
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "rank": 6,
+      "fullName": "hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "starsToday": 2235,
+      "totalStars": 69883,
+      "forks": 8504,
+      "url": "https://github.com/hindsightai/hindsight"
+    },
+    {
       "rank": 7,
-      "fullName": "PurpleDoubleD/locally-uncensored",
-      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-      "language": "TypeScript",
-      "languageColor": "#3178C6",
-      "starsToday": 504,
-      "totalStars": 6607,
-      "forks": 971,
-      "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+      "fullName": "XiaomingX/ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "language": "CSS",
+      "languageColor": "#8B949E",
+      "starsToday": 1184,
+      "totalStars": 11408,
+      "forks": 1065,
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook"
     },
     {
       "rank": 8,
-      "fullName": "langbot-app/LangBot",
-      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Ge",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 265,
-      "totalStars": 20874,
-      "forks": 1960,
-      "url": "https://github.com/langbot-app/LangBot"
+      "fullName": "zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "languageColor": "#DEA584",
+      "starsToday": 948,
+      "totalStars": 4827,
+      "forks": 180,
+      "url": "https://github.com/zed-industries/gpui"
     },
     {
       "rank": 9,
-      "fullName": "ethanplusai/sellbird",
-      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 264,
-      "totalStars": 9999,
-      "forks": 2026,
-      "url": "https://github.com/ethanplusai/sellbird"
+      "fullName": "koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "starsToday": 239,
+      "totalStars": 92455,
+      "forks": 14507,
+      "url": "https://github.com/koala73/worldmonitor"
     },
     {
       "rank": 10,
-      "fullName": "rancher/rancher",
-      "description": "Complete container management platform",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "starsToday": 169,
-      "totalStars": 26412,
-      "forks": 3279,
-      "url": "https://github.com/rancher/rancher"
+      "fullName": "MiniMax-AI/minimax-code",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "starsToday": 201,
+      "totalStars": 3105,
+      "forks": 424,
+      "url": "https://github.com/MiniMax-AI/minimax-code"
     }
   ],
   "languages": [
     {
       "name": "Python",
-      "count": 5,
-      "share": 50,
+      "count": 4,
+      "share": 40,
       "color": "#3572A5"
+    },
+    {
+      "name": "Rust",
+      "count": 2,
+      "share": 20,
+      "color": "#DEA584"
     },
     {
       "name": "TypeScript",
@@ -130,22 +136,16 @@
       "color": "#3178C6"
     },
     {
-      "name": "Go",
+      "name": "CSS",
       "count": 1,
       "share": 10,
-      "color": "#00ADD8"
+      "color": "#8B949E"
     },
     {
       "name": "JavaScript",
       "count": 1,
       "share": 10,
       "color": "#F1E05A"
-    },
-    {
-      "name": "Rust",
-      "count": 1,
-      "share": 10,
-      "color": "#DEA584"
     }
   ],
   "themes": [
@@ -153,28 +153,28 @@
       "name": "Agent systems",
       "count": 6,
       "repositories": [
-        "BitterSecurity/Decepticon",
-        "hindsightai/hindsight",
-        "ruvnet/ruflo",
-        "mksglu/context-mode"
+        "langbot-app/LangBot",
+        "mksglu/context-mode",
+        "forcedotcom/sf-skills",
+        "NousResearch/hermes-agent"
       ]
     },
     {
       "name": "AI infrastructure",
-      "count": 3,
+      "count": 5,
       "repositories": [
+        "langbot-app/LangBot",
         "magnitudedev/magnitude",
-        "ruvnet/ruflo",
-        "PurpleDoubleD/locally-uncensored"
+        "forcedotcom/sf-skills",
+        "XiaomingX/ai-money-maker-handbook"
       ]
     },
     {
       "name": "Developer tools",
-      "count": 3,
+      "count": 2,
       "repositories": [
-        "ruvnet/ruflo",
         "mksglu/context-mode",
-        "PurpleDoubleD/locally-uncensored"
+        "MiniMax-AI/minimax-code"
       ]
     }
   ]
