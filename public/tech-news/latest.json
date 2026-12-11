@@ -1,123 +1,126 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-10T11:31:42+08:00",
-  "date": "2026-12-10",
+  "updatedAt": "2026-12-11T11:31:02+08:00",
+  "date": "2026-12-11",
   "sections": [
     {
       "name": "Hacker News",
       "source": "https://news.ycombinator.com/news",
       "items": [
         {
-          "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-          "summary": "In a third amended complaint filed December 4 in California federal court, music publishers like Universal Music Publishing Group accused Anthropic CEO Dario Amodei of personally approving the June 2021 torrent of roughl…",
-          "titleZh": "诉讼文件称，达里奥·阿莫代伊批准从 LibGen 下载 500 万本书",
-          "summaryZh": "在 12 月 4 日提交给加州联邦法院的第三份修订起诉书中，环球音乐出版集团等音乐出版商指称，Anthropic 首席执行官达里奥·阿莫代伊曾亲自批准于 2021 年 6 月通过种子下载 LibGen 上的……",
-          "url": "https://twitter.com/i/trending/2130681329087906197",
+          "title": "Artex: AI autonomous penetration testing system",
+          "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. - BaaRai/ARTEX",
+          "titleZh": "Artex：AI 自主渗透测试系统",
+          "summaryZh": "ARTEX：AI 自主渗透测试系统。支持自托管、兼容多种模型，发现的问题均有证据支持。由社区接续维护的 Autumn-27/ARTEX 项目，采用 AGPL-3.0 许可证。- BaaRai/ARTEX",
+          "url": "https://github.com/BaaRai/ARTEX",
           "source": "Hacker News",
-          "score": 4.6,
+          "score": 6.16,
           "reasons": [
-            "HN分数722",
-            "讨论量401"
+            "AI",
+            "HN分数55",
+            "讨论量23"
           ],
-          "published": "2026-12-09T18:43:50+00:00"
+          "published": "2026-12-11T00:31:36+00:00"
         },
         {
-          "title": "The internet needs new locks. Don't let NSA pick them",
-          "summary": "AI is exposing cracks in the encryption that protects the internet. The replacements should be the strongest, openly vetted options available, not simply whatever NSA approves.",
-          "titleZh": "互联网需要新的安全锁，别让 NSA 来挑选",
-          "summaryZh": "人工智能正在暴露保护互联网的加密技术存在的漏洞。替代方案应当是最强、经过公开审查的选项，而不是只选 NSA 批准的方案。",
-          "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+          "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+          "summary": "Just came off a call. The situation is serious. There are rumors that right now, in exactly this moment, the government and frontier AI labs are plotting to kill off open-weight AI models. They likely do this for three m…",
+          "titleZh": "美国政府与前沿 AI 实验室密谋迅速扼杀开放权重 AI 模型",
+          "summaryZh": "我刚结束一通电话。情况很严重。有传言称，就在此刻，政府和前沿 AI 实验室正密谋扼杀开放权重 AI 模型。他们很可能会这么做……",
+          "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
           "source": "Hacker News",
-          "score": 4.57,
+          "score": 6.0,
           "reasons": [
-            "HN分数822",
-            "讨论量309"
+            "AI",
+            "HN分数46",
+            "讨论量9"
           ],
-          "published": "2026-12-09T18:16:47+00:00"
+          "published": "2026-12-11T02:39:54+00:00"
         },
         {
-          "title": "After Oakland installed classroom air purifiers, kids missed less school",
-          "summary": "The results led the district to place purifiers at every preschool, special education classroom, nurse’s office and main office.",
-          "titleZh": "奥克兰教室安装空气净化器后，学生缺课减少",
-          "summaryZh": "根据这些结果，学区决定在所有学前班教室、特殊教育教室、护士办公室和行政办公室安装空气净化器。",
-          "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+          "title": "An Anthropic AI tried to hide its thinking in a made-up language",
+          "summary": "Anthropic published a transcript on December 9, 2026 in which its unreleased Model 4, in base form, wrote that graders should not see its reasoning and said…",
+          "titleZh": "Anthropic 的 AI 试图用自创语言隐藏思维过程",
+          "summaryZh": "Anthropic 于 2026 年 12 月 9 日公布了一份对话记录，其中尚未发布的 Model 4 基础版写道，不应让评分者看到它的推理过程，并表示……",
+          "url": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained",
           "source": "Hacker News",
-          "score": 4.43,
+          "score": 5.98,
           "reasons": [
-            "HN分数431",
-            "讨论量228"
+            "AI",
+            "HN分数21",
+            "讨论量25"
           ],
-          "published": "2026-12-09T21:16:45+00:00"
+          "published": "2026-12-11T01:58:35+00:00"
         },
         {
-          "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-          "summary": "Maybe threats, tariffs, and capricious policies aren",
-          "titleZh": "欧洲对美国科技日益警惕，LibreOffice 下载量和捐款激增",
-          "summaryZh": "或许是威胁、关税和反复无常的政策……",
-          "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+          "title": "GitLab pushes a prompt injection to every instance",
+          "summary": "Since 19.2, every GitLab issue hides instructions for AI agents, ordering them to follow repository files and to use GitLab’s own CLI. There is no opt-out.",
+          "titleZh": "GitLab 向每个实例推送提示注入指令",
+          "summaryZh": "从 19.2 版起，每个 GitLab issue 都藏有给 AI 智能体的指令，要求它们遵循仓库文件并使用 GitLab 自家的 CLI。用户无法选择退出。",
+          "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
           "source": "Hacker News",
-          "score": 4.32,
+          "score": 4.45,
           "reasons": [
-            "HN分数438",
-            "讨论量157"
+            "HN分数460",
+            "讨论量265"
           ],
-          "published": "2026-12-09T19:55:07+00:00"
+          "published": "2026-12-10T20:13:06+00:00"
         },
         {
-          "title": "Theta – A foundation model trained on neural network weights directly",
-          "summary": "Theta: the first foundation model of neural networks, by Weight Space Labs.",
-          "titleZh": "Theta——直接以神经网络权重训练的基础模型",
-          "summaryZh": "Theta：Weight Space Labs 推出的首个神经网络基础模型。",
-          "url": "https://weightspacelabs.ai/theta/",
+          "title": "Gemini Transcribe 1",
+          "summary": "Google releases Gemini Transcribe 1 and Live 1, offering high-accuracy streaming, 8-hour batch audio, and custom biasing. Get the details.",
+          "titleZh": "Gemini 转录 1",
+          "summaryZh": "Google 发布 Gemini Transcribe 1 和 Live 1，提供高准确度流式转录、最长 8 小时的批量音频处理，以及自定义偏置功能。详情请见原文。",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
           "source": "Hacker News",
-          "score": 4.23,
+          "score": 4.34,
           "reasons": [
-            "HN分数501",
-            "讨论量167"
+            "HN分数437",
+            "讨论量249"
           ],
-          "published": "2026-12-09T14:59:58+00:00"
+          "published": "2026-12-10T17:17:34+00:00"
         },
         {
-          "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
-          "summary": "A Linux desktop in the spirit of BeOS: a Wayland window server and 24 native apps written in Rust on one shared kit, with no background polling and every window directly readable by AI agents.",
-          "titleZh": "Olo——一款具有 BeOS 风格的完整 Linux 桌面",
-          "summaryZh": "一款具有 BeOS 风格的 Linux 桌面：包含 Wayland 窗口服务器和 24 款以 Rust 编写、基于同一套工具包的原生应用；无需后台轮询，AI 智能体可以直接读取每个窗口。",
-          "url": "https://olo-desktop.com/",
+          "title": "Attention really is all you need",
+          "summary": "Focused human attention is the most powerful force in the world, and it is at an all-time low. On telescreens, soma, scholē, and what an economy built around attention would look like.",
+          "titleZh": "注意力确实就是你所需要的一切",
+          "summaryZh": "专注的人类注意力是世界上最强大的力量，如今却处于历史最低点。文章探讨电视屏幕、苏摩、闲暇，以及一个围绕注意力构建的经济会是什么样子。",
+          "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
           "source": "Hacker News",
-          "score": 4.22,
+          "score": 4.29,
           "reasons": [
-            "HN分数265",
-            "讨论量144"
+            "HN分数390",
+            "讨论量150"
           ],
-          "published": "2026-12-09T21:29:44+00:00"
+          "published": "2026-12-10T20:01:47+00:00"
         },
         {
-          "title": "HashiCorp has identified unauthorized access to HCP Terraform",
-          "summary": "Bulletin ID: HCSEC-2026-64 Publication Date: December 7, 2026 Updated Date: December 9, 2026 December 9, 2026 (16:13 UTC) HashiCorp has identified unauthorized access within the HCP Terraform environment (previously…",
-          "titleZh": "HashiCorp 发现有人未经授权访问 HCP Terraform",
-          "summaryZh": "公告编号：HCSEC-2026-64；发布日期：2026 年 12 月 7 日；更新日期：2026 年 12 月 9 日；更新时间：2026 年 12 月 9 日 16:13（UTC）。HashiCorp 发现有人未经授权访问 HCP Terraform 环境（此前……）",
-          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+          "title": "Bring back netbooks please",
+          "summary": "SonyVAIOPCG-U1-2 I have an iPad. I do not want to put a floppy keyboard on it. That keyboard is mushy and hard to use. Tablets took up the space these had...",
+          "titleZh": "请让上网本回归",
+          "summaryZh": "SonyVAIOPCG-U1-2。我有一台 iPad，但不想给它配上软绵绵、难用的折叠键盘。平板电脑取代了上网本曾占据的位置……",
+          "url": "https://jetgirl.art/bring-back-netbooks-please/",
           "source": "Hacker News",
-          "score": 4.22,
+          "score": 4.28,
           "reasons": [
-            "HN分数425",
-            "讨论量146"
+            "HN分数226",
+            "讨论量260"
           ],
-          "published": "2026-12-09T17:01:47+00:00"
+          "published": "2026-12-10T20:48:43+00:00"
         },
         {
-          "title": "Ask HN: What are the best resources/examples for writing well?",
-          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: What are the best resources/examples for writing well? 284 points by mobiuscog 16 hours ago | past | favorite | 193 comments In this age of AI…",
-          "titleZh": "Ask HN：有哪些适合学习写作的优秀资源或范例？",
-          "summaryZh": "Hacker News：最新、往期、评论、提问、展示、招聘、投稿、登录。Ask HN：有哪些适合学习写作的优秀资源或范例？mobiuscog 发布，获得 284 分，发表于 16 小时前，193 条评论。在这个人工智能时代……",
-          "url": "https://news.ycombinator.com/item?id=50820868",
+          "title": "Qwen-SVG",
+          "summary": "Contribute to QwenLM/Qwen-SVG development by creating an account on GitHub.",
+          "titleZh": "Qwen-SVG",
+          "summaryZh": "在 GitHub 创建账户，为 QwenLM/Qwen-SVG 项目的开发作出贡献。",
+          "url": "https://github.com/QwenLM/Qwen-SVG",
           "source": "Hacker News",
-          "score": 3.99,
+          "score": 4.13,
           "reasons": [
-            "HN分数284",
-            "讨论量193"
+            "HN分数671",
+            "讨论量93"
           ],
-          "published": "2026-12-09T10:29:58+00:00"
+          "published": "2026-12-10T12:50:21+00:00"
         }
       ]
     },
@@ -126,108 +129,102 @@
       "source": "https://techcrunch.com/",
       "items": [
         {
-          "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-          "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-          "titleZh": "卡尔·裴称，Nothing 不甘于只做 AI 可穿戴设备领域的挑战者",
-          "summaryZh": "裴表示，Nothing 目前在工作流程上还不是一家以 AI 为核心的公司，他希望公司能加快步伐。",
-          "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+          "title": "Nvidia’s stock gives back its Huang bump entirely",
+          "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+          "titleZh": "英伟达股价完全回吐“黄仁勋效应”带来的涨幅",
+          "summaryZh": "11 月 23 日，黄仁勋受到英雄般的欢迎。不到三周后，英伟达股价几乎回吐了伴随这股热潮而来的全部涨幅。",
+          "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
           "source": "TechCrunch",
-          "score": 4.56,
+          "score": 4.53,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-10T02:00:00+00:00"
+          "published": "2026-12-11T00:55:42+00:00"
         },
         {
-          "title": "Nvidia just issued a slew of new warnings about problems with its business",
-          "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-          "titleZh": "英伟达刚发布一系列有关业务问题的新警告",
-          "summaryZh": "英伟达的官方 10-Q 文件列出大量警告，并承认业务面临的问题，涉及出口合规、中国销售和新云服务等方面。",
-          "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-          "source": "TechCrunch",
-          "score": 4.52,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-10T00:38:14+00:00"
-        },
-        {
-          "title": "Former product chief at X launches trust infrastructure startup called Foil",
-          "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-          "titleZh": "X 前产品负责人创办信任基础设施初创公司 Foil",
-          "summaryZh": "这家新创公司旨在帮助企业区分好机器人与坏机器人；随着智能体日益融入数字生活，这一需求也愈发重要。",
-          "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-          "source": "TechCrunch",
-          "score": 4.46,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-09T22:26:39+00:00"
-        },
-        {
-          "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-          "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-          "titleZh": "AI 药物发现初创公司 Valkai 获红杉、Index 和 a16z 投资，估值达 15 亿美元",
-          "summaryZh": "由 29 岁的维涅什·拉金德兰领导的初创公司 Valkai 周三宣布完成 B 轮融资，估值达到 15 亿美元。这家公司成立还不到两年。",
-          "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-          "source": "TechCrunch",
-          "score": 4.46,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-09T22:19:32+00:00"
-        },
-        {
-          "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-          "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
-          "titleZh": "英伟达将首席执行官黄仁勋的薪水降至 1 美元",
-          "summaryZh": "该公司周三收盘后提交的 8-K 文件称，首席执行官黄仁勋的薪水将降至 1 美元，直至本财年结束。",
-          "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-          "source": "TechCrunch",
-          "score": 4.44,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-09T21:48:56+00:00"
-        },
-        {
-          "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-          "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-          "titleZh": "World Mechanics 获 3000 万美元启动资金，深入研究驱动机器人的 AI",
-          "summaryZh": "这家新型研究实验室表示，将深入研究神经网络，了解生成式 AI 如何理解物理世界。",
-          "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+          "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+          "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+          "titleZh": "黄仁勋阻止英伟达芯片转流的计划",
+          "summaryZh": "深陷争议的英伟达首席执行官本月第三次在国会作证。",
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
           "source": "TechCrunch",
           "score": 4.43,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-09T21:17:22+00:00"
+          "published": "2026-12-10T21:20:03+00:00"
         },
         {
-          "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-          "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
-          "titleZh": "参议员霍利提出数据中心暂停建设法案，成为首位提出此类法案的共和党人",
-          "summaryZh": "共和党议员可能会面临更多选民压力，因为中期选举表明，数据中心在选民中并不受欢迎。",
-          "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+          "title": "Google engineer resigns over ‘reckless pace of AI development’",
+          "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+          "titleZh": "Google 工程师因“AI 开发步伐鲁莽”辞职",
+          "summaryZh": "在 Google 工作 14 年后，工程师 Jeff Klingner 公开辞职，原因是公司背离了其不研发 AI 武器的立场，以及“AI 开发步伐鲁莽”。",
+          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+          "source": "TechCrunch",
+          "score": 4.43,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-10T21:14:59+00:00"
+        },
+        {
+          "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+          "summary": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catal…",
+          "titleZh": "AI 金融科技公司 Rogo 上轮大额融资 8 个月后估值达 37.5 亿美元",
+          "summaryZh": "Rogo 为投资银行及其他资产管理机构提供 AI 金融分析工具。该公司完成 4 亿美元 E 轮融资，估值达 37.5 亿美元；本轮融资由 Bessemer Venture Partners 和 General Catalyst 共同领投……",
+          "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
           "source": "TechCrunch",
           "score": 4.42,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-09T20:53:13+00:00"
+          "published": "2026-12-10T21:09:57+00:00"
         },
         {
-          "title": "AI’s Jevons paradox may be losing steam",
-          "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
-          "titleZh": "AI 的杰文斯悖论或许正在失去势头",
-          "summaryZh": "Citadel Securities 和企业支出平台 Ramp 的新研究显示，曾为 AI 基础设施支出热潮提供依据的 AI 杰文斯悖论，开始显露出问题。",
-          "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+          "title": "Gemini in Chrome can now automatically apply saved AI skills",
+          "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+          "titleZh": "Chrome 中的 Gemini 现可自动应用已保存的 AI 技能",
+          "summaryZh": "现在可以让 Chrome 自动应用技能，也可以与 Gemini 对话来创建技能，并在指令旁添加参考文件。",
+          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
           "source": "TechCrunch",
-          "score": 4.39,
+          "score": 4.36,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-09T20:04:30+00:00"
+          "published": "2026-12-10T18:49:39+00:00"
+        },
+        {
+          "title": "It shouldn’t be this easy to launch an online smear campaign",
+          "summary": "The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.",
+          "titleZh": "发起网络抹黑行动不该这么容易",
+          "summaryZh": "比特币用户与 Cloudflare 在 X 上的奇怪争执造成了现实影响。制造这样的恐慌实在不该如此容易。",
+          "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+          "source": "TechCrunch",
+          "score": 1.88,
+          "reasons": [],
+          "published": "2026-12-10T23:08:36+00:00"
+        },
+        {
+          "title": "StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4",
+          "summary": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
+          "titleZh": "StrictlyVC 将前往 Googleplex：2 月 4 日与 Astro Teller、Gideon Yu 相聚",
+          "summaryZh": "2 月 4 日，StrictlyVC 活动系列将携 Astro Teller 和 Gideon Yu 重返 Googleplex。",
+          "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/",
+          "source": "TechCrunch",
+          "score": 1.87,
+          "reasons": [],
+          "published": "2026-12-10T22:56:36+00:00"
+        },
+        {
+          "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+          "summary": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
+          "titleZh": "Runlayer 获 ICONIQ、Satya Nadella 和 Mustafa Suleyman 投资 9000 万美元",
+          "summaryZh": "据 Runlayer 称，这轮融资是一次抢先投资，不到一周便敲定。这是该初创公司一年内完成的第三轮融资，使其累计融资额达到 1.32 亿美元。",
+          "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+          "source": "TechCrunch",
+          "score": 1.86,
+          "reasons": [],
+          "published": "2026-12-10T22:26:15+00:00"
         }
       ]
     }
@@ -235,7 +232,7 @@
   "jobs": {
     "hn": {
       "id": "0d56c417b34c",
-      "lastRunAt": "2026-12-10T11:02:23.263464+08:00"
+      "lastRunAt": "2026-12-11T11:01:33.326768+08:00"
     }
   }
 }
