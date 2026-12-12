@@ -1,64 +1,64 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T14:30:41+08:00",
-  "date": "2026-12-11",
+  "updatedAt": "2026-12-12T14:30:12+08:00",
+  "date": "2026-12-12",
   "period": "daily",
   "source": "https://github.com/trending?since=daily",
   "repositories": [
     {
       "rank": 1,
-      "fullName": "langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, Silic",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 832,
-      "totalStars": 22230,
-      "forks": 2111,
-      "url": "https://github.com/langbot-app/LangBot"
-    },
-    {
-      "rank": 2,
-      "fullName": "magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "language": "Rust",
-      "languageColor": "#DEA584",
-      "starsToday": 1741,
-      "totalStars": 16816,
-      "forks": 1436,
-      "url": "https://github.com/magnitudedev/magnitude"
-    },
-    {
-      "rank": 3,
       "fullName": "mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#F1E05A",
-      "starsToday": 438,
-      "totalStars": 35977,
-      "forks": 2455,
+      "starsToday": 468,
+      "totalStars": 37073,
+      "forks": 2503,
       "url": "https://github.com/mksglu/context-mode"
     },
     {
-      "rank": 4,
-      "fullName": "forcedotcom/sf-skills",
-      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "rank": 2,
+      "fullName": "cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "starsToday": 462,
+      "totalStars": 85515,
+      "forks": 5917,
+      "url": "https://github.com/cloudflare/security-audit-skill"
+    },
+    {
+      "rank": 3,
+      "fullName": "langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, Silic",
       "language": "Python",
       "languageColor": "#3572A5",
-      "starsToday": 6,
-      "totalStars": 1407,
-      "forks": 489,
-      "url": "https://github.com/forcedotcom/sf-skills"
+      "starsToday": 1556,
+      "totalStars": 23269,
+      "forks": 2248,
+      "url": "https://github.com/langbot-app/LangBot"
+    },
+    {
+      "rank": 4,
+      "fullName": "koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "starsToday": 675,
+      "totalStars": 93089,
+      "forks": 14625,
+      "url": "https://github.com/koala73/worldmonitor"
     },
     {
       "rank": 5,
-      "fullName": "NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
+      "fullName": "KKKKhazix/khazix-skills",
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
       "language": "Python",
       "languageColor": "#3572A5",
-      "starsToday": 384,
-      "totalStars": 270388,
-      "forks": 61790,
-      "url": "https://github.com/NousResearch/hermes-agent"
+      "starsToday": 178,
+      "totalStars": 23547,
+      "forks": 2495,
+      "url": "https://github.com/KKKKhazix/khazix-skills"
     },
     {
       "rank": 6,
@@ -66,114 +66,104 @@
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
       "languageColor": "#3572A5",
-      "starsToday": 2235,
-      "totalStars": 69883,
-      "forks": 8504,
+      "starsToday": 1279,
+      "totalStars": 70990,
+      "forks": 8767,
       "url": "https://github.com/hindsightai/hindsight"
     },
     {
       "rank": 7,
-      "fullName": "XiaomingX/ai-money-maker-handbook",
-      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-      "language": "CSS",
-      "languageColor": "#8B949E",
-      "starsToday": 1184,
-      "totalStars": 11408,
-      "forks": 1065,
-      "url": "https://github.com/XiaomingX/ai-money-maker-handbook"
+      "fullName": "forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "starsToday": 213,
+      "totalStars": 1549,
+      "forks": 577,
+      "url": "https://github.com/forcedotcom/sf-skills"
     },
     {
       "rank": 8,
-      "fullName": "zed-industries/gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "language": "Rust",
-      "languageColor": "#DEA584",
-      "starsToday": 948,
-      "totalStars": 4827,
-      "forks": 180,
-      "url": "https://github.com/zed-industries/gpui"
-    },
-    {
-      "rank": 9,
-      "fullName": "koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "languageColor": "#3178C6",
-      "starsToday": 239,
-      "totalStars": 92455,
-      "forks": 14507,
-      "url": "https://github.com/koala73/worldmonitor"
-    },
-    {
-      "rank": 10,
       "fullName": "MiniMax-AI/minimax-code",
       "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
       "language": "TypeScript",
       "languageColor": "#3178C6",
-      "starsToday": 201,
-      "totalStars": 3105,
-      "forks": 424,
+      "starsToday": 413,
+      "totalStars": 3401,
+      "forks": 520,
       "url": "https://github.com/MiniMax-AI/minimax-code"
+    },
+    {
+      "rank": 9,
+      "fullName": "MervinPraison/PraisonAI",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "starsToday": 24,
+      "totalStars": 10087,
+      "forks": 1772,
+      "url": "https://github.com/MervinPraison/PraisonAI"
+    },
+    {
+      "rank": 10,
+      "fullName": "DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "starsToday": 643,
+      "totalStars": 209639,
+      "forks": 12251,
+      "url": "https://github.com/DietrichGebert/ponytail"
     }
   ],
   "languages": [
     {
       "name": "Python",
-      "count": 4,
-      "share": 40,
+      "count": 5,
+      "share": 50,
       "color": "#3572A5"
     },
     {
-      "name": "Rust",
-      "count": 2,
-      "share": 20,
-      "color": "#DEA584"
+      "name": "JavaScript",
+      "count": 3,
+      "share": 30,
+      "color": "#F1E05A"
     },
     {
       "name": "TypeScript",
       "count": 2,
       "share": 20,
       "color": "#3178C6"
-    },
-    {
-      "name": "CSS",
-      "count": 1,
-      "share": 10,
-      "color": "#8B949E"
-    },
-    {
-      "name": "JavaScript",
-      "count": 1,
-      "share": 10,
-      "color": "#F1E05A"
     }
   ],
   "themes": [
     {
       "name": "Agent systems",
-      "count": 6,
+      "count": 9,
       "repositories": [
-        "langbot-app/LangBot",
         "mksglu/context-mode",
-        "forcedotcom/sf-skills",
-        "NousResearch/hermes-agent"
+        "cloudflare/security-audit-skill",
+        "langbot-app/LangBot",
+        "koala73/worldmonitor"
       ]
     },
     {
       "name": "AI infrastructure",
-      "count": 5,
+      "count": 6,
       "repositories": [
         "langbot-app/LangBot",
-        "magnitudedev/magnitude",
+        "KKKKhazix/khazix-skills",
         "forcedotcom/sf-skills",
-        "XiaomingX/ai-money-maker-handbook"
+        "MiniMax-AI/minimax-code"
       ]
     },
     {
       "name": "Developer tools",
-      "count": 2,
+      "count": 5,
       "repositories": [
         "mksglu/context-mode",
+        "cloudflare/security-audit-skill",
+        "KKKKhazix/khazix-skills",
         "MiniMax-AI/minimax-code"
       ]
     }
