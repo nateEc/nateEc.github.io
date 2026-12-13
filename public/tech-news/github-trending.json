@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T14:30:12+08:00",
-  "date": "2026-12-12",
+  "updatedAt": "2026-12-13T14:31:04+08:00",
+  "date": "2026-12-13",
   "period": "daily",
   "source": "https://github.com/trending?since=daily",
   "repositories": [
@@ -11,98 +11,98 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#F1E05A",
-      "starsToday": 468,
-      "totalStars": 37073,
-      "forks": 2503,
+      "starsToday": 1274,
+      "totalStars": 38101,
+      "forks": 2718,
       "url": "https://github.com/mksglu/context-mode"
     },
     {
       "rank": 2,
-      "fullName": "cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "language": "JavaScript",
-      "languageColor": "#F1E05A",
-      "starsToday": 462,
-      "totalStars": 85515,
-      "forks": 5917,
-      "url": "https://github.com/cloudflare/security-audit-skill"
+      "fullName": "zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "languageColor": "#DEA584",
+      "starsToday": 649,
+      "totalStars": 6143,
+      "forks": 594,
+      "url": "https://github.com/zed-industries/gpui"
     },
     {
       "rank": 3,
       "fullName": "langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, Silic",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ol",
       "language": "Python",
       "languageColor": "#3572A5",
-      "starsToday": 1556,
-      "totalStars": 23269,
-      "forks": 2248,
+      "starsToday": 927,
+      "totalStars": 24086,
+      "forks": 2486,
       "url": "https://github.com/langbot-app/LangBot"
     },
     {
       "rank": 4,
+      "fullName": "BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "starsToday": 1090,
+      "totalStars": 39507,
+      "forks": 14380,
+      "url": "https://github.com/BaaRai/ARTEX"
+    },
+    {
+      "rank": 5,
+      "fullName": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "description": "",
+      "language": "Lua",
+      "languageColor": "#8B949E",
+      "starsToday": 108,
+      "totalStars": 2216,
+      "forks": 837,
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+    },
+    {
+      "rank": 6,
+      "fullName": "cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "starsToday": 1416,
+      "totalStars": 86427,
+      "forks": 6198,
+      "url": "https://github.com/cloudflare/security-audit-skill"
+    },
+    {
+      "rank": 7,
       "fullName": "koala73/worldmonitor",
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "languageColor": "#3178C6",
-      "starsToday": 675,
-      "totalStars": 93089,
-      "forks": 14625,
+      "starsToday": 607,
+      "totalStars": 93661,
+      "forks": 14790,
       "url": "https://github.com/koala73/worldmonitor"
     },
     {
-      "rank": 5,
-      "fullName": "KKKKhazix/khazix-skills",
-      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 178,
-      "totalStars": 23547,
-      "forks": 2495,
-      "url": "https://github.com/KKKKhazix/khazix-skills"
-    },
-    {
-      "rank": 6,
-      "fullName": "hindsightai/hindsight",
-      "description": "Hindsight: Agent Memory That Learns",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 1279,
-      "totalStars": 70990,
-      "forks": 8767,
-      "url": "https://github.com/hindsightai/hindsight"
-    },
-    {
-      "rank": 7,
-      "fullName": "forcedotcom/sf-skills",
-      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 213,
-      "totalStars": 1549,
-      "forks": 577,
-      "url": "https://github.com/forcedotcom/sf-skills"
-    },
-    {
       "rank": 8,
-      "fullName": "MiniMax-AI/minimax-code",
-      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "fullName": "CopilotKit/OpenBot",
+      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
       "language": "TypeScript",
       "languageColor": "#3178C6",
-      "starsToday": 413,
-      "totalStars": 3401,
-      "forks": 520,
-      "url": "https://github.com/MiniMax-AI/minimax-code"
+      "starsToday": 229,
+      "totalStars": 15598,
+      "forks": 2185,
+      "url": "https://github.com/CopilotKit/OpenBot"
     },
     {
       "rank": 9,
-      "fullName": "MervinPraison/PraisonAI",
-      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "fullName": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "starsToday": 24,
-      "totalStars": 10087,
-      "forks": 1772,
-      "url": "https://github.com/MervinPraison/PraisonAI"
+      "starsToday": 342,
+      "totalStars": 271239,
+      "forks": 62145,
+      "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
       "rank": 10,
@@ -110,19 +110,13 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#F1E05A",
-      "starsToday": 643,
-      "totalStars": 209639,
-      "forks": 12251,
+      "starsToday": 1109,
+      "totalStars": 210872,
+      "forks": 12559,
       "url": "https://github.com/DietrichGebert/ponytail"
     }
   ],
   "languages": [
-    {
-      "name": "Python",
-      "count": 5,
-      "share": 50,
-      "color": "#3572A5"
-    },
     {
       "name": "JavaScript",
       "count": 3,
@@ -130,41 +124,64 @@
       "color": "#F1E05A"
     },
     {
+      "name": "Python",
+      "count": 2,
+      "share": 20,
+      "color": "#3572A5"
+    },
+    {
       "name": "TypeScript",
       "count": 2,
       "share": 20,
       "color": "#3178C6"
+    },
+    {
+      "name": "Go",
+      "count": 1,
+      "share": 10,
+      "color": "#00ADD8"
+    },
+    {
+      "name": "Lua",
+      "count": 1,
+      "share": 10,
+      "color": "#8B949E"
+    },
+    {
+      "name": "Rust",
+      "count": 1,
+      "share": 10,
+      "color": "#DEA584"
     }
   ],
   "themes": [
     {
       "name": "Agent systems",
-      "count": 9,
+      "count": 8,
       "repositories": [
         "mksglu/context-mode",
-        "cloudflare/security-audit-skill",
         "langbot-app/LangBot",
-        "koala73/worldmonitor"
+        "BaaRai/ARTEX",
+        "cloudflare/security-audit-skill"
       ]
     },
     {
       "name": "AI infrastructure",
-      "count": 6,
+      "count": 4,
       "repositories": [
         "langbot-app/LangBot",
-        "KKKKhazix/khazix-skills",
-        "forcedotcom/sf-skills",
-        "MiniMax-AI/minimax-code"
+        "BaaRai/ARTEX",
+        "CopilotKit/OpenBot",
+        "DietrichGebert/ponytail"
       ]
     },
     {
       "name": "Developer tools",
-      "count": 5,
+      "count": 3,
       "repositories": [
         "mksglu/context-mode",
         "cloudflare/security-audit-skill",
-        "KKKKhazix/khazix-skills",
-        "MiniMax-AI/minimax-code"
+        "DietrichGebert/ponytail"
       ]
     }
   ]
