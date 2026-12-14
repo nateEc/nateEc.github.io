@@ -1,123 +1,125 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-13T11:31:15+08:00",
-  "date": "2026-12-13",
+  "updatedAt": "2026-12-14T11:31:21+08:00",
+  "date": "2026-12-14",
   "sections": [
     {
       "name": "Hacker News",
       "source": "https://news.ycombinator.com/news",
       "items": [
         {
-          "title": "The abc conjecture [pdf]",
-          "summary": "Contribute to openai/math development by creating an account on GitHub.",
-          "titleZh": "abc 猜想 [PDF]",
-          "summaryZh": "在 GitHub 上创建账户，为 openai/math 项目的开发贡献力量。",
-          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+          "title": "Young viewers are losing interest in AI-made content",
+          "summary": "Kidscreen is a world-leading resource for kids entertainment industry news, business insights and trend analysis.",
+          "titleZh": "年轻观众正逐渐对 AI 制作的内容失去兴趣",
+          "summaryZh": "Kidscreen 是全球领先的儿童娱乐行业新闻、商业洞察和趋势分析资讯平台。",
+          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
           "source": "Hacker News",
-          "score": 4.53,
+          "score": 6.57,
           "reasons": [
-            "HN分数502",
-            "讨论量481"
+            "AI",
+            "HN分数85",
+            "讨论量95"
           ],
-          "published": "2026-12-12T18:11:14+00:00"
+          "published": "2026-12-14T01:37:28+00:00"
         },
         {
-          "title": "I found re-used images in Alzheimer's papers",
-          "summary": "While I'm working mostly on a thorough audit of the astrophysics literature, I decided to point my science error discovery engine at another field, and picked Alzheimer's research. Already wracked by scandal, I thought t…",
-          "titleZh": "我在阿尔茨海默病论文中发现了重复使用的图片",
-          "summaryZh": "我主要在对天体物理学文献进行全面审查，同时也决定将我的科学错误发现引擎用于另一个领域，于是选择了阿尔茨海默病研究。这个领域早已丑闻缠身，我认为……",
-          "url": "https://science.caseyhandmer.com/alzheimers/",
+          "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+          "summary": "Security researcher Xusheng Li of Vector 35 used an AI agent to scan 814 public monitor firmware images across 303 models, extracting 12 HDCP 2.x private keys …",
+          "titleZh": "AI 智能体利用 303 款显示器的密钥破解 HDMI 的 HDCP 2.x 加密",
+          "summaryZh": "Vector 35 的安全研究员 Xusheng Li 使用 AI 智能体扫描了 303 款型号的 814 个公开显示器固件镜像，提取出 12 个 HDCP 2.x 私钥……",
+          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+          "source": "Hacker News",
+          "score": 6.32,
+          "reasons": [
+            "AI",
+            "HN分数464",
+            "讨论量162"
+          ],
+          "published": "2026-12-12T21:18:38+00:00"
+        },
+        {
+          "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+          "summary": "Founding Product Engineer",
+          "titleZh": "Bild AI（YC W25）正在招聘创始产品工程师",
+          "summaryZh": "创始产品工程师",
+          "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+          "source": "Hacker News",
+          "score": 4.59,
+          "reasons": [
+            "AI",
+            "HN分数1"
+          ],
+          "published": "2026-12-13T21:00:31+00:00"
+        },
+        {
+          "title": "Ask HN: What are you working on? (December 2026)",
+          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: What are you working on? (December 2026) 182 points by david927 7 hours ago | past | favorite | 617 comments What are you working on? What have…",
+          "titleZh": "Ask HN：你正在做什么？（2026 年 12 月）",
+          "summaryZh": "Hacker News：最新 | 过往 | 评论 | 提问 | 展示 | 招聘 | 提交 | 登录。Ask HN：你正在做什么？（2026 年 12 月）由 david927 发布，获得 182 分，发布于 7 小时前；过往 | 收藏 | 617 条评论。你正在做什么？你有什么……",
+          "url": "https://news.ycombinator.com/item?id=50880426",
+          "source": "Hacker News",
+          "score": 4.38,
+          "reasons": [
+            "HN分数182",
+            "讨论量617"
+          ],
+          "published": "2026-12-13T19:58:37+00:00"
+        },
+        {
+          "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+          "summary": "(opens in a new tab) ← All posts Support for M4 Class Macs with Vulkan 1.4; Significant M5 Progress; Release/Progress Update December 13, 2026",
+          "titleZh": "适用于 M4 Mac 的 Linux 支持 Vulkan 1.4；M5 发布在即；Gravity Linux 版本更新",
+          "summaryZh": "（在新标签页中打开）← 所有文章。支持 M4 系列 Mac 和 Vulkan 1.4；M5 取得重大进展；版本／进展更新，2026 年 12 月 13 日",
+          "url": "https://gravitylinux.org/blog/m4-release/",
           "source": "Hacker News",
           "score": 4.32,
           "reasons": [
-            "HN分数353",
-            "讨论量157"
+            "HN分数396",
+            "讨论量185"
           ],
-          "published": "2026-12-12T21:44:48+00:00"
+          "published": "2026-12-13T19:39:58+00:00"
         },
         {
-          "title": "Ask HN: What are your favorite niche books?",
-          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: What are your favorite niche books? 266 points by Rocka24 13 hours ago | past | favorite | 345 comments In any domain, it could be learning a s…",
-          "titleZh": "Ask HN：你最喜欢哪些小众书籍？",
-          "summaryZh": "Hacker News：最新｜过往｜评论｜提问｜展示｜招聘｜提交｜登录。Ask HN：你最喜欢哪些小众书籍？Rocka24 发布于 13 小时前，获 266 分；过往｜收藏｜345 条评论。可以是任何领域的书，比如学习一门……",
-          "url": "https://news.ycombinator.com/item?id=50865757",
+          "title": "First steps on a new server",
+          "summary": "Over the last decade I’ve been playing with dozens of servers from multiple providers. These are the steps I’ve been perfecting to get up to speed fast and feel …",
+          "titleZh": "新服务器上的初步设置",
+          "summaryZh": "过去十年里，我使用过多家服务商提供的数十台服务器。以下是我不断完善的一套步骤，帮助我快速上手……",
+          "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
           "source": "Hacker News",
-          "score": 4.2,
+          "score": 4.22,
           "reasons": [
-            "HN分数266",
-            "讨论量345"
+            "HN分数437",
+            "讨论量205"
           ],
-          "published": "2026-12-12T14:19:14+00:00"
+          "published": "2026-12-13T14:28:14+00:00"
         },
         {
-          "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-          "summary": "openai/math family 384: ERH for Dedekind zeta functions, RH, GRH for primitive Dirichlet characters, Hecke and Artin L-functions",
-          "titleZh": "OpenAI 关于扩展黎曼假设的证明通过 Lean 检查",
-          "summaryZh": "openai/math 系列 384：Dedekind ζ 函数的扩展黎曼假设、黎曼假设、关于本原 Dirichlet 特征的广义黎曼假设，以及 Hecke 和 Artin L 函数的相关结果。",
-          "url": "https://math.mit.edu/~drew/erh/",
+          "title": "Ask HN: Best podcasts of 2026?",
+          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: Best podcasts of 2026? 229 points by adriancooney 14 hours ago | past | favorite | 306 comments For me: - TBPN - World War II with Tom Hanks -…",
+          "titleZh": "Ask HN：2026 年最好的播客有哪些？",
+          "summaryZh": "Hacker News：最新 | 过往 | 评论 | 提问 | 展示 | 招聘 | 提交 | 登录。Ask HN：2026 年最好的播客有哪些？由 adriancooney 发布，获得 229 分，发布于 14 小时前；过往 | 收藏 | 306 条评论。对我来说：- TBPN - 汤姆·汉克斯谈第二次世界大战 -……",
+          "url": "https://news.ycombinator.com/item?id=50876124",
           "source": "Hacker News",
-          "score": 4.18,
+          "score": 4.11,
           "reasons": [
-            "HN分数211",
-            "讨论量127"
+            "HN分数229",
+            "讨论量307"
           ],
-          "published": "2026-12-12T22:48:46+00:00"
+          "published": "2026-12-13T13:22:22+00:00"
         },
         {
-          "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-          "summary": "Products Openwall GNU/*/Linux server OS Linux Kernel Runtime Guard John the Ripper password cracker Free & Open Source for any platform in the cloud Pro for Linux Pro for macOS Wordlists for password cracking passwdqc po…",
-          "titleZh": "联发科 AP 驱动程序：可绕过 WPA2/WPA3 身份验证、恢复 SAE 密钥、发动预认证 DoS 等",
-          "summaryZh": "产品：Openwall GNU/*/Linux 服务器操作系统、Linux Kernel Runtime Guard、John the Ripper 密码破解器；适用于任何云平台的免费开源版本；Linux 专业版、macOS 专业版、密码破解词表、passwdqc……",
-          "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+          "title": "Google Fi adds Verizon as a second 5G network",
+          "summary": "Google Fi Wireless launches a super network combining two 5G carriers and millions of Wi-Fi hotspots for reliable coverage. Join Google Fi today.",
+          "titleZh": "Google Fi 新增 Verizon，作为第二个 5G 网络",
+          "summaryZh": "Google Fi Wireless 推出超级网络，整合两家 5G 运营商和数百万个 Wi-Fi 热点，提供可靠覆盖。立即加入 Google Fi。",
+          "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
           "source": "Hacker News",
-          "score": 4.05,
+          "score": 4.1,
           "reasons": [
-            "HN分数290",
-            "讨论量89"
+            "HN分数206",
+            "讨论量149"
           ],
-          "published": "2026-12-12T17:42:47+00:00"
-        },
-        {
-          "title": "Critical security update in Home Assistant 2026.12.2",
-          "summary": "Update to Home Assistant 2026.12.2 now to fix critical vulnerabilities in the orjson library. Learn how to update and what it means for remote access.",
-          "titleZh": "Home Assistant 2026.12.2 重要安全更新",
-          "summaryZh": "请立即更新至 Home Assistant 2026.12.2，以修复 orjson 库中的严重漏洞。了解如何更新，以及这对远程访问意味着什么。",
-          "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-          "source": "Hacker News",
-          "score": 4.0,
-          "reasons": [
-            "HN分数183",
-            "讨论量137"
-          ],
-          "published": "2026-12-12T17:04:55+00:00"
-        },
-        {
-          "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-          "summary": "Atmospheric projection mapping for tabletop board games. - McFredward/TableTop-Beamer",
-          "titleZh": "TableTop-Beamer：为桌面棋盘游戏打造沉浸式投影映射",
-          "summaryZh": "为桌面棋盘游戏打造沉浸式投影映射。- McFredward/TableTop-Beamer",
-          "url": "https://github.com/McFredward/TableTop-Beamer",
-          "source": "Hacker News",
-          "score": 3.94,
-          "reasons": [
-            "HN分数290",
-            "讨论量58"
-          ],
-          "published": "2026-12-12T17:02:50+00:00"
-        },
-        {
-          "title": "Cat Petting Simulator",
-          "summary": "Cat | Horse | @zubububu 頭や背中をなぞると撫でる。尻尾から外へなぞると尻尾が伸び、付け根より左に戻すと背中を撫でる。キーボードではスペースキーで背中、Tキーで尻尾を撫でる。",
-          "titleZh": "撸猫模拟器",
-          "summaryZh": "猫｜马｜@zubububu。沿着头部或背部滑动即可抚摸；从尾巴向外滑动会让尾巴伸长，从尾巴根部向左滑回则可抚摸背部。使用键盘时，按空格键抚摸背部，按 T 键抚摸尾巴。",
-          "url": "https://pet-the-cat.pages.dev/",
-          "source": "Hacker News",
-          "score": 3.88,
-          "reasons": [
-            "HN分数149",
-            "讨论量60"
-          ],
-          "published": "2026-12-12T20:19:27+00:00"
+          "published": "2026-12-13T18:56:23+00:00"
         }
       ]
     },
@@ -126,13 +128,78 @@
       "source": "https://techcrunch.com/",
       "items": [
         {
+          "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+          "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+          "titleZh": "苹果或将在 2027 年推出智能眼镜和大量 iPhone",
+          "summaryZh": "苹果将以一系列新品纪念 iPhone 问世 20 周年。",
+          "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+          "source": "TechCrunch",
+          "score": 4.44,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-13T21:51:05+00:00"
+        },
+        {
+          "title": "Claude users’ biggest request is AI safety",
+          "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+          "titleZh": "Claude 用户最迫切的诉求是 AI 安全",
+          "summaryZh": "Anthropic 询问了 490,074 名 Claude 和 Claude Code 用户，了解 AI 如何影响他们的生活，以及他们希望公司做些什么。",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "source": "TechCrunch",
+          "score": 4.38,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-13T19:33:17+00:00"
+        },
+        {
+          "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+          "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+          "titleZh": "TechCrunch Mobility：Rivian 在自动驾驶上的大赌注开始取得回报",
+          "summaryZh": "欢迎回到 TechCrunch Mobility——这里聚焦交通运输的未来，以及如今愈发重要的 AI 在其中扮演的角色。",
+          "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+          "source": "TechCrunch",
+          "score": 4.31,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-13T17:05:00+00:00"
+        },
+        {
+          "title": "There’s more to the AI viking slop that’s circulating the internet",
+          "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+          "titleZh": "网上流传的 AI 维京垃圾内容背后另有隐情",
+          "summaryZh": "这些视频让人联想到维京风格的意象，而这类意象在极右翼政治运动中挥之不去。",
+          "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+          "source": "TechCrunch",
+          "score": 4.28,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-13T16:00:00+00:00"
+        },
+        {
+          "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+          "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+          "titleZh": "研究人员发现，俄罗斯方块等电子游戏可以阻止 AI 网络攻击",
+          "summaryZh": "研究人员发现了一种不寻常的工具，或有助于应对日益严重的 AI 驱动网络攻击威胁。",
+          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+          "source": "TechCrunch",
+          "score": 4.25,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-13T15:00:00+00:00"
+        },
+        {
           "title": "Google may have paused its work with data labeling startup Mercor",
           "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
           "titleZh": "谷歌可能已暂停与数据标注初创公司 Mercor 的合作",
           "summaryZh": "这则消息表面上与针对 Mercor 在中国业务的指控无关。",
           "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
           "source": "TechCrunch",
-          "score": 4.42,
+          "score": 3.75,
           "reasons": [
             "AI"
           ],
@@ -145,85 +212,22 @@
           "summaryZh": "OpenAI 和 Anthropic 的前安全团队员工正推动制定法律，以减缓前沿 AI 的发展。他们认为，实验室内部的竞争压力削弱了确保 AI 安全的努力。",
           "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
           "source": "TechCrunch",
-          "score": 4.34,
+          "score": 3.67,
           "reasons": [
             "AI"
           ],
           "published": "2026-12-12T18:00:00+00:00"
         },
         {
-          "title": "OpenAI reportedly sees major revenue slowdown",
-          "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-          "titleZh": "据报道，OpenAI 营收大幅放缓",
-          "summaryZh": "据报道，OpenAI 11 月未能达到大部分营收目标。",
-          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-          "source": "TechCrunch",
-          "score": 4.32,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-12T17:27:55+00:00"
-        },
-        {
-          "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-          "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-          "titleZh": "Zoox 联合创始人的最新项目是一款可变形配送机器人",
-          "summaryZh": "由 Tim Kentley-Klay 联合创立的 Hyprlabs 表示，公司致力于采用一种免除客户配送费的商业模式。",
-          "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-          "source": "TechCrunch",
-          "score": 3.84,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-12T00:11:21+00:00"
-        },
-        {
-          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-          "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-          "titleZh": "SpaceX 正在其数据中心周围建造一堵 64 英尺高的墙，能平息投诉吗？",
-          "summaryZh": "SpaceX 的 Colossus 数据中心因噪音扰民遭到诉讼。也许建一堵墙就能解决问题？",
-          "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-          "source": "TechCrunch",
-          "score": 3.75,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-11T20:57:05+00:00"
-        },
-        {
-          "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-          "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
-          "titleZh": "Anthropic 联合创始人 Tom Brown 正让孩子们分享 AI 热潮的成果",
-          "summaryZh": "一位 Anthropic 创始人将赠予所有 2022 至 2026 年间出生的美国孩子一份 Anthropic 股份。",
-          "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-          "source": "TechCrunch",
-          "score": 3.69,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-11T18:35:40+00:00"
-        },
-        {
-          "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
-          "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
-          "titleZh": "布鲁克林 Pioneer Works 为举办 Palantir 派对表示“深感抱歉”",
-          "summaryZh": "Pioneer Works 仍在应对举办 Palantir 节日派对所带来的后续影响。",
-          "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
-          "source": "TechCrunch",
-          "score": 1.85,
-          "reasons": [],
-          "published": "2026-12-12T22:10:44+00:00"
-        },
-        {
-          "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-          "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
-          "titleZh": "不再沉迷 Spotify Wrapped 了？来看看这些仿品",
-          "summaryZh": "等你看完 Spotify Wrapped 2026，也认出那个神秘的音频双胞胎后，不妨看看这些其他仿品。",
-          "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+          "title": "The best apps to make new friends right now",
+          "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
+          "titleZh": "当下最适合结交新朋友的应用",
+          "summaryZh": "我们整理了一份交友应用清单，既有 BFF 这类帮助用户结识朋友的平台，也有 Timeleft 这类以活动为主的应用。",
+          "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
           "source": "TechCrunch",
           "score": 1.79,
           "reasons": [],
-          "published": "2026-12-12T20:00:00+00:00"
+          "published": "2026-12-13T20:00:00+00:00"
         }
       ]
     }
@@ -231,7 +235,7 @@
   "jobs": {
     "hn": {
       "id": "0d56c417b34c",
-      "lastRunAt": "2026-12-13T11:01:41.822770+08:00"
+      "lastRunAt": "2026-12-14T11:01:57.676323+08:00"
     }
   }
 }
