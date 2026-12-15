@@ -1,128 +1,122 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T14:30:11+08:00",
-  "date": "2026-12-14",
+  "updatedAt": "2026-12-15T14:30:50+08:00",
+  "date": "2026-12-15",
   "period": "daily",
   "source": "https://github.com/trending?since=daily",
   "repositories": [
     {
       "rank": 1,
+      "fullName": "heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "starsToday": 1514,
+      "totalStars": 105008,
+      "forks": 9975,
+      "url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "rank": 2,
       "fullName": "mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#F1E05A",
-      "starsToday": 1059,
-      "totalStars": 39463,
-      "forks": 2802,
+      "starsToday": 1527,
+      "totalStars": 40571,
+      "forks": 2687,
       "url": "https://github.com/mksglu/context-mode"
     },
     {
-      "rank": 2,
-      "fullName": "DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "language": "JavaScript",
-      "languageColor": "#F1E05A",
-      "starsToday": 1316,
-      "totalStars": 212400,
-      "forks": 12826,
-      "url": "https://github.com/DietrichGebert/ponytail"
-    },
-    {
       "rank": 3,
-      "fullName": "cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "language": "JavaScript",
-      "languageColor": "#F1E05A",
-      "starsToday": 820,
-      "totalStars": 87245,
-      "forks": 6418,
-      "url": "https://github.com/cloudflare/security-audit-skill"
+      "fullName": "abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "starsToday": 768,
+      "totalStars": 5137,
+      "forks": 704,
+      "url": "https://github.com/abhinavxd/libredesk"
     },
     {
       "rank": 4,
+      "fullName": "horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "languageColor": "#DEA584",
+      "starsToday": 85,
+      "totalStars": 13219,
+      "forks": 2523,
+      "url": "https://github.com/horizon-rust/horizon"
+    },
+    {
+      "rank": 5,
+      "fullName": "openai/skills",
+      "description": "Skills Catalog for Codex",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "starsToday": 95,
+      "totalStars": 30002,
+      "forks": 2237,
+      "url": "https://github.com/openai/skills"
+    },
+    {
+      "rank": 6,
+      "fullName": "Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS frie",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "starsToday": 496,
+      "totalStars": 80184,
+      "forks": 12455,
+      "url": "https://github.com/Alishahryar1/free-claude-code"
+    },
+    {
+      "rank": 7,
       "fullName": "twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "languageColor": "#3178C6",
-      "starsToday": 1646,
-      "totalStars": 12771,
-      "forks": 1648,
+      "starsToday": 3377,
+      "totalStars": 15776,
+      "forks": 1839,
       "url": "https://github.com/twobirdsfly/Hentai-Park"
     },
     {
-      "rank": 5,
-      "fullName": "koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "languageColor": "#3178C6",
-      "starsToday": 604,
-      "totalStars": 94404,
-      "forks": 14990,
-      "url": "https://github.com/koala73/worldmonitor"
-    },
-    {
-      "rank": 6,
-      "fullName": "KeygraphHQ/shannon",
-      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "language": "TypeScript",
-      "languageColor": "#3178C6",
-      "starsToday": 83,
-      "totalStars": 53603,
-      "forks": 6480,
-      "url": "https://github.com/KeygraphHQ/shannon"
-    },
-    {
-      "rank": 7,
+      "rank": 8,
       "fullName": "AlexsJones/llmfit",
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#DEA584",
-      "starsToday": 202,
-      "totalStars": 40364,
-      "forks": 2798,
+      "starsToday": 547,
+      "totalStars": 40886,
+      "forks": 2940,
       "url": "https://github.com/AlexsJones/llmfit"
     },
     {
-      "rank": 8,
+      "rank": 9,
+      "fullName": "KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "starsToday": 673,
+      "totalStars": 54231,
+      "forks": 6643,
+      "url": "https://github.com/KeygraphHQ/shannon"
+    },
+    {
+      "rank": 10,
       "fullName": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "starsToday": 576,
-      "totalStars": 271814,
-      "forks": 62477,
+      "starsToday": 671,
+      "totalStars": 272430,
+      "forks": 62474,
       "url": "https://github.com/NousResearch/hermes-agent"
-    },
-    {
-      "rank": 9,
-      "fullName": "shiyu-coder/Kronos",
-      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 67,
-      "totalStars": 49163,
-      "forks": 8230,
-      "url": "https://github.com/shiyu-coder/Kronos"
-    },
-    {
-      "rank": 10,
-      "fullName": "MervinPraison/PraisonAI",
-      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 31,
-      "totalStars": 10396,
-      "forks": 1935,
-      "url": "https://github.com/MervinPraison/PraisonAI"
     }
   ],
   "languages": [
-    {
-      "name": "JavaScript",
-      "count": 3,
-      "share": 30,
-      "color": "#F1E05A"
-    },
     {
       "name": "Python",
       "count": 3,
@@ -137,40 +131,49 @@
     },
     {
       "name": "Rust",
+      "count": 2,
+      "share": 20,
+      "color": "#DEA584"
+    },
+    {
+      "name": "Go",
       "count": 1,
       "share": 10,
-      "color": "#DEA584"
+      "color": "#00ADD8"
+    },
+    {
+      "name": "JavaScript",
+      "count": 1,
+      "share": 10,
+      "color": "#F1E05A"
     }
   ],
   "themes": [
     {
-      "name": "Agent systems",
-      "count": 6,
+      "name": "Developer tools",
+      "count": 4,
       "repositories": [
+        "heygen-com/hyperframes",
         "mksglu/context-mode",
-        "DietrichGebert/ponytail",
-        "cloudflare/security-audit-skill",
-        "koala73/worldmonitor"
+        "Alishahryar1/free-claude-code",
+        "KeygraphHQ/shannon"
       ]
     },
     {
       "name": "AI infrastructure",
-      "count": 4,
+      "count": 3,
       "repositories": [
-        "DietrichGebert/ponytail",
-        "KeygraphHQ/shannon",
-        "shiyu-coder/Kronos",
-        "MervinPraison/PraisonAI"
+        "heygen-com/hyperframes",
+        "Alishahryar1/free-claude-code",
+        "KeygraphHQ/shannon"
       ]
     },
     {
-      "name": "Developer tools",
-      "count": 4,
+      "name": "Agent systems",
+      "count": 2,
       "repositories": [
         "mksglu/context-mode",
-        "DietrichGebert/ponytail",
-        "cloudflare/security-audit-skill",
-        "KeygraphHQ/shannon"
+        "NousResearch/hermes-agent"
       ]
     }
   ]
