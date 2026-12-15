@@ -1,125 +1,123 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-14T11:31:21+08:00",
-  "date": "2026-12-14",
+  "updatedAt": "2026-12-15T11:30:55+08:00",
+  "date": "2026-12-15",
   "sections": [
     {
       "name": "Hacker News",
       "source": "https://news.ycombinator.com/news",
       "items": [
         {
-          "title": "Young viewers are losing interest in AI-made content",
-          "summary": "Kidscreen is a world-leading resource for kids entertainment industry news, business insights and trend analysis.",
-          "titleZh": "年轻观众正逐渐对 AI 制作的内容失去兴趣",
-          "summaryZh": "Kidscreen 是全球领先的儿童娱乐行业新闻、商业洞察和趋势分析资讯平台。",
-          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+          "title": "Skydive",
+          "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+          "titleZh": "Skydive",
+          "summaryZh": "Skydive 让 ChatGPT 能实时查看并操作你的 Mac。你可以通过文字或语音下达指令，并在它工作时引导它。",
+          "url": "https://openai.com/index/meet-skydive/",
           "source": "Hacker News",
-          "score": 6.57,
+          "score": 4.91,
           "reasons": [
-            "AI",
-            "HN分数85",
-            "讨论量95"
+            "HN分数1143",
+            "讨论量1033"
           ],
-          "published": "2026-12-14T01:37:28+00:00"
+          "published": "2026-12-14T19:02:44+00:00"
         },
         {
-          "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-          "summary": "Security researcher Xusheng Li of Vector 35 used an AI agent to scan 814 public monitor firmware images across 303 models, extracting 12 HDCP 2.x private keys …",
-          "titleZh": "AI 智能体利用 303 款显示器的密钥破解 HDMI 的 HDCP 2.x 加密",
-          "summaryZh": "Vector 35 的安全研究员 Xusheng Li 使用 AI 智能体扫描了 303 款型号的 814 个公开显示器固件镜像，提取出 12 个 HDCP 2.x 私钥……",
-          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+          "title": "DeepSeek-v4.1-Flash-1214",
+          "summary": "时间: 2026-12-14",
+          "titleZh": "DeepSeek-v4.1-Flash-1214",
+          "summaryZh": "日期：2026-12-14",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/",
           "source": "Hacker News",
-          "score": 6.32,
+          "score": 4.83,
           "reasons": [
-            "AI",
-            "HN分数464",
-            "讨论量162"
+            "HN分数1942",
+            "讨论量834"
           ],
-          "published": "2026-12-12T21:18:38+00:00"
+          "published": "2026-12-14T12:40:17+00:00"
         },
         {
-          "title": "Bild AI (YC W25) Is a Founding Product Engineer",
-          "summary": "Founding Product Engineer",
-          "titleZh": "Bild AI（YC W25）正在招聘创始产品工程师",
-          "summaryZh": "创始产品工程师",
-          "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+          "title": "HashiCorp HCP Terraform is still down after the weekend",
+          "summary": "Latest service status for HashiCorp Services",
+          "titleZh": "HashiCorp HCP Terraform 周末过后仍未恢复",
+          "summaryZh": "HashiCorp 服务的最新状态",
+          "url": "https://status.hashicorp.com",
           "source": "Hacker News",
-          "score": 4.59,
+          "score": 4.36,
           "reasons": [
-            "AI",
-            "HN分数1"
+            "HN分数581",
+            "讨论量349"
           ],
-          "published": "2026-12-13T21:00:31+00:00"
+          "published": "2026-12-14T12:58:59+00:00"
         },
         {
-          "title": "Ask HN: What are you working on? (December 2026)",
-          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: What are you working on? (December 2026) 182 points by david927 7 hours ago | past | favorite | 617 comments What are you working on? What have…",
-          "titleZh": "Ask HN：你正在做什么？（2026 年 12 月）",
-          "summaryZh": "Hacker News：最新 | 过往 | 评论 | 提问 | 展示 | 招聘 | 提交 | 登录。Ask HN：你正在做什么？（2026 年 12 月）由 david927 发布，获得 182 分，发布于 7 小时前；过往 | 收藏 | 617 条评论。你正在做什么？你有什么……",
-          "url": "https://news.ycombinator.com/item?id=50880426",
-          "source": "Hacker News",
-          "score": 4.38,
-          "reasons": [
-            "HN分数182",
-            "讨论量617"
-          ],
-          "published": "2026-12-13T19:58:37+00:00"
-        },
-        {
-          "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-          "summary": "(opens in a new tab) ← All posts Support for M4 Class Macs with Vulkan 1.4; Significant M5 Progress; Release/Progress Update December 13, 2026",
-          "titleZh": "适用于 M4 Mac 的 Linux 支持 Vulkan 1.4；M5 发布在即；Gravity Linux 版本更新",
-          "summaryZh": "（在新标签页中打开）← 所有文章。支持 M4 系列 Mac 和 Vulkan 1.4；M5 取得重大进展；版本／进展更新，2026 年 12 月 13 日",
-          "url": "https://gravitylinux.org/blog/m4-release/",
+          "title": "Gemini Agent",
+          "summary": "Google 的前沿模型 Gemini 4 Neon，引導你深入思考。體驗 Gemini Live 即時對話、處理日常任務，並將想法化為行動。",
+          "titleZh": "Gemini 智能体",
+          "summaryZh": "Google 的前沿模型 Gemini 4 Neon 引导你深入思考。体验 Gemini Live 实时对话、处理日常任务，并将想法化为行动。",
+          "url": "https://gemini.google/overview/agent/",
           "source": "Hacker News",
           "score": 4.32,
           "reasons": [
-            "HN分数396",
-            "讨论量185"
+            "HN分数447",
+            "讨论量219"
           ],
-          "published": "2026-12-13T19:39:58+00:00"
+          "published": "2026-12-14T17:12:31+00:00"
         },
         {
-          "title": "First steps on a new server",
-          "summary": "Over the last decade I’ve been playing with dozens of servers from multiple providers. These are the steps I’ve been perfecting to get up to speed fast and feel …",
-          "titleZh": "新服务器上的初步设置",
-          "summaryZh": "过去十年里，我使用过多家服务商提供的数十台服务器。以下是我不断完善的一套步骤，帮助我快速上手……",
-          "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+          "title": "Permission received from Arm to keep running this site",
+          "summary": "This site is a community resource providing documentation for the the Armv8-A and Armv9-A architectures.",
+          "titleZh": "获 Arm 许可，得以继续运营此网站",
+          "summaryZh": "本网站是一个社区资源，提供 Armv8-A 和 Armv9-A 架构的文档。",
+          "url": "https://arm.jonpalmisc.com/?date=20261214",
           "source": "Hacker News",
-          "score": 4.22,
+          "score": 4.28,
           "reasons": [
-            "HN分数437",
-            "讨论量205"
+            "HN分数729",
+            "讨论量82"
           ],
-          "published": "2026-12-13T14:28:14+00:00"
+          "published": "2026-12-14T18:28:49+00:00"
         },
         {
-          "title": "Ask HN: Best podcasts of 2026?",
-          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: Best podcasts of 2026? 229 points by adriancooney 14 hours ago | past | favorite | 306 comments For me: - TBPN - World War II with Tom Hanks -…",
-          "titleZh": "Ask HN：2026 年最好的播客有哪些？",
-          "summaryZh": "Hacker News：最新 | 过往 | 评论 | 提问 | 展示 | 招聘 | 提交 | 登录。Ask HN：2026 年最好的播客有哪些？由 adriancooney 发布，获得 229 分，发布于 14 小时前；过往 | 收藏 | 306 条评论。对我来说：- TBPN - 汤姆·汉克斯谈第二次世界大战 -……",
-          "url": "https://news.ycombinator.com/item?id=50876124",
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "summary": "It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …",
+          "titleZh": "GPT-6.3 Astra 在视频创作和 3D 建模方面表现出色",
+          "summaryZh": "它全面开放使用才约 48 小时，但现在已逐渐显而易见：OpenAI 新推出的 GPT-6.3 Astra 最令人印象深刻的能力之一，就是视频创作……",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "source": "Hacker News",
+          "score": 4.19,
+          "reasons": [
+            "HN分数223",
+            "讨论量98"
+          ],
+          "published": "2026-12-15T00:41:50+00:00"
+        },
+        {
+          "title": "No home",
+          "summary": "The computer is here for you to use. (Well, mostly you. Probably.)",
+          "titleZh": "没有归属",
+          "summaryZh": "这台电脑是给你用的。（嗯，主要是给你用。大概吧。）",
+          "url": "https://ethanmarcotte.com/wrote/no-home/",
+          "source": "Hacker News",
+          "score": 4.18,
+          "reasons": [
+            "HN分数354",
+            "讨论量127"
+          ],
+          "published": "2026-12-14T18:15:13+00:00"
+        },
+        {
+          "title": "I cut GTA Online loading times by 70% (2021)",
+          "summary": "GTA Online. Infamous for its slow loading times. Having picked up the game again to finish some of the newer heists I was shocked (/s) to discover that it still loads just as slow as the day it was re",
+          "titleZh": "我将 GTA Online 的加载时间缩短了 70%（2021）",
+          "summaryZh": "GTA Online 因加载缓慢而声名狼藉。我重新玩起这款游戏，想完成一些较新的抢劫任务，结果惊讶地（才怪）发现，它的加载速度仍和当年一样慢……",
+          "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
           "source": "Hacker News",
           "score": 4.11,
           "reasons": [
-            "HN分数229",
-            "讨论量307"
+            "HN分数284",
+            "讨论量118"
           ],
-          "published": "2026-12-13T13:22:22+00:00"
-        },
-        {
-          "title": "Google Fi adds Verizon as a second 5G network",
-          "summary": "Google Fi Wireless launches a super network combining two 5G carriers and millions of Wi-Fi hotspots for reliable coverage. Join Google Fi today.",
-          "titleZh": "Google Fi 新增 Verizon，作为第二个 5G 网络",
-          "summaryZh": "Google Fi Wireless 推出超级网络，整合两家 5G 运营商和数百万个 Wi-Fi 热点，提供可靠覆盖。立即加入 Google Fi。",
-          "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
-          "source": "Hacker News",
-          "score": 4.1,
-          "reasons": [
-            "HN分数206",
-            "讨论量149"
-          ],
-          "published": "2026-12-13T18:56:23+00:00"
+          "published": "2026-12-14T18:00:33+00:00"
         }
       ]
     },
@@ -128,106 +126,108 @@
       "source": "https://techcrunch.com/",
       "items": [
         {
-          "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-          "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-          "titleZh": "苹果或将在 2027 年推出智能眼镜和大量 iPhone",
-          "summaryZh": "苹果将以一系列新品纪念 iPhone 问世 20 周年。",
-          "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+          "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+          "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+          "titleZh": "Oracle 无视看空 AI 的投资者，称其 AI 扩建计划的资金已足以支撑至 2030 年",
+          "summaryZh": "不过，Oracle 的剩余履约义务凸显了资本支出与收入之间的差距。",
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
           "source": "TechCrunch",
-          "score": 4.44,
+          "score": 4.52,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-13T21:51:05+00:00"
+          "published": "2026-12-15T00:46:47+00:00"
         },
         {
-          "title": "Claude users’ biggest request is AI safety",
-          "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-          "titleZh": "Claude 用户最迫切的诉求是 AI 安全",
-          "summaryZh": "Anthropic 询问了 490,074 名 Claude 和 Claude Code 用户，了解 AI 如何影响他们的生活，以及他们希望公司做些什么。",
-          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+          "summary": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+          "titleZh": "Kodiak AI 开始在公共高速公路上开展商业无人驾驶卡车运输",
+          "summaryZh": "一辆无人驾驶重型卡车每天在得克萨斯州的一段高速公路上为宜家运送货物，驾驶座上没有人类安全员。",
+          "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+          "source": "TechCrunch",
+          "score": 4.48,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-14T23:13:28+00:00"
+        },
+        {
+          "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+          "summary": "Perplexity's pivot to enterprise AI is working.",
+          "titleZh": "Perplexity 在英伟达参与下融资，估值达 350 亿美元",
+          "summaryZh": "Perplexity 向企业级 AI 转型的策略正在奏效。",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+          "source": "TechCrunch",
+          "score": 4.41,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-14T20:41:52+00:00"
+        },
+        {
+          "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+          "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+          "titleZh": "OpenAI 的 Skydive 带来高速语音控制电脑操作体验",
+          "summaryZh": "Skydive 让你可以直接通过语音操控电脑上的 OpenAI 模型。",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
           "source": "TechCrunch",
           "score": 4.38,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-13T19:33:17+00:00"
+          "published": "2026-12-14T19:38:11+00:00"
         },
         {
-          "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
-          "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-          "titleZh": "TechCrunch Mobility：Rivian 在自动驾驶上的大赌注开始取得回报",
-          "summaryZh": "欢迎回到 TechCrunch Mobility——这里聚焦交通运输的未来，以及如今愈发重要的 AI 在其中扮演的角色。",
-          "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+          "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+          "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+          "titleZh": "Apple 称 Siri Recap 和 Live Rewind 不会随最新软件更新推出",
+          "summaryZh": "Apple 表示，正在继续完善 Audio Intelligence 功能，同时在其应用和设备中推出新的 Siri AI 工具。",
+          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+          "source": "TechCrunch",
+          "score": 4.38,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-14T19:32:28+00:00"
+        },
+        {
+          "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+          "summary": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
+          "titleZh": "AI 电力需求持续攀升，Antares Nuclear 不到 5 个月融资 9.35 亿美元",
+          "summaryZh": "核裂变初创公司 Antares Nuclear 刚宣布完成 4.65 亿美元 D 轮融资，将用于推进为美国军方建造小型模块化反应堆的计划。",
+          "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+          "source": "TechCrunch",
+          "score": 4.37,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-14T19:13:47+00:00"
+        },
+        {
+          "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+          "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+          "titleZh": "Kara 融资 820 万美元，计划用实验室培育钻石为 AI 芯片散热",
+          "summaryZh": "为 AI 芯片散热已成为行业最棘手、成本最高的瓶颈之一。",
+          "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
           "source": "TechCrunch",
           "score": 4.31,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-13T17:05:00+00:00"
+          "published": "2026-12-14T17:00:00+00:00"
         },
         {
-          "title": "There’s more to the AI viking slop that’s circulating the internet",
-          "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-          "titleZh": "网上流传的 AI 维京垃圾内容背后另有隐情",
-          "summaryZh": "这些视频让人联想到维京风格的意象，而这类意象在极右翼政治运动中挥之不去。",
-          "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+          "title": "Google’s new Gemini agent takes on Muse and Instinct",
+          "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+          "titleZh": "Google 全新 Gemini 智能体挑战 Muse 和 Instinct",
+          "summaryZh": "Google 正向美国、加拿大、澳大利亚和韩国的用户开放这款全新的 Gemini 智能体。",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
           "source": "TechCrunch",
-          "score": 4.28,
+          "score": 4.31,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-13T16:00:00+00:00"
-        },
-        {
-          "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-          "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-          "titleZh": "研究人员发现，俄罗斯方块等电子游戏可以阻止 AI 网络攻击",
-          "summaryZh": "研究人员发现了一种不寻常的工具，或有助于应对日益严重的 AI 驱动网络攻击威胁。",
-          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-          "source": "TechCrunch",
-          "score": 4.25,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-13T15:00:00+00:00"
-        },
-        {
-          "title": "Google may have paused its work with data labeling startup Mercor",
-          "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-          "titleZh": "谷歌可能已暂停与数据标注初创公司 Mercor 的合作",
-          "summaryZh": "这则消息表面上与针对 Mercor 在中国业务的指控无关。",
-          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-          "source": "TechCrunch",
-          "score": 3.75,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-12T20:50:56+00:00"
-        },
-        {
-          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-          "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-          "titleZh": "OpenAI 和 Anthropic 前安全团队成员转向立法者，试图约束前雇主",
-          "summaryZh": "OpenAI 和 Anthropic 的前安全团队员工正推动制定法律，以减缓前沿 AI 的发展。他们认为，实验室内部的竞争压力削弱了确保 AI 安全的努力。",
-          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-          "source": "TechCrunch",
-          "score": 3.67,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-12T18:00:00+00:00"
-        },
-        {
-          "title": "The best apps to make new friends right now",
-          "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
-          "titleZh": "当下最适合结交新朋友的应用",
-          "summaryZh": "我们整理了一份交友应用清单，既有 BFF 这类帮助用户结识朋友的平台，也有 Timeleft 这类以活动为主的应用。",
-          "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
-          "source": "TechCrunch",
-          "score": 1.79,
-          "reasons": [],
-          "published": "2026-12-13T20:00:00+00:00"
+          "published": "2026-12-14T17:00:00+00:00"
         }
       ]
     }
@@ -235,7 +235,7 @@
   "jobs": {
     "hn": {
       "id": "0d56c417b34c",
-      "lastRunAt": "2026-12-14T11:01:57.676323+08:00"
+      "lastRunAt": "2026-12-15T11:01:51.263714+08:00"
     }
   }
 }
