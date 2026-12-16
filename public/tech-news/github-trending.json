@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T14:30:50+08:00",
-  "date": "2026-12-15",
+  "updatedAt": "2026-12-16T14:30:55+08:00",
+  "date": "2026-12-16",
   "period": "daily",
   "source": "https://github.com/trending?since=daily",
   "repositories": [
     {
       "rank": 1,
+      "fullName": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "starsToday": 1685,
+      "totalStars": 16642,
+      "forks": 2941,
+      "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+      "rank": 2,
       "fullName": "heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178C6",
-      "starsToday": 1514,
-      "totalStars": 105008,
-      "forks": 9975,
+      "starsToday": 3193,
+      "totalStars": 107260,
+      "forks": 10114,
       "url": "https://github.com/heygen-com/hyperframes"
     },
     {
-      "rank": 2,
-      "fullName": "mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "language": "JavaScript",
-      "languageColor": "#F1E05A",
-      "starsToday": 1527,
-      "totalStars": 40571,
-      "forks": 2687,
-      "url": "https://github.com/mksglu/context-mode"
-    },
-    {
       "rank": 3,
-      "fullName": "abhinavxd/libredesk",
-      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "starsToday": 768,
-      "totalStars": 5137,
-      "forks": 704,
-      "url": "https://github.com/abhinavxd/libredesk"
+      "fullName": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "starsToday": 672,
+      "totalStars": 273184,
+      "forks": 62596,
+      "url": "https://github.com/NousResearch/hermes-agent"
     },
     {
       "rank": 4,
@@ -44,76 +44,76 @@
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
       "languageColor": "#DEA584",
-      "starsToday": 85,
-      "totalStars": 13219,
-      "forks": 2523,
+      "starsToday": 1216,
+      "totalStars": 14223,
+      "forks": 2566,
       "url": "https://github.com/horizon-rust/horizon"
     },
     {
       "rank": 5,
-      "fullName": "openai/skills",
-      "description": "Skills Catalog for Codex",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 95,
-      "totalStars": 30002,
-      "forks": 2237,
-      "url": "https://github.com/openai/skills"
-    },
-    {
-      "rank": 6,
-      "fullName": "Alishahryar1/free-claude-code",
-      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS frie",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 496,
-      "totalStars": 80184,
-      "forks": 12455,
-      "url": "https://github.com/Alishahryar1/free-claude-code"
-    },
-    {
-      "rank": 7,
       "fullName": "twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "languageColor": "#3178C6",
-      "starsToday": 3377,
-      "totalStars": 15776,
-      "forks": 1839,
+      "starsToday": 2654,
+      "totalStars": 17777,
+      "forks": 2067,
       "url": "https://github.com/twobirdsfly/Hentai-Park"
     },
     {
+      "rank": 6,
+      "fullName": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "languageColor": "#89E051",
+      "starsToday": 588,
+      "totalStars": 338719,
+      "forks": 30212,
+      "url": "https://github.com/obra/superpowers"
+    },
+    {
+      "rank": 7,
+      "fullName": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "starsToday": 968,
+      "totalStars": 41379,
+      "forks": 2735,
+      "url": "https://github.com/mksglu/context-mode"
+    },
+    {
       "rank": 8,
-      "fullName": "AlexsJones/llmfit",
-      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-      "language": "Rust",
-      "languageColor": "#DEA584",
-      "starsToday": 547,
-      "totalStars": 40886,
-      "forks": 2940,
-      "url": "https://github.com/AlexsJones/llmfit"
+      "fullName": "shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "starsToday": 76,
+      "totalStars": 49547,
+      "forks": 8284,
+      "url": "https://github.com/shiyu-coder/Kronos"
     },
     {
       "rank": 9,
-      "fullName": "KeygraphHQ/shannon",
-      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "language": "TypeScript",
-      "languageColor": "#3178C6",
-      "starsToday": 673,
-      "totalStars": 54231,
-      "forks": 6643,
-      "url": "https://github.com/KeygraphHQ/shannon"
+      "fullName": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "languageColor": "#89E051",
+      "starsToday": 953,
+      "totalStars": 348620,
+      "forks": 29607,
+      "url": "https://github.com/mattpocock/skills"
     },
     {
       "rank": 10,
-      "fullName": "NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 671,
-      "totalStars": 272430,
-      "forks": 62474,
-      "url": "https://github.com/NousResearch/hermes-agent"
+      "fullName": "danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "languageColor": "#DEA584",
+      "starsToday": 621,
+      "totalStars": 2034,
+      "forks": 227,
+      "url": "https://github.com/danieldaeschle/rusty-teams"
     }
   ],
   "languages": [
@@ -124,22 +124,22 @@
       "color": "#3572A5"
     },
     {
-      "name": "TypeScript",
-      "count": 3,
-      "share": 30,
-      "color": "#3178C6"
-    },
-    {
       "name": "Rust",
       "count": 2,
       "share": 20,
       "color": "#DEA584"
     },
     {
-      "name": "Go",
-      "count": 1,
-      "share": 10,
-      "color": "#00ADD8"
+      "name": "Shell",
+      "count": 2,
+      "share": 20,
+      "color": "#89E051"
+    },
+    {
+      "name": "TypeScript",
+      "count": 2,
+      "share": 20,
+      "color": "#3178C6"
     },
     {
       "name": "JavaScript",
@@ -150,30 +150,29 @@
   ],
   "themes": [
     {
-      "name": "Developer tools",
+      "name": "Agent systems",
       "count": 4,
       "repositories": [
-        "heygen-com/hyperframes",
+        "BitterSecurity/Decepticon",
+        "NousResearch/hermes-agent",
         "mksglu/context-mode",
-        "Alishahryar1/free-claude-code",
-        "KeygraphHQ/shannon"
+        "mattpocock/skills"
       ]
     },
     {
       "name": "AI infrastructure",
-      "count": 3,
+      "count": 2,
       "repositories": [
         "heygen-com/hyperframes",
-        "Alishahryar1/free-claude-code",
-        "KeygraphHQ/shannon"
+        "shiyu-coder/Kronos"
       ]
     },
     {
-      "name": "Agent systems",
+      "name": "Developer tools",
       "count": 2,
       "repositories": [
-        "mksglu/context-mode",
-        "NousResearch/hermes-agent"
+        "heygen-com/hyperframes",
+        "mksglu/context-mode"
       ]
     }
   ]
