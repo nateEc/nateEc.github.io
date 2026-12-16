@@ -1,123 +1,125 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-15T11:30:55+08:00",
-  "date": "2026-12-15",
+  "updatedAt": "2026-12-16T11:31:15+08:00",
+  "date": "2026-12-16",
   "sections": [
     {
       "name": "Hacker News",
       "source": "https://news.ycombinator.com/news",
       "items": [
         {
-          "title": "Skydive",
-          "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-          "titleZh": "Skydive",
-          "summaryZh": "Skydive 让 ChatGPT 能实时查看并操作你的 Mac。你可以通过文字或语音下达指令，并在它工作时引导它。",
-          "url": "https://openai.com/index/meet-skydive/",
+          "title": "AI was cheap until we couldn't work without it",
+          "summary": "Four years after ChatGPT arrived as a free research preview, OpenAI has introduced a computer assistant that could consume $18 to $20 in purchased credits",
+          "titleZh": "AI 曾经很便宜，直到我们离不开它",
+          "summaryZh": "ChatGPT 以免费研究预览版推出四年后，OpenAI 推出了一款电脑助理，使用者购买的额度可能会消耗 18 至 20 美元。",
+          "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
           "source": "Hacker News",
-          "score": 4.91,
+          "score": 6.64,
           "reasons": [
-            "HN分数1143",
-            "讨论量1033"
+            "AI",
+            "HN分数110",
+            "讨论量159"
           ],
-          "published": "2026-12-14T19:02:44+00:00"
+          "published": "2026-12-15T21:57:34+00:00"
         },
         {
-          "title": "DeepSeek-v4.1-Flash-1214",
-          "summary": "时间: 2026-12-14",
-          "titleZh": "DeepSeek-v4.1-Flash-1214",
-          "summaryZh": "日期：2026-12-14",
-          "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+          "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+          "summary": "Filling the gaps in our knowledge of the cosmos — from the origins of the universe to the mysterious dark energy pulling it apart — requires not just…",
+          "titleZh": "AI 模型能创造性思考吗？科学家用虚构宇宙来一探究竟",
+          "summaryZh": "要填补我们对宇宙认知中的空白——从宇宙起源到将宇宙撕裂的神秘暗能量——需要的不只是……",
+          "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
           "source": "Hacker News",
-          "score": 4.83,
+          "score": 6.15,
           "reasons": [
-            "HN分数1942",
-            "讨论量834"
+            "AI",
+            "HN分数37",
+            "讨论量33"
           ],
-          "published": "2026-12-14T12:40:17+00:00"
+          "published": "2026-12-16T01:02:34+00:00"
         },
         {
-          "title": "HashiCorp HCP Terraform is still down after the weekend",
-          "summary": "Latest service status for HashiCorp Services",
-          "titleZh": "HashiCorp HCP Terraform 周末过后仍未恢复",
-          "summaryZh": "HashiCorp 服务的最新状态",
-          "url": "https://status.hashicorp.com",
+          "title": "Researcher releases iOS zero-day after no response from Apple",
+          "summary": "Contribute to lostfnm/hotd0g development by creating an account on GitHub.",
+          "titleZh": "研究人员在苹果未作回应后公布 iOS 零日漏洞",
+          "summaryZh": "在 GitHub 上创建账户，为 lostfnm/hotd0g 项目贡献代码。",
+          "url": "https://github.com/lostfnm/hotd0g",
           "source": "Hacker News",
-          "score": 4.36,
+          "score": 4.94,
           "reasons": [
-            "HN分数581",
-            "讨论量349"
+            "HN分数1863",
+            "讨论量955"
           ],
-          "published": "2026-12-14T12:58:59+00:00"
+          "published": "2026-12-15T16:03:32+00:00"
         },
         {
-          "title": "Gemini Agent",
-          "summary": "Google 的前沿模型 Gemini 4 Neon，引導你深入思考。體驗 Gemini Live 即時對話、處理日常任務，並將想法化為行動。",
-          "titleZh": "Gemini 智能体",
-          "summaryZh": "Google 的前沿模型 Gemini 4 Neon 引导你深入思考。体验 Gemini Live 实时对话、处理日常任务，并将想法化为行动。",
-          "url": "https://gemini.google/overview/agent/",
+          "title": "OpenPilot 1.0",
+          "summary": "Ten years after the launch of the openpilot alpha, openpilot 1.0 is here: steering, gas, and brakes from one end-to-end driving model.",
+          "titleZh": "OpenPilot 1.0 现已发布",
+          "summaryZh": "openpilot alpha 版推出十年后，openpilot 1.0 正式发布：由一个端到端驾驶模型统一控制方向、油门和刹车。",
+          "url": "https://blog.comma.ai/openpilot1.0/",
           "source": "Hacker News",
-          "score": 4.32,
+          "score": 4.49,
           "reasons": [
-            "HN分数447",
-            "讨论量219"
+            "HN分数639",
+            "讨论量245"
           ],
-          "published": "2026-12-14T17:12:31+00:00"
+          "published": "2026-12-15T19:14:36+00:00"
         },
         {
-          "title": "Permission received from Arm to keep running this site",
-          "summary": "This site is a community resource providing documentation for the the Armv8-A and Armv9-A architectures.",
-          "titleZh": "获 Arm 许可，得以继续运营此网站",
-          "summaryZh": "本网站是一个社区资源，提供 Armv8-A 和 Armv9-A 架构的文档。",
-          "url": "https://arm.jonpalmisc.com/?date=20261214",
+          "title": "We call upon Congress to protect open source and open-weight A.I.",
+          "summary": "Knowledge is not contraband. Code is expression. The freedom to learn, create, and innovate is fundamental to a free society.",
+          "titleZh": "我们呼吁国会保护开源和开放权重 AI",
+          "summaryZh": "知识不是违禁品。代码是一种表达。学习、创造和创新的自由，是自由社会的根本。",
+          "url": "https://openintelligence.foundation/protect-open-models/",
           "source": "Hacker News",
-          "score": 4.28,
+          "score": 4.46,
           "reasons": [
-            "HN分数729",
-            "讨论量82"
+            "HN分数399",
+            "讨论量183"
           ],
-          "published": "2026-12-14T18:28:49+00:00"
+          "published": "2026-12-16T00:36:57+00:00"
         },
         {
-          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-          "summary": "It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …",
-          "titleZh": "GPT-6.3 Astra 在视频创作和 3D 建模方面表现出色",
-          "summaryZh": "它全面开放使用才约 48 小时，但现在已逐渐显而易见：OpenAI 新推出的 GPT-6.3 Astra 最令人印象深刻的能力之一，就是视频创作……",
-          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: Are you using your co-workers vibecoded tools? 249 points by ex-aws-dude 9 hours ago | past | favorite | 227 comments I'm probably not alone in…",
+          "titleZh": "Ask HN：你们在用同事用氛围编程做出的工具吗？",
+          "summaryZh": "Hacker News：最新 | 过往 | 评论 | 提问 | 展示 | 招聘 | 投稿 | 登录。Ask HN：你们在用同事用氛围编程做出的工具吗？249 票，ex-aws-dude 发布于 9 小时前 | 过往 | 收藏 | 227 条评论。我想我应该不是唯一一个……",
+          "url": "https://news.ycombinator.com/item?id=50908326",
           "source": "Hacker News",
-          "score": 4.19,
+          "score": 4.2,
           "reasons": [
-            "HN分数223",
-            "讨论量98"
+            "HN分数249",
+            "讨论量227"
           ],
-          "published": "2026-12-15T00:41:50+00:00"
+          "published": "2026-12-15T18:02:09+00:00"
         },
         {
-          "title": "No home",
-          "summary": "The computer is here for you to use. (Well, mostly you. Probably.)",
-          "titleZh": "没有归属",
-          "summaryZh": "这台电脑是给你用的。（嗯，主要是给你用。大概吧。）",
-          "url": "https://ethanmarcotte.com/wrote/no-home/",
+          "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+          "summary": "Health100 is a health app and web platform connecting health records, prescriptions, appointments and benefits with Haio, your personal AI health assistant.",
+          "titleZh": "隐私与安全声明：Health100 个人健康记录隐私政策",
+          "summaryZh": "Health100 是一款健康应用和网络平台，可将健康记录、处方、预约和福利与个人 AI 健康助理 Haio 连接起来。",
+          "url": "https://www.health100.com/phr_privacy_policy",
           "source": "Hacker News",
-          "score": 4.18,
+          "score": 4.2,
           "reasons": [
-            "HN分数354",
-            "讨论量127"
+            "HN分数342",
+            "讨论量100"
           ],
-          "published": "2026-12-14T18:15:13+00:00"
+          "published": "2026-12-15T20:48:44+00:00"
         },
         {
-          "title": "I cut GTA Online loading times by 70% (2021)",
-          "summary": "GTA Online. Infamous for its slow loading times. Having picked up the game again to finish some of the newer heists I was shocked (/s) to discover that it still loads just as slow as the day it was re",
-          "titleZh": "我将 GTA Online 的加载时间缩短了 70%（2021）",
-          "summaryZh": "GTA Online 因加载缓慢而声名狼藉。我重新玩起这款游戏，想完成一些较新的抢劫任务，结果惊讶地（才怪）发现，它的加载速度仍和当年一样慢……",
-          "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+          "title": "Gemini Decision 2",
+          "summary": "Google releases Gemini Decision 2, delivering faster multimodal routing, lower latency, and 256K context support. See what's new.",
+          "titleZh": "Gemini Decision 2 发布",
+          "summaryZh": "Google 发布 Gemini Decision 2，带来更快的多模态路由、更低的延迟，并支持 256K 上下文。了解新功能。",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
           "source": "Hacker News",
           "score": 4.11,
           "reasons": [
-            "HN分数284",
-            "讨论量118"
+            "HN分数244",
+            "讨论量84"
           ],
-          "published": "2026-12-14T18:00:33+00:00"
+          "published": "2026-12-15T22:07:20+00:00"
         }
       ]
     },
@@ -126,108 +128,106 @@
       "source": "https://techcrunch.com/",
       "items": [
         {
-          "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
-          "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-          "titleZh": "Oracle 无视看空 AI 的投资者，称其 AI 扩建计划的资金已足以支撑至 2030 年",
-          "summaryZh": "不过，Oracle 的剩余履约义务凸显了资本支出与收入之间的差距。",
-          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+          "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+          "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+          "titleZh": "Allstate 终于承认，大规模技术故障由 AI 驱动的网络攻击所致",
+          "summaryZh": "这家保险巨头表示，仍在调查事件的范围和影响，但坚称预计不会造成重大财务影响。",
+          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
           "source": "TechCrunch",
-          "score": 4.52,
+          "score": 4.5,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-15T00:46:47+00:00"
+          "published": "2026-12-15T23:48:41+00:00"
         },
         {
-          "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
-          "summary": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
-          "titleZh": "Kodiak AI 开始在公共高速公路上开展商业无人驾驶卡车运输",
-          "summaryZh": "一辆无人驾驶重型卡车每天在得克萨斯州的一段高速公路上为宜家运送货物，驾驶座上没有人类安全员。",
-          "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+          "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+          "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+          "titleZh": "OpenAI 安全审计方之一 Goodfire 融资 2 亿美元，估值达 21 亿美元",
+          "summaryZh": "Goodfire 于 2024 年创立，是 OpenAI 最近聘请的少数几家公司之一，负责帮助其更好地理解并控制所开发的强大模型。",
+          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
           "source": "TechCrunch",
-          "score": 4.48,
+          "score": 4.49,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-14T23:13:28+00:00"
+          "published": "2026-12-15T23:35:00+00:00"
         },
         {
-          "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-          "summary": "Perplexity's pivot to enterprise AI is working.",
-          "titleZh": "Perplexity 在英伟达参与下融资，估值达 350 亿美元",
-          "summaryZh": "Perplexity 向企业级 AI 转型的策略正在奏效。",
-          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+          "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+          "titleZh": "Nvidia 推出首款开放权重决策模型，加入对 Jev 的挑战",
+          "summaryZh": "尽管世界许多人仍在议论 Nvidia 首席执行官声誉下滑一事，该公司的员工仍持续工作并推出产品，其中包括其首款决策模型。",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "source": "TechCrunch",
+          "score": 4.43,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-15T21:34:10+00:00"
+        },
+        {
+          "title": "A new kind of cyberattack is targeting coding agents",
+          "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+          "titleZh": "一种新型网络攻击正瞄准编程智能体",
+          "summaryZh": "这种病毒会篡改目标的配置文件，而 AI 智能体每次启动会话时都会读取这些文件。",
+          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
           "source": "TechCrunch",
           "score": 4.41,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-14T20:41:52+00:00"
+          "published": "2026-12-15T20:49:47+00:00"
         },
         {
-          "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-          "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-          "titleZh": "OpenAI 的 Skydive 带来高速语音控制电脑操作体验",
-          "summaryZh": "Skydive 让你可以直接通过语音操控电脑上的 OpenAI 模型。",
-          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "title": "Will a cuter robot get physical AI into homes faster?",
+          "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+          "titleZh": "更可爱的机器人能让具身 AI 更快走进家庭吗？",
+          "summaryZh": "Tuesday Labs 押注于一款可爱、亲切的机器人，认为它将比长得像终结者的机器人更快进入家庭。",
+          "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
           "source": "TechCrunch",
-          "score": 4.38,
+          "score": 4.41,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-14T19:38:11+00:00"
+          "published": "2026-12-15T20:28:45+00:00"
         },
         {
-          "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-          "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-          "titleZh": "Apple 称 Siri Recap 和 Live Rewind 不会随最新软件更新推出",
-          "summaryZh": "Apple 表示，正在继续完善 Audio Intelligence 功能，同时在其应用和设备中推出新的 Siri AI 工具。",
-          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+          "title": "AI agents are running into a busywork problem",
+          "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+          "titleZh": "AI 智能体正遭遇繁琐事务难题",
+          "summaryZh": "AI 智能体群体已取得令人瞩目的成果，但很难判断它们实际完成了多少工作。",
+          "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
           "source": "TechCrunch",
-          "score": 4.38,
+          "score": 4.39,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-14T19:32:28+00:00"
+          "published": "2026-12-15T19:48:51+00:00"
         },
         {
-          "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
-          "summary": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
-          "titleZh": "AI 电力需求持续攀升，Antares Nuclear 不到 5 个月融资 9.35 亿美元",
-          "summaryZh": "核裂变初创公司 Antares Nuclear 刚宣布完成 4.65 亿美元 D 轮融资，将用于推进为美国军方建造小型模块化反应堆的计划。",
-          "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+          "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+          "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra.",
+          "titleZh": "AI、自动驾驶与机器人技术正影响通用汽车 CEO 接班计划",
+          "summaryZh": "自动驾驶汽车行业先驱 Sterling Anderson 已升任总裁，并将直接向董事长兼首席执行官 Mary Barra 汇报。",
+          "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
           "source": "TechCrunch",
-          "score": 4.37,
+          "score": 4.3,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-14T19:13:47+00:00"
+          "published": "2026-12-15T16:50:53+00:00"
         },
         {
-          "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-          "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-          "titleZh": "Kara 融资 820 万美元，计划用实验室培育钻石为 AI 芯片散热",
-          "summaryZh": "为 AI 芯片散热已成为行业最棘手、成本最高的瓶颈之一。",
-          "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+          "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+          "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+          "titleZh": "三位红杉资本前投资人募资 3.35 亿美元，计划投资 20 家印度创始企业",
+          "summaryZh": "这家风险投资公司计划支持印度创始人，初始投资金额为 500 万至 3000 万美元。",
+          "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
           "source": "TechCrunch",
-          "score": 4.31,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-14T17:00:00+00:00"
-        },
-        {
-          "title": "Google’s new Gemini agent takes on Muse and Instinct",
-          "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-          "titleZh": "Google 全新 Gemini 智能体挑战 Muse 和 Instinct",
-          "summaryZh": "Google 正向美国、加拿大、澳大利亚和韩国的用户开放这款全新的 Gemini 智能体。",
-          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-          "source": "TechCrunch",
-          "score": 4.31,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-14T17:00:00+00:00"
+          "score": 1.92,
+          "reasons": [],
+          "published": "2026-12-16T00:30:00+00:00"
         }
       ]
     }
@@ -235,7 +235,7 @@
   "jobs": {
     "hn": {
       "id": "0d56c417b34c",
-      "lastRunAt": "2026-12-15T11:01:51.263714+08:00"
+      "lastRunAt": "2026-12-16T11:01:38.407191+08:00"
     }
   }
 }
