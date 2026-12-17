@@ -1,125 +1,125 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-16T11:31:15+08:00",
-  "date": "2026-12-16",
+  "updatedAt": "2026-12-17T11:31:39+08:00",
+  "date": "2026-12-17",
   "sections": [
     {
       "name": "Hacker News",
       "source": "https://news.ycombinator.com/news",
       "items": [
         {
-          "title": "AI was cheap until we couldn't work without it",
-          "summary": "Four years after ChatGPT arrived as a free research preview, OpenAI has introduced a computer assistant that could consume $18 to $20 in purchased credits",
-          "titleZh": "AI 曾经很便宜，直到我们离不开它",
-          "summaryZh": "ChatGPT 以免费研究预览版推出四年后，OpenAI 推出了一款电脑助理，使用者购买的额度可能会消耗 18 至 20 美元。",
-          "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+          "title": "AI undermines decades of research on effective problem solving",
+          "summary": "Problem-solving research from biology, art, & industrial design contradicts our current AI trajectory",
+          "titleZh": "AI 正在削弱数十年来关于有效解决问题的研究成果",
+          "summaryZh": "来自生物学、艺术和工业设计领域的解决问题研究，与当前 AI 的发展方向相悖。",
+          "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
           "source": "Hacker News",
-          "score": 6.64,
+          "score": 6.83,
           "reasons": [
             "AI",
-            "HN分数110",
-            "讨论量159"
-          ],
-          "published": "2026-12-15T21:57:34+00:00"
-        },
-        {
-          "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
-          "summary": "Filling the gaps in our knowledge of the cosmos — from the origins of the universe to the mysterious dark energy pulling it apart — requires not just…",
-          "titleZh": "AI 模型能创造性思考吗？科学家用虚构宇宙来一探究竟",
-          "summaryZh": "要填补我们对宇宙认知中的空白——从宇宙起源到将宇宙撕裂的神秘暗能量——需要的不只是……",
-          "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-          "source": "Hacker News",
-          "score": 6.15,
-          "reasons": [
-            "AI",
-            "HN分数37",
-            "讨论量33"
-          ],
-          "published": "2026-12-16T01:02:34+00:00"
-        },
-        {
-          "title": "Researcher releases iOS zero-day after no response from Apple",
-          "summary": "Contribute to lostfnm/hotd0g development by creating an account on GitHub.",
-          "titleZh": "研究人员在苹果未作回应后公布 iOS 零日漏洞",
-          "summaryZh": "在 GitHub 上创建账户，为 lostfnm/hotd0g 项目贡献代码。",
-          "url": "https://github.com/lostfnm/hotd0g",
-          "source": "Hacker News",
-          "score": 4.94,
-          "reasons": [
-            "HN分数1863",
-            "讨论量955"
-          ],
-          "published": "2026-12-15T16:03:32+00:00"
-        },
-        {
-          "title": "OpenPilot 1.0",
-          "summary": "Ten years after the launch of the openpilot alpha, openpilot 1.0 is here: steering, gas, and brakes from one end-to-end driving model.",
-          "titleZh": "OpenPilot 1.0 现已发布",
-          "summaryZh": "openpilot alpha 版推出十年后，openpilot 1.0 正式发布：由一个端到端驾驶模型统一控制方向、油门和刹车。",
-          "url": "https://blog.comma.ai/openpilot1.0/",
-          "source": "Hacker News",
-          "score": 4.49,
-          "reasons": [
-            "HN分数639",
-            "讨论量245"
-          ],
-          "published": "2026-12-15T19:14:36+00:00"
-        },
-        {
-          "title": "We call upon Congress to protect open source and open-weight A.I.",
-          "summary": "Knowledge is not contraband. Code is expression. The freedom to learn, create, and innovate is fundamental to a free society.",
-          "titleZh": "我们呼吁国会保护开源和开放权重 AI",
-          "summaryZh": "知识不是违禁品。代码是一种表达。学习、创造和创新的自由，是自由社会的根本。",
-          "url": "https://openintelligence.foundation/protect-open-models/",
-          "source": "Hacker News",
-          "score": 4.46,
-          "reasons": [
             "HN分数399",
-            "讨论量183"
+            "讨论量177"
           ],
-          "published": "2026-12-16T00:36:57+00:00"
+          "published": "2026-12-16T16:23:17+00:00"
         },
         {
-          "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: Are you using your co-workers vibecoded tools? 249 points by ex-aws-dude 9 hours ago | past | favorite | 227 comments I'm probably not alone in…",
-          "titleZh": "Ask HN：你们在用同事用氛围编程做出的工具吗？",
-          "summaryZh": "Hacker News：最新 | 过往 | 评论 | 提问 | 展示 | 招聘 | 投稿 | 登录。Ask HN：你们在用同事用氛围编程做出的工具吗？249 票，ex-aws-dude 发布于 9 小时前 | 过往 | 收藏 | 227 条评论。我想我应该不是唯一一个……",
-          "url": "https://news.ycombinator.com/item?id=50908326",
+          "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+          "summary": "A playground for life",
+          "titleZh": "Show HN：我 80 岁了，用 AI 搭建了一个智慧游乐场",
+          "summaryZh": "一个探索人生的游乐场。",
+          "url": "https://wisdomtable.ai/",
           "source": "Hacker News",
-          "score": 4.2,
+          "score": 6.44,
           "reasons": [
-            "HN分数249",
-            "讨论量227"
+            "AI",
+            "HN分数152",
+            "讨论量34"
           ],
-          "published": "2026-12-15T18:02:09+00:00"
+          "published": "2026-12-16T23:02:25+00:00"
         },
         {
-          "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-          "summary": "Health100 is a health app and web platform connecting health records, prescriptions, appointments and benefits with Haio, your personal AI health assistant.",
-          "titleZh": "隐私与安全声明：Health100 个人健康记录隐私政策",
-          "summaryZh": "Health100 是一款健康应用和网络平台，可将健康记录、处方、预约和福利与个人 AI 健康助理 Haio 连接起来。",
-          "url": "https://www.health100.com/phr_privacy_policy",
+          "title": "The end of Anna's Archive",
+          "summary": "Due to what appears to be an enforcement action, we are locked out of our servers. The volunteering team is fine, but without our servers or access to the data, we are unable to continue operations. This will likely be t…",
+          "titleZh": "Anna's Archive 的终结",
+          "summaryZh": "由于似乎遭遇了执法行动，我们无法访问自己的服务器。志愿团队安然无恙，但没有服务器，也无法访问数据，我们无法继续运营。这很可能是……",
+          "url": "https://annas-archive.gl/",
           "source": "Hacker News",
-          "score": 4.2,
+          "score": 5.01,
           "reasons": [
-            "HN分数342",
-            "讨论量100"
+            "HN分数2525",
+            "讨论量617"
           ],
-          "published": "2026-12-15T20:48:44+00:00"
+          "published": "2026-12-16T18:58:40+00:00"
         },
         {
-          "title": "Gemini Decision 2",
-          "summary": "Google releases Gemini Decision 2, delivering faster multimodal routing, lower latency, and 256K context support. See what's new.",
-          "titleZh": "Gemini Decision 2 发布",
-          "summaryZh": "Google 发布 Gemini Decision 2，带来更快的多模态路由、更低的延迟，并支持 256K 上下文。了解新功能。",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving 554 points by slopinthebag 3 hours ago | past | favorite | 228 comments…",
+          "titleZh": "告诉 HN：加拿大刚通过了摧毁隐私的 C-22 法案，企业正在离开",
+          "summaryZh": "Hacker News：最新｜过去｜评论｜提问｜展示｜工作｜提交｜登录。告诉 HN：加拿大刚通过了摧毁隐私的 C-22 法案，企业正在离开。slopinthebag 发布于 3 小时前，获 554 分；过去｜收藏｜228 条评论……",
+          "url": "https://news.ycombinator.com/item?id=50927980",
           "source": "Hacker News",
-          "score": 4.11,
+          "score": 4.56,
           "reasons": [
-            "HN分数244",
-            "讨论量84"
+            "HN分数556",
+            "讨论量230"
           ],
-          "published": "2026-12-15T22:07:20+00:00"
+          "published": "2026-12-16T23:44:46+00:00"
+        },
+        {
+          "title": "Own Your Phone",
+          "summary": "Bank, public services and identity applications are excluding non-factory systems, restricting how we can use OUR phone",
+          "titleZh": "掌控自己的手机",
+          "summaryZh": "银行、公共服务和身份验证应用正在排斥非出厂系统，限制我们使用自己的手机。",
+          "url": "https://www.ownyourphone.org/",
+          "source": "Hacker News",
+          "score": 4.55,
+          "reasons": [
+            "HN分数786",
+            "讨论量240"
+          ],
+          "published": "2026-12-16T19:58:25+00:00"
+        },
+        {
+          "title": "Micron and Apple expand partnership with American-made memory",
+          "summary": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
+          "titleZh": "Micron 与 Apple 扩大合作伙伴关系，采用美国制造的存储器",
+          "summaryZh": "Micron Technology, Inc. 与 Apple 今日宣布达成一系列战略协议，以扩大双方长期以来的合作伙伴关系。",
+          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+          "source": "Hacker News",
+          "score": 4.22,
+          "reasons": [
+            "HN分数442",
+            "讨论量203"
+          ],
+          "published": "2026-12-16T14:29:14+00:00"
+        },
+        {
+          "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+          "summary": "An app the user had refused the camera got live camera frames anyway. It sent the sourceToken of a camera source made for Apple",
+          "titleZh": "在 iOS 上，点按“不允许”并未阻止应用访问摄像头",
+          "summaryZh": "用户拒绝摄像头权限后，应用仍然获取到了实时摄像头画面。它将为 Apple 创建的摄像头源的 sourceToken 发送了出去。",
+          "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+          "source": "Hacker News",
+          "score": 4.17,
+          "reasons": [
+            "HN分数363",
+            "讨论量101"
+          ],
+          "published": "2026-12-16T19:19:40+00:00"
+        },
+        {
+          "title": "Opensky – Open-source alternative to OpenAI Skydive",
+          "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. - saadkamal/opensky",
+          "titleZh": "Opensky——OpenAI Skydive 的开源替代方案",
+          "summaryZh": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 开源替代方案。通过语音或文字配合 ChatGPT 或 Gemini Live 控制桌面，也可使用 Ollama 和 Whisper 离线运行。- saadkamal/opensky",
+          "url": "https://github.com/saadkamal/opensky",
+          "source": "Hacker News",
+          "score": 4.15,
+          "reasons": [
+            "HN分数452",
+            "讨论量118"
+          ],
+          "published": "2026-12-16T15:19:06+00:00"
         }
       ]
     },
@@ -128,106 +128,106 @@
       "source": "https://techcrunch.com/",
       "items": [
         {
-          "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-          "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-          "titleZh": "Allstate 终于承认，大规模技术故障由 AI 驱动的网络攻击所致",
-          "summaryZh": "这家保险巨头表示，仍在调查事件的范围和影响，但坚称预计不会造成重大财务影响。",
-          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+          "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+          "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+          "titleZh": "Meta 的 Muse 现可生成图像和视频，节日期间恐将充斥 AI 垃圾内容",
+          "summaryZh": "Meta 的 Muse 智能体用户现在可以生成图像和视频，并在这家社交媒体巨头旗下的多个应用中分享。",
+          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
           "source": "TechCrunch",
-          "score": 4.5,
+          "score": 4.53,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-15T23:48:41+00:00"
+          "published": "2026-12-17T01:09:22+00:00"
         },
         {
-          "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-          "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-          "titleZh": "OpenAI 安全审计方之一 Goodfire 融资 2 亿美元，估值达 21 亿美元",
-          "summaryZh": "Goodfire 于 2024 年创立，是 OpenAI 最近聘请的少数几家公司之一，负责帮助其更好地理解并控制所开发的强大模型。",
-          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own…",
+          "titleZh": "前 AI 研究人员指称 OpenAI 和 Anthropic 为保持竞争力而放宽安全标准",
+          "summaryZh": "OpenAI 和 Anthropic 前研究人员的宣誓陈述引发质疑：商业压力、员工经济利益和激烈竞争是否会削弱这些公司监督自身行为的能力……",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
           "source": "TechCrunch",
-          "score": 4.49,
+          "score": 4.51,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-15T23:35:00+00:00"
+          "published": "2026-12-17T00:21:58+00:00"
         },
         {
-          "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-          "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-          "titleZh": "Nvidia 推出首款开放权重决策模型，加入对 Jev 的挑战",
-          "summaryZh": "尽管世界许多人仍在议论 Nvidia 首席执行官声誉下滑一事，该公司的员工仍持续工作并推出产品，其中包括其首款决策模型。",
-          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "title": "Google launches Titanium, its first dedicated frontier cyber model",
+          "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+          "titleZh": "Google 推出 Titanium，这是其首款专用前沿网络安全模型",
+          "summaryZh": "据 Google 称，这款首个专用前沿网络安全模型能力强大，曾帮助研究人员发现关键系统中的零日漏洞。",
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
           "source": "TechCrunch",
-          "score": 4.43,
+          "score": 4.45,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-15T21:34:10+00:00"
+          "published": "2026-12-16T22:01:11+00:00"
         },
         {
-          "title": "A new kind of cyberattack is targeting coding agents",
-          "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-          "titleZh": "一种新型网络攻击正瞄准编程智能体",
-          "summaryZh": "这种病毒会篡改目标的配置文件，而 AI 智能体每次启动会话时都会读取这些文件。",
-          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+          "title": "State AGs say they don’t need new laws to rein in frontier AI",
+          "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+          "titleZh": "各州总检察长称，无需新法律也能遏制前沿 AI",
+          "summaryZh": "四位州总检察长正援引长期存在的过失、公共妨害等法律，叫停可能带来危险的前沿 AI 开发，而非等待立法者通过新的安全法案。",
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
           "source": "TechCrunch",
           "score": 4.41,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-15T20:49:47+00:00"
+          "published": "2026-12-16T20:48:54+00:00"
         },
         {
-          "title": "Will a cuter robot get physical AI into homes faster?",
-          "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-          "titleZh": "更可爱的机器人能让具身 AI 更快走进家庭吗？",
-          "summaryZh": "Tuesday Labs 押注于一款可爱、亲切的机器人，认为它将比长得像终结者的机器人更快进入家庭。",
-          "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+          "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI a…",
+          "summary": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
+          "titleZh": "加州大学伯克利分校教授推出平台，帮助学者在 AI 时代保护并发表研究成果",
+          "summaryZh": "天文学教授 Josh Bloom 搭建了一个适配 AI 的平台，让学者能够更快发表更多论文，同时不必担心 AI 实验室窥探他们的研究成果。",
+          "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
           "source": "TechCrunch",
           "score": 4.41,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-15T20:28:45+00:00"
+          "published": "2026-12-16T20:40:08+00:00"
         },
         {
-          "title": "AI agents are running into a busywork problem",
-          "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-          "titleZh": "AI 智能体正遭遇繁琐事务难题",
-          "summaryZh": "AI 智能体群体已取得令人瞩目的成果，但很难判断它们实际完成了多少工作。",
-          "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+          "title": "The unfolding Jensen Huang scandal: a timeline",
+          "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+          "titleZh": "Jensen Huang 风波持续发酵：事件时间线",
+          "summaryZh": "我们更新了这份时间线，梳理 Nvidia 联合创始人兼 CEO Jensen Huang 辞职及复职以来发生的事件。",
+          "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
           "source": "TechCrunch",
-          "score": 4.39,
+          "score": 4.41,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-15T19:48:51+00:00"
+          "published": "2026-12-16T20:40:00+00:00"
         },
         {
-          "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
-          "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra.",
-          "titleZh": "AI、自动驾驶与机器人技术正影响通用汽车 CEO 接班计划",
-          "summaryZh": "自动驾驶汽车行业先驱 Sterling Anderson 已升任总裁，并将直接向董事长兼首席执行官 Mary Barra 汇报。",
-          "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
+          "title": "Muse arrives on Meta AI glasses in the US",
+          "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+          "titleZh": "Muse 登陆美国市场的 Meta AI 眼镜",
+          "summaryZh": "此次升级将允许佩戴者使用 Muse 连接的应用和服务、在不同设备间继续对话，并设置自定义唤醒词。",
+          "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
           "source": "TechCrunch",
-          "score": 4.3,
+          "score": 4.41,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-15T16:50:53+00:00"
+          "published": "2026-12-16T20:38:07+00:00"
         },
         {
-          "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
-          "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
-          "titleZh": "三位红杉资本前投资人募资 3.35 亿美元，计划投资 20 家印度创始企业",
-          "summaryZh": "这家风险投资公司计划支持印度创始人，初始投资金额为 500 万至 3000 万美元。",
-          "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+          "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+          "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+          "titleZh": "Apple 自家零售员工都觉得 Vision Pro“像一款已经停摆的产品”",
+          "summaryZh": "Apple 的 269 家门店中，只有 3 家还在上架 Vision Pro。",
+          "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
           "source": "TechCrunch",
-          "score": 1.92,
+          "score": 1.94,
           "reasons": [],
-          "published": "2026-12-16T00:30:00+00:00"
+          "published": "2026-12-17T01:25:21+00:00"
         }
       ]
     }
@@ -235,7 +235,7 @@
   "jobs": {
     "hn": {
       "id": "0d56c417b34c",
-      "lastRunAt": "2026-12-16T11:01:38.407191+08:00"
+      "lastRunAt": "2026-12-17T11:02:19.758268+08:00"
     }
   }
 }
