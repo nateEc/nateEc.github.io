@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN" data-article="skydive-realtime-agent">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fa">
+  <title>Skydive：一个实时桌面 Agent，怎样在你改口时停得下来？ · Nathan Shan</title>
+  <meta name="description" content="从持续观察、动作延迟和执行边界拆解 Skydive，讨论如何设计、衡量一个真正可打断的桌面 Agent。">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Skydive：一个实时桌面 Agent，怎样在你改口时停得下来？">
+  <meta property="og:description" content="响应得快，不等于停得下来。用延迟账本和中断测试拆解实时 Agent。">
+  <meta property="og:url" content="https://nateec.github.io/blog/skydive-realtime-agent.html">
+  <meta property="og:image" content="https://nateec.github.io/og-image.png">
+  <meta property="og:locale" content="zh_CN">
+  <link rel="canonical" href="https://nateec.github.io/blog/skydive-realtime-agent.html">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=20260907">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20260907">
+  <script src="/theme-init.js"></script>
+  <script src="/blog/reading-motion.js" defer></script>
+  <link rel="stylesheet" href="/blog/blog-shell.css">
+  <link rel="stylesheet" href="/blog/essay.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Skydive：一个实时桌面 Agent，怎样在你改口时停得下来？","inLanguage":"zh-CN","datePublished":"2026-12-17","author":{"@type":"Person","name":"Nathan Shan","url":"https://nateec.github.io/"},"mainEntityOfPage":"https://nateec.github.io/blog/skydive-realtime-agent.html"}</script>
+</head>
+<body>
+  <a class="article-skip" href="#article-content">跳到正文</a>
+  <nav class="portfolio-nav" aria-label="作品集导航">
+    <a class="portfolio-brand" href="/"><img src="/images/nav-portrait-20261023.webp" width="32" height="32" alt="">Nathan Shan</a>
+    <div class="portfolio-links">
+      <a href="/#work">案例</a><a href="/#blog">文章</a><a href="/#contact">联系</a>
+      <button class="portfolio-theme-button" type="button" data-theme-toggle data-label-dark="切换到深色模式" data-label-light="切换到浅色模式" aria-label="切换到深色模式" aria-pressed="false">
+        <svg class="portfolio-theme-icon portfolio-theme-icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.2A8.4 8.4 0 0 1 8.8 3.8 8.5 8.5 0 1 0 20.2 15.2Z"/></svg>
+        <svg class="portfolio-theme-icon portfolio-theme-icon--sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.4"/><path d="M12 2.5v2M12 19.5v2M4.5 12h-2M21.5 12h-2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/></svg>
+      </button>
+    </div>
+  </nav>
+  <main id="article-content">
+    <header class="essay-hero">
+      <a class="essay-back" href="/#blog">← 返回文章目录</a>
+      <p class="essay-eyebrow">AGENT ENGINEERING <span>/</span> 06</p>
+      <h1>Skydive：一个实时桌面 Agent，怎样在你改口时停得下来？</h1>
+      <p class="essay-deck">从看见屏幕到落下点击，中间那段时间，决定了用户能不能把方向盘拿回来。</p>
+      <div class="essay-meta"><span>Nathan Shan</span><span>中文 · 技术笔记</span><span><time datetime="2026-12-17">2026.12.17</time></span></div>
+    </header>
+    <div class="essay-layout">
+      <aside class="essay-sidebar">
+        <nav class="essay-toc" aria-label="本文目录">
+          <p>ON THIS PAGE <span>/ 本文目录</span></p>
+          <ol>
+            <li><a href="#observe"><span>01</span>让屏幕持续更新</a></li>
+            <li><a href="#latency"><span>02</span>算清一次点击的时间</a></li>
+            <li><a href="#commit"><span>03</span>让旧动作在生效前停住</a></li>
+            <li><a href="#evaluate"><span>04</span>把「停得下来」写进测试</a></li>
+          </ol>
+        </nav>
+      </aside>
+      <article class="essay-prose" aria-label="文章正文">
+        <div class="essay-intro">
+          <p>想象你正在整理一份报告，让桌面助手把附件发出去。它已经填好了收件人，鼠标正移向「发送」。你发现附件还是旧版，立刻补了一句：「先别发，换成刚导出的那份。」</p>
+          <p>你不需要它推倒重来：收件人可以保留，附件需要换，排队的发送动作必须作废。我觉得这比「它每秒能点几次」更能说明 <a href="https://openai.com/index/meet-skydive/">Skydive</a> 带来的变化。用户会根据屏幕上正在发生的事改主意，所以系统要让新的意图在旧动作生效前追得上它。</p>
+        </div>
+
+        <section aria-labelledby="observe">
+          <h2 id="observe"><span>01 /</span>屏幕不必等模型来问</h2>
+          <p>传统截图循环很像隔着一扇门操作：拿一张图，决定点哪里，点完再敲门要下一张。就算网络连接一直开着，「等下一次截图请求」仍然占一个回合。Skydive 的公开方案把观测和执行解开：桌面画面连续传入，动作进行时也能更新；语音模式下，音频以 token 流进入模型。页面正在切换，系统也可以继续接收你的下一句话。</p>
+          <p>这给了 Agent 更及时的输入，却没替它决定哪条画面还新鲜。一个按钮在弹窗打开后换了位置，即使执行器拿到了精确坐标，早一帧的判断也可能点错。对我来说，连续观察真正值钱的地方是：<strong>把检查焦点、目标位置和用户最新指令的机会留到动作快要生效时。</strong></p>
+          <p>这里说的是产品公开描述和由此得到的工程推论。<a href="https://developers.openai.com/api/docs/models/gpt-6.1-terra">Terra 的公开模型接口</a>列出的输入模态与桌面产品不同。不能据此认定它们走同一条链路，也不能从演示倒推出 Skydive 的传输协议、训练方式或缓存策略。</p>
+        </section>
+
+        <section aria-labelledby="latency">
+          <h2 id="latency"><span>02 /</span>点击快，和事情做完快，是两笔账</h2>
+          <p><a href="https://openai.com/index/meet-skydive/#a-new-era-of-computing">OpenAI 的对照实验</a>把「看到新信息再点击」和「做完一项任务」分开测。相对原有 ChatGPT 电脑操作的 Terra Fast 档，Skydive 默认档和最快档在前一项分别快了 17 倍与 26 倍；在 OSWorld 2.1 上，单项任务从约 11 分钟缩到约 2 分钟，成功率相近。前一组是响应测试，后一组还要等软件加载、页面变化和多步操作。</p>
+          <p>动作指令也能单独算一笔账。假设一个执行器允许两种方式描述同一次点击，模型以每秒 50 个 token 的恒定速率生成。从首个 token 到末个 token，中间有 N − 1 个间隔。用 <code>o200k_base</code> 分词，可以得到下面这组示例：</p>
+          <figure class="essay-example">
+            <figcaption>等义点击指令的解码时间估算</figcaption>
+            <table aria-label="两种点击指令的 token 数和估算耗时">
+              <thead><tr><th scope="col">指令</th><th scope="col">Token</th><th scope="col">首末间隔</th></tr></thead>
+              <tbody>
+                <tr><td><code>{"action":"click","x":640,"y":360}</code></td><td>13</td><td>240 ms</td></tr>
+                <tr><td><code>click 640,360</code></td><td>5</td><td>80 ms</td></tr>
+              </tbody>
+            </table>
+            <small>差值 160 ms，仅为示例的解码差。不含首 token 等待、传输、检查和执行，也不是 Skydive 的内部格式或实测数据。</small>
+          </figure>
+          <p>模型说得短，不意味着执行器必须收一串未经检查的文本。可以让模型给出紧凑意图，由运行时解析和校验；像屏幕标注这样的反馈，也可以让模型决定圈哪里，再由本地绘制和排版。把判断和呈现分开，用户更早看得到它要做什么，执行器也不必等模型描述每一帧。</p>
+        </section>
+
+        <section aria-labelledby="commit">
+          <h2 id="commit"><span>03 /</span>真正要停的是尚未生效的动作</h2>
+          <p>回到附件的例子。移动光标、选文件、点击发送，三件事的后果不同。如果把它们打包成一条不可中断的命令，模型收到「先别发」也只能等整包执行完。拆成小动作后，可以保留已经完成的草稿编辑，只拦住下一次提交。</p>
+          <p>如果我来设计执行层，会给每轮意图一个版本号。语音或键盘修正进来后，撤销旧版本的待执行动作；哪怕某个旧点击晚到，提交前也要再核对版本、焦点和授权。已经生效的操作另算：取消不能收回已发出的邮件，运行时得把「没执行」「已执行」「结果未知」区分开。这是设计示例，不是对 Skydive 内部队列的描述。</p>
+          <p>公开资料里有两个值得保留的边界。<a href="https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac">Mac 使用指南</a>区分了移动鼠标后的暂停与点击 Stop 结束任务，有些在途动作仍可能继续。<a href="https://deploymentsafety.openai.com/gpt-6-1-terra/skydive">系统卡</a>则披露了动作前的两级同步检查：先快速筛查，需要时再升级复核。越能快速操作，就越要把「什么时候停」当作运行时的设计问题。</p>
+        </section>
+
+        <section aria-labelledby="evaluate">
+          <h2 id="evaluate"><span>04 /</span>怎样验证它确实听进了「别发」？</h2>
+          <p>我会先搭一个不会真的发邮件的测试界面，在选附件前、点击前和提交后分别插入改口，再模拟旧点击比新指令更晚到达。记录首次正确反馈和停止的 P50、P95，同时记录提交前收到取消却仍误发的比例。最终状态也要检查：收件人是否还是同一个、附件是否换对、草稿是否仍然没发。</p>
+          <p>判断标准很简单：<strong>下一条不该发生的动作没有发生；已经发生的动作，用户也能看得明白。</strong>这是我最想从 Skydive 带回 Agent Harness 设计里的东西。一个助手不只是要来得及做，还要来得及把控制权交回来。</p>
+        </section>
+
+        <footer class="essay-source">
+          <p>PRIMARY SOURCES / 技术出处</p>
+          <p><a href="https://openai.com/index/meet-skydive/">Skydive 发布说明</a> · <a href="https://deploymentsafety.openai.com/gpt-6-1-terra/skydive">GPT-6.1 Terra 系统卡附录</a> · <a href="https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac">Mac 使用指南</a> · <a href="https://developers.openai.com/api/docs/models/gpt-6.1-terra">Terra 接口说明</a> · <a href="https://github.com/openai/tiktoken">tiktoken</a></p>
+        </footer>
+      </article>
+    </div>
+  </main>
+  <aside class="article-return"><span>Nathan Shan · 技术笔记</span><a href="/#blog">← 返回文章目录</a></aside>
+</body>
+</html>

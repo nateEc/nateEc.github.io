@@ -8,6 +8,21 @@ type LocalizedText = { en: string; zh: string }
 
 const posts = [
   {
+    number: '06',
+    date: '2026.12.17',
+    category: { en: 'Real-time agents · Chinese', zh: '实时 Agent · 中文' },
+    title: {
+      en: 'What Skydive Teaches Us About Interruptible Agents',
+      zh: 'Skydive：一个实时桌面 Agent，怎样在你改口时停得下来？',
+    },
+    summary: {
+      en: 'Why continuous observation, small actions, and a clear commit boundary matter more than cursor speed alone. Includes a worked token-latency example and an interruption test plan.',
+      zh: '从连续观察、轻量动作到执行前的最后一道检查：拆解实时桌面 Agent 怎样跟上用户改口，以及该用什么指标验证它真的停住了。',
+    },
+    tags: ['Agent Harness', 'Computer Use', 'Latency'],
+    href: '/blog/skydive-realtime-agent.html',
+  },
+  {
     number: '05',
     date: '2026.10.23',
     category: { en: 'Collected reading · Chinese', zh: '精选阅读 · 中文' },

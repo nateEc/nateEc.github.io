@@ -33,6 +33,16 @@ a:focus-visible { outline: 3px solid var(--portfolio-blue); outline-offset: 5px;
 .essay-prose h2 > span { display: block; margin-bottom: 14px; color: var(--portfolio-blue); font: 11px var(--portfolio-mono); letter-spacing: .1em; }
 .essay-source { margin-top: 66px; padding: 24px 0 0; border-top: 1px solid var(--portfolio-line); color: var(--portfolio-muted); font-size: 12px; line-height: 1.85; }
 .essay-source p:first-child { margin-bottom: 10px; color: var(--portfolio-blue); font-family: var(--portfolio-mono); }
+.essay-example { margin: 1.8em 0; padding: clamp(14px, 3vw, 24px); border: 1px solid var(--portfolio-line); border-radius: 4px; background: var(--portfolio-surface); }
+.essay-example figcaption { margin-bottom: 12px; color: var(--portfolio-muted); font-size: 14px; }
+.essay-example table { width: 100%; border-collapse: collapse; text-align: left; font-size: 14px; line-height: 1.6; }
+.essay-example :is(th, td) { padding: 10px 8px; border-bottom: 1px solid var(--portfolio-line); vertical-align: top; }
+.essay-example td:not(:first-child) { font-variant-numeric: tabular-nums; }
+.essay-example code { font-family: var(--portfolio-mono); }
+.essay-example small { display: block; margin-top: 12px; color: var(--portfolio-muted); line-height: 1.7; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
 @media(max-width: 900px) {
   .essay-layout { grid-template-columns: minmax(0, 760px); justify-content: center; gap: 36px; }
   .essay-toc { position: static; }

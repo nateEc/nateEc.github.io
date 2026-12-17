@@ -50,6 +50,7 @@ const requiredFiles = [
   'dist/demos/yt-dub/dubbed-zh.vtt',
   'dist/demos/yt-dub/run-report.json',
   'dist/blog/blog-shell.css',
+  'dist/blog/skydive-realtime-agent.html',
   'dist/blog/ai-harness-summary.html',
   'dist/blog/skill-sedimentation-strategy.html',
   'dist/blog/skill-sedimentation-algorithm.html',
