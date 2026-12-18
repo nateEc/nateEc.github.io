@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T14:30:28+08:00",
-  "date": "2026-12-17",
+  "updatedAt": "2026-12-18T14:30:11+08:00",
+  "date": "2026-12-18",
   "period": "daily",
   "source": "https://github.com/trending?since=daily",
   "repositories": [
@@ -11,109 +11,109 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#F1E05A",
-      "starsToday": 620,
-      "totalStars": 10419,
-      "forks": 1282,
+      "starsToday": 1248,
+      "totalStars": 11538,
+      "forks": 1356,
       "url": "https://github.com/openai/plugins"
     },
     {
       "rank": 2,
-      "fullName": "danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "language": "Rust",
-      "languageColor": "#DEA584",
-      "starsToday": 825,
-      "totalStars": 2734,
-      "forks": 296,
-      "url": "https://github.com/danieldaeschle/rusty-teams"
-    },
-    {
-      "rank": 3,
-      "fullName": "heygen-com/hyperframes",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "language": "TypeScript",
-      "languageColor": "#3178C6",
-      "starsToday": 2118,
-      "totalStars": 108995,
-      "forks": 10159,
-      "url": "https://github.com/heygen-com/hyperframes"
-    },
-    {
-      "rank": 4,
-      "fullName": "shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "language": "HTML",
-      "languageColor": "#E34C26",
-      "starsToday": 753,
-      "totalStars": 71622,
-      "forks": 7046,
-      "url": "https://github.com/shanraisshan/claude-code-best-practice"
-    },
-    {
-      "rank": 5,
       "fullName": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89E051",
-      "starsToday": 1313,
-      "totalStars": 349950,
-      "forks": 29679,
+      "starsToday": 1347,
+      "totalStars": 351155,
+      "forks": 29774,
       "url": "https://github.com/mattpocock/skills"
     },
     {
+      "rank": 3,
+      "fullName": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "languageColor": "#E34C26",
+      "starsToday": 1265,
+      "totalStars": 72800,
+      "forks": 7114,
+      "url": "https://github.com/shanraisshan/claude-code-best-practice"
+    },
+    {
+      "rank": 4,
+      "fullName": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "starsToday": 265,
+      "totalStars": 6167,
+      "forks": 653,
+      "url": "https://github.com/google-gemini/gemini-skills"
+    },
+    {
+      "rank": 5,
+      "fullName": "danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "languageColor": "#DEA584",
+      "starsToday": 670,
+      "totalStars": 3124,
+      "forks": 333,
+      "url": "https://github.com/danieldaeschle/rusty-teams"
+    },
+    {
       "rank": 6,
+      "fullName": "gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "starsToday": 385,
+      "totalStars": 41033,
+      "forks": 2253,
+      "url": "https://github.com/gofiber/fiber"
+    },
+    {
+      "rank": 7,
+      "fullName": "commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "starsToday": 218,
+      "totalStars": 65504,
+      "forks": 11590,
+      "url": "https://github.com/commaai/openpilot"
+    },
+    {
+      "rank": 8,
+      "fullName": "aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "starsToday": 369,
+      "totalStars": 40893,
+      "forks": 1083,
+      "url": "https://github.com/aquasecurity/trivy"
+    },
+    {
+      "rank": 9,
+      "fullName": "Zaneris/passenger",
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "language": "C#",
+      "languageColor": "#8B949E",
+      "starsToday": 386,
+      "totalStars": 2214,
+      "forks": 155,
+      "url": "https://github.com/Zaneris/passenger"
+    },
+    {
+      "rank": 10,
       "fullName": "BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "starsToday": 2614,
-      "totalStars": 18264,
-      "forks": 3139,
+      "starsToday": 1419,
+      "totalStars": 19415,
+      "forks": 3273,
       "url": "https://github.com/BitterSecurity/Decepticon"
-    },
-    {
-      "rank": 7,
-      "fullName": "Zaneris/passenger",
-      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-      "language": "C#",
-      "languageColor": "#8B949E",
-      "starsToday": 523,
-      "totalStars": 1968,
-      "forks": 143,
-      "url": "https://github.com/Zaneris/passenger"
-    },
-    {
-      "rank": 8,
-      "fullName": "horizon-rust/horizon",
-      "description": "Minecraft 26.3 rewritten in Rust.",
-      "language": "Rust",
-      "languageColor": "#DEA584",
-      "starsToday": 1040,
-      "totalStars": 14953,
-      "forks": 2519,
-      "url": "https://github.com/horizon-rust/horizon"
-    },
-    {
-      "rank": 9,
-      "fullName": "jamwithai/production-agentic-rag-course",
-      "description": "",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 173,
-      "totalStars": 11029,
-      "forks": 2363,
-      "url": "https://github.com/jamwithai/production-agentic-rag-course"
-    },
-    {
-      "rank": 10,
-      "fullName": "vllm-project/vllm-ascend",
-      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 6,
-      "totalStars": 3411,
-      "forks": 3056,
-      "url": "https://github.com/vllm-project/vllm-ascend"
     }
   ],
   "languages": [
@@ -124,10 +124,10 @@
       "color": "#3572A5"
     },
     {
-      "name": "Rust",
+      "name": "Go",
       "count": 2,
       "share": 20,
-      "color": "#DEA584"
+      "color": "#00ADD8"
     },
     {
       "name": "C#",
@@ -148,34 +148,35 @@
       "color": "#F1E05A"
     },
     {
+      "name": "Rust",
+      "count": 1,
+      "share": 10,
+      "color": "#DEA584"
+    },
+    {
       "name": "Shell",
       "count": 1,
       "share": 10,
       "color": "#89E051"
-    },
-    {
-      "name": "TypeScript",
-      "count": 1,
-      "share": 10,
-      "color": "#3178C6"
     }
   ],
   "themes": [
     {
       "name": "Agent systems",
-      "count": 3,
+      "count": 4,
       "repositories": [
         "mattpocock/skills",
-        "BitterSecurity/Decepticon",
-        "Zaneris/passenger"
+        "google-gemini/gemini-skills",
+        "Zaneris/passenger",
+        "BitterSecurity/Decepticon"
       ]
     },
     {
       "name": "Developer tools",
       "count": 3,
       "repositories": [
-        "heygen-com/hyperframes",
         "shanraisshan/claude-code-best-practice",
+        "aquasecurity/trivy",
         "Zaneris/passenger"
       ]
     },
@@ -183,8 +184,8 @@
       "name": "AI infrastructure",
       "count": 2,
       "repositories": [
-        "heygen-com/hyperframes",
-        "jamwithai/production-agentic-rag-course"
+        "google-gemini/gemini-skills",
+        "Zaneris/passenger"
       ]
     }
   ]
