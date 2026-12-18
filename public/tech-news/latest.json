@@ -1,125 +1,123 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-17T11:31:39+08:00",
-  "date": "2026-12-17",
+  "updatedAt": "2026-12-18T11:31:26+08:00",
+  "date": "2026-12-18",
   "sections": [
     {
       "name": "Hacker News",
       "source": "https://news.ycombinator.com/news",
       "items": [
         {
-          "title": "AI undermines decades of research on effective problem solving",
-          "summary": "Problem-solving research from biology, art, & industrial design contradicts our current AI trajectory",
-          "titleZh": "AI 正在削弱数十年来关于有效解决问题的研究成果",
-          "summaryZh": "来自生物学、艺术和工业设计领域的解决问题研究，与当前 AI 的发展方向相悖。",
-          "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+          "title": "Mistral 5 Nano and Flash",
+          "summary": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
+          "titleZh": "Mistral 5 Nano 和 Flash",
+          "summaryZh": "面向企业的强大 AI 平台。借助开放模型定制、微调并部署 AI 助手、自主智能体和多模态 AI。",
+          "url": "https://mistral.ai/news/mistral-5/",
           "source": "Hacker News",
-          "score": 6.83,
+          "score": 4.63,
+          "reasons": [
+            "HN分数1057",
+            "讨论量293"
+          ],
+          "published": "2026-12-17T18:33:57+00:00"
+        },
+        {
+          "title": "Bill C-22's passage is a generational mistake",
+          "summary": "OpenMedia works to keep the Internet open, affordable, and surveillance-free. We create community-driven campaigns to engage, educate, and empower people to safeguard the Internet.",
+          "titleZh": "通过 C-22 号法案是一个贻害一代人的错误",
+          "summaryZh": "OpenMedia 致力于维护开放、普惠且不受监控的互联网。我们发起由社群推动的行动，吸引、教育并赋能大众，共同守护互联网。",
+          "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+          "source": "Hacker News",
+          "score": 4.61,
+          "reasons": [
+            "HN分数1324",
+            "讨论量365"
+          ],
+          "published": "2026-12-17T14:24:52+00:00"
+        },
+        {
+          "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+          "summary": "Sprites is the AI ads agent. It runs Google, Meta, Microsoft, LinkedIn, TikTok and Reddit ads, makes the creative, researches competitors and handles SEO, with approval on every change. Over $80M in ad spend is managed o…",
+          "titleZh": "Sprites（YC W22）正在旧金山招聘 AI 广告智能体工程师",
+          "summaryZh": "Sprites 是一款 AI 广告智能体，可运营 Google、Meta、Microsoft、LinkedIn、TikTok 和 Reddit 广告，制作创意内容、研究竞争对手并处理 SEO，所有变更均须经批准。它管理着超过 8000 万美元的广告支出……",
+          "url": "https://www.workatastartup.com/jobs/131519",
+          "source": "Hacker News",
+          "score": 4.59,
           "reasons": [
             "AI",
-            "HN分数399",
-            "讨论量177"
+            "HN分数1"
           ],
-          "published": "2026-12-16T16:23:17+00:00"
+          "published": "2026-12-17T21:00:10+00:00"
         },
         {
-          "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-          "summary": "A playground for life",
-          "titleZh": "Show HN：我 80 岁了，用 AI 搭建了一个智慧游乐场",
-          "summaryZh": "一个探索人生的游乐场。",
-          "url": "https://wisdomtable.ai/",
+          "title": "Goodbye Electron: Native desktop and web on Rune",
+          "summary": "Up to 100× faster, as low as 40 MB CPU / 90 MB GPU in Windows Task Manager, and up to 40% smaller installers. We ditched Electron for Rust on Rune with fluid…",
+          "titleZh": "告别 Electron：在 Rune 上打造原生桌面端和网页端",
+          "summaryZh": "速度最高提升 100 倍；在 Windows 任务管理器中，CPU 占用最低可至 40 MB、GPU 占用最低可至 90 MB；安装包体积最多缩小 40%。我们弃用 Electron，改用 Rust 在 Rune 上构建，带来流畅……",
+          "url": "https://opencode.ai/changelog/v2.6.0",
           "source": "Hacker News",
-          "score": 6.44,
+          "score": 4.57,
           "reasons": [
-            "AI",
-            "HN分数152",
-            "讨论量34"
+            "HN分数838",
+            "讨论量486"
           ],
-          "published": "2026-12-16T23:02:25+00:00"
+          "published": "2026-12-17T15:01:06+00:00"
         },
         {
-          "title": "The end of Anna's Archive",
-          "summary": "Due to what appears to be an enforcement action, we are locked out of our servers. The volunteering team is fine, but without our servers or access to the data, we are unable to continue operations. This will likely be t…",
-          "titleZh": "Anna's Archive 的终结",
-          "summaryZh": "由于似乎遭遇了执法行动，我们无法访问自己的服务器。志愿团队安然无恙，但没有服务器，也无法访问数据，我们无法继续运营。这很可能是……",
-          "url": "https://annas-archive.gl/",
+          "title": "Claude Conjectures",
+          "summary": "An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them.",
+          "titleZh": "Claude 推想",
+          "summaryZh": "一个开放目录，收录我们的科学家借助 Claude 在生物学领域发现的有前景的创意；另提供最高 1 亿美元的资助，支持科学家深入研究这些创意。",
+          "url": "https://www.anthropic.com/conjectures",
           "source": "Hacker News",
-          "score": 5.01,
+          "score": 4.42,
           "reasons": [
-            "HN分数2525",
-            "讨论量617"
+            "HN分数519",
+            "讨论量304"
           ],
-          "published": "2026-12-16T18:58:40+00:00"
+          "published": "2026-12-17T17:05:34+00:00"
         },
         {
-          "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving 554 points by slopinthebag 3 hours ago | past | favorite | 228 comments…",
-          "titleZh": "告诉 HN：加拿大刚通过了摧毁隐私的 C-22 法案，企业正在离开",
-          "summaryZh": "Hacker News：最新｜过去｜评论｜提问｜展示｜工作｜提交｜登录。告诉 HN：加拿大刚通过了摧毁隐私的 C-22 法案，企业正在离开。slopinthebag 发布于 3 小时前，获 554 分；过去｜收藏｜228 条评论……",
-          "url": "https://news.ycombinator.com/item?id=50927980",
+          "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: Google disabled my company's billing mail out of the blue 647 points by natezwe 13 hours ago | past | favorite | 249 comments Hey, Long time lu…",
+          "titleZh": "Ask HN：Google 突然停用了我公司的账单邮箱",
+          "summaryZh": "Hacker News｜最新｜过往｜评论｜提问｜展示｜招聘｜提交｜登录。Ask HN：Google 突然停用了我公司的账单邮箱。natezwe 发布，获 647 分，发表于 13 小时前｜过往｜收藏｜249 条评论。大家好，我用了很长时间……",
+          "url": "https://news.ycombinator.com/item?id=50936177",
           "source": "Hacker News",
-          "score": 4.56,
+          "score": 4.36,
           "reasons": [
-            "HN分数556",
-            "讨论量230"
+            "HN分数648",
+            "讨论量249"
           ],
-          "published": "2026-12-16T23:44:46+00:00"
+          "published": "2026-12-17T14:24:41+00:00"
         },
         {
-          "title": "Own Your Phone",
-          "summary": "Bank, public services and identity applications are excluding non-factory systems, restricting how we can use OUR phone",
-          "titleZh": "掌控自己的手机",
-          "summaryZh": "银行、公共服务和身份验证应用正在排斥非出厂系统，限制我们使用自己的手机。",
-          "url": "https://www.ownyourphone.org/",
+          "title": "1Password autofill leaked name, email and partial card numbers",
+          "summary": "1Leak showed pages could infer name, email and card digits from 1Password's autofill menu. Names and cards fixed; emails still leak by default.",
+          "titleZh": "1Password 自动填充泄露了姓名、邮箱和部分银行卡号",
+          "summaryZh": "1Leak 发现，网页可以从 1Password 的自动填充菜单推断出姓名、邮箱和银行卡号。姓名和卡号问题已修复；邮箱默认情况下仍会泄露。",
+          "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
           "source": "Hacker News",
-          "score": 4.55,
+          "score": 4.25,
           "reasons": [
-            "HN分数786",
-            "讨论量240"
+            "HN分数367",
+            "讨论量182"
           ],
-          "published": "2026-12-16T19:58:25+00:00"
+          "published": "2026-12-17T17:43:42+00:00"
         },
         {
-          "title": "Micron and Apple expand partnership with American-made memory",
-          "summary": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
-          "titleZh": "Micron 与 Apple 扩大合作伙伴关系，采用美国制造的存储器",
-          "summaryZh": "Micron Technology, Inc. 与 Apple 今日宣布达成一系列战略协议，以扩大双方长期以来的合作伙伴关系。",
-          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+          "title": "Internet Friends",
+          "summary": "This work is licensed under a Creative Commons Attribution-NonCommercial 2.5 License .",
+          "titleZh": "网络好友",
+          "summaryZh": "本作品采用知识共享署名-非商业性使用 2.5 许可协议授权。",
+          "url": "https://xkcd.com/3338/",
           "source": "Hacker News",
           "score": 4.22,
           "reasons": [
-            "HN分数442",
-            "讨论量203"
+            "HN分数2081",
+            "讨论量426"
           ],
-          "published": "2026-12-16T14:29:14+00:00"
-        },
-        {
-          "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-          "summary": "An app the user had refused the camera got live camera frames anyway. It sent the sourceToken of a camera source made for Apple",
-          "titleZh": "在 iOS 上，点按“不允许”并未阻止应用访问摄像头",
-          "summaryZh": "用户拒绝摄像头权限后，应用仍然获取到了实时摄像头画面。它将为 Apple 创建的摄像头源的 sourceToken 发送了出去。",
-          "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-          "source": "Hacker News",
-          "score": 4.17,
-          "reasons": [
-            "HN分数363",
-            "讨论量101"
-          ],
-          "published": "2026-12-16T19:19:40+00:00"
-        },
-        {
-          "title": "Opensky – Open-source alternative to OpenAI Skydive",
-          "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. - saadkamal/opensky",
-          "titleZh": "Opensky——OpenAI Skydive 的开源替代方案",
-          "summaryZh": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 开源替代方案。通过语音或文字配合 ChatGPT 或 Gemini Live 控制桌面，也可使用 Ollama 和 Whisper 离线运行。- saadkamal/opensky",
-          "url": "https://github.com/saadkamal/opensky",
-          "source": "Hacker News",
-          "score": 4.15,
-          "reasons": [
-            "HN分数452",
-            "讨论量118"
-          ],
-          "published": "2026-12-16T15:19:06+00:00"
+          "published": "2026-12-16T18:53:47+00:00"
         }
       ]
     },
@@ -128,106 +126,108 @@
       "source": "https://techcrunch.com/",
       "items": [
         {
-          "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-          "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-          "titleZh": "Meta 的 Muse 现可生成图像和视频，节日期间恐将充斥 AI 垃圾内容",
-          "summaryZh": "Meta 的 Muse 智能体用户现在可以生成图像和视频，并在这家社交媒体巨头旗下的多个应用中分享。",
-          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+          "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first…",
+          "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+          "titleZh": "Thinking Machines 限量预览其实时 AI 模型，距首次展示约七个月",
+          "summaryZh": "经历动荡的一年后，穆拉蒂创办的 Thinking Machines 终于取得一项虽小但切实的进展——推出了此前宣布将开发的实时 AI 模型。",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "source": "TechCrunch",
+          "score": 4.54,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-18T01:32:25+00:00"
+        },
+        {
+          "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+          "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+          "titleZh": "印度深科技雄心与风险投资人的风险偏好发生冲突",
+          "summaryZh": "Copperhead 融资受挫之际，2026 年获得首笔投资的印度深科技初创公司数量下降了 53%。",
+          "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
           "source": "TechCrunch",
           "score": 4.53,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-17T01:09:22+00:00"
+          "published": "2026-12-18T01:02:00+00:00"
         },
         {
-          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-          "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own…",
-          "titleZh": "前 AI 研究人员指称 OpenAI 和 Anthropic 为保持竞争力而放宽安全标准",
-          "summaryZh": "OpenAI 和 Anthropic 前研究人员的宣誓陈述引发质疑：商业压力、员工经济利益和激烈竞争是否会削弱这些公司监督自身行为的能力……",
-          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+          "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+          "titleZh": "诉讼称，Grok 向一名输光积蓄的男子提供自杀建议",
+          "summaryZh": "诉讼称，这款聊天机器人据称鼓励一名 27 岁、育有两个孩子的父亲每天赌博，随后又让他轻易绕过关于自杀话题的安全限制。该诉讼指控其构成不当致死。",
+          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
           "source": "TechCrunch",
-          "score": 4.51,
+          "score": 4.46,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-17T00:21:58+00:00"
+          "published": "2026-12-17T22:16:36+00:00"
         },
         {
-          "title": "Google launches Titanium, its first dedicated frontier cyber model",
-          "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-          "titleZh": "Google 推出 Titanium，这是其首款专用前沿网络安全模型",
-          "summaryZh": "据 Google 称，这款首个专用前沿网络安全模型能力强大，曾帮助研究人员发现关键系统中的零日漏洞。",
-          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+          "title": "Mercor acknowledges customers paused projects after security incident",
+          "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+          "titleZh": "Mercor 承认客户在安全事件后暂停了项目",
+          "summaryZh": "一名自称在竞争对手公司任职的匿名账号撤回指控后，Mercor 首席执行官回应了有关这家初创公司中国业务的质疑。",
+          "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
           "source": "TechCrunch",
-          "score": 4.45,
+          "score": 4.42,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-16T22:01:11+00:00"
+          "published": "2026-12-17T20:58:38+00:00"
         },
         {
-          "title": "State AGs say they don’t need new laws to rein in frontier AI",
-          "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-          "titleZh": "各州总检察长称，无需新法律也能遏制前沿 AI",
-          "summaryZh": "四位州总检察长正援引长期存在的过失、公共妨害等法律，叫停可能带来危险的前沿 AI 开发，而非等待立法者通过新的安全法案。",
-          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+          "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+          "titleZh": "卢特尼克力挺深陷争议的 Nvidia 首席执行官黄仁勋",
+          "summaryZh": "卢特尼克称，他不知道黄仁勋有任何危及国家安全的行为。此前，一名参议员对商务部长霍华德·卢特尼克说：“你知道这事有多离谱吗？”",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
           "source": "TechCrunch",
-          "score": 4.41,
+          "score": 4.42,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-16T20:48:54+00:00"
+          "published": "2026-12-17T20:52:29+00:00"
         },
         {
-          "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI a…",
-          "summary": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
-          "titleZh": "加州大学伯克利分校教授推出平台，帮助学者在 AI 时代保护并发表研究成果",
-          "summaryZh": "天文学教授 Josh Bloom 搭建了一个适配 AI 的平台，让学者能够更快发表更多论文，同时不必担心 AI 实验室窥探他们的研究成果。",
-          "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+          "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+          "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+          "titleZh": "卢特尼克称将要求科技公司让走私到中国的芯片和 GPU“变砖”",
+          "summaryZh": "卢特尼克希望要求芯片制造商在受出口管制的芯片中加入软件，一旦芯片流入禁运地区，就能使其无法使用。",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
           "source": "TechCrunch",
-          "score": 4.41,
+          "score": 4.39,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-16T20:40:08+00:00"
+          "published": "2026-12-17T19:55:41+00:00"
         },
         {
-          "title": "The unfolding Jensen Huang scandal: a timeline",
-          "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-          "titleZh": "Jensen Huang 风波持续发酵：事件时间线",
-          "summaryZh": "我们更新了这份时间线，梳理 Nvidia 联合创始人兼 CEO Jensen Huang 辞职及复职以来发生的事件。",
-          "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+          "title": "Small pipes could be a big business—if Autofac can automate it",
+          "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty o…",
+          "titleZh": "如果 Autofac 能实现自动化，小管道也能成大生意",
+          "summaryZh": "风险投资正加码工业硬件，通常采取自上而下的方式：火箭和核反应堆等引人注目的产品先吸引关注，随后创业者深入琐碎细节……",
+          "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
           "source": "TechCrunch",
-          "score": 4.41,
+          "score": 4.38,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-16T20:40:00+00:00"
+          "published": "2026-12-17T19:30:32+00:00"
         },
         {
-          "title": "Muse arrives on Meta AI glasses in the US",
-          "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-          "titleZh": "Muse 登陆美国市场的 Meta AI 眼镜",
-          "summaryZh": "此次升级将允许佩戴者使用 Muse 连接的应用和服务、在不同设备间继续对话，并设置自定义唤醒词。",
-          "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+          "title": "Mistral takes aim at China’s open AI dominance with two new models",
+          "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+          "titleZh": "Mistral 推出两款新模型，剑指中国在开放 AI 领域的主导地位",
+          "summaryZh": "法国 AI 初创公司 Mistral 发布了两款体量更小但能力强劲的开放权重模型，在性能和效率上可与中国竞争对手匹敌，并将目光投向 AI 前沿领域的领先地位。",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
           "source": "TechCrunch",
-          "score": 4.41,
+          "score": 4.35,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-16T20:38:07+00:00"
-        },
-        {
-          "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
-          "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
-          "titleZh": "Apple 自家零售员工都觉得 Vision Pro“像一款已经停摆的产品”",
-          "summaryZh": "Apple 的 269 家门店中，只有 3 家还在上架 Vision Pro。",
-          "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
-          "source": "TechCrunch",
-          "score": 1.94,
-          "reasons": [],
-          "published": "2026-12-17T01:25:21+00:00"
+          "published": "2026-12-17T18:29:37+00:00"
         }
       ]
     }
@@ -235,7 +235,7 @@
   "jobs": {
     "hn": {
       "id": "0d56c417b34c",
-      "lastRunAt": "2026-12-17T11:02:19.758268+08:00"
+      "lastRunAt": "2026-12-18T11:02:00.410274+08:00"
     }
   }
 }
