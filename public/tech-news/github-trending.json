@@ -1,145 +1,151 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T14:30:11+08:00",
-  "date": "2026-12-18",
+  "updatedAt": "2026-12-19T14:30:11+08:00",
+  "date": "2026-12-19",
   "period": "daily",
   "source": "https://github.com/trending?since=daily",
   "repositories": [
     {
       "rank": 1,
-      "fullName": "openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "languageColor": "#F1E05A",
-      "starsToday": 1248,
-      "totalStars": 11538,
-      "forks": 1356,
-      "url": "https://github.com/openai/plugins"
-    },
-    {
-      "rank": 2,
       "fullName": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89E051",
-      "starsToday": 1347,
-      "totalStars": 351155,
-      "forks": 29774,
+      "starsToday": 1243,
+      "totalStars": 352275,
+      "forks": 29872,
       "url": "https://github.com/mattpocock/skills"
     },
     {
+      "rank": 2,
+      "fullName": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "starsToday": 677,
+      "totalStars": 4292,
+      "forks": 290,
+      "url": "https://github.com/Leonxlnx/cinetic"
+    },
+    {
       "rank": 3,
-      "fullName": "shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "language": "HTML",
-      "languageColor": "#E34C26",
-      "starsToday": 1265,
-      "totalStars": 72800,
-      "forks": 7114,
-      "url": "https://github.com/shanraisshan/claude-code-best-practice"
+      "fullName": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "starsToday": 1136,
+      "totalStars": 12092,
+      "forks": 1418,
+      "url": "https://github.com/openai/plugins"
     },
     {
       "rank": 4,
+      "fullName": "php/php-src",
+      "description": "The PHP Interpreter",
+      "language": "C",
+      "languageColor": "#555555",
+      "starsToday": 24,
+      "totalStars": 42005,
+      "forks": 8566,
+      "url": "https://github.com/php/php-src"
+    },
+    {
+      "rank": 5,
       "fullName": "google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "starsToday": 265,
-      "totalStars": 6167,
-      "forks": 653,
+      "starsToday": 718,
+      "totalStars": 6677,
+      "forks": 685,
       "url": "https://github.com/google-gemini/gemini-skills"
     },
     {
-      "rank": 5,
-      "fullName": "danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "language": "Rust",
-      "languageColor": "#DEA584",
-      "starsToday": 670,
-      "totalStars": 3124,
-      "forks": 333,
-      "url": "https://github.com/danieldaeschle/rusty-teams"
-    },
-    {
       "rank": 6,
-      "fullName": "gofiber/fiber",
-      "description": "⚡️ Express inspired web framework written in Go",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "starsToday": 385,
-      "totalStars": 41033,
-      "forks": 2253,
-      "url": "https://github.com/gofiber/fiber"
-    },
-    {
-      "rank": 7,
       "fullName": "commaai/openpilot",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "starsToday": 218,
-      "totalStars": 65504,
-      "forks": 11590,
+      "starsToday": 719,
+      "totalStars": 65909,
+      "forks": 11624,
       "url": "https://github.com/commaai/openpilot"
     },
     {
+      "rank": 7,
+      "fullName": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "languageColor": "#E34C26",
+      "starsToday": 1184,
+      "totalStars": 73746,
+      "forks": 7154,
+      "url": "https://github.com/shanraisshan/claude-code-best-practice"
+    },
+    {
       "rank": 8,
-      "fullName": "aquasecurity/trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "starsToday": 369,
-      "totalStars": 40893,
-      "forks": 1083,
-      "url": "https://github.com/aquasecurity/trivy"
+      "fullName": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "languageColor": "#89E051",
+      "starsToday": 712,
+      "totalStars": 340535,
+      "forks": 30309,
+      "url": "https://github.com/obra/superpowers"
     },
     {
       "rank": 9,
-      "fullName": "Zaneris/passenger",
-      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-      "language": "C#",
-      "languageColor": "#8B949E",
-      "starsToday": 386,
-      "totalStars": 2214,
-      "forks": 155,
-      "url": "https://github.com/Zaneris/passenger"
+      "fullName": "unitycatalog/unitycatalog",
+      "description": "Open, Multi-modal Catalog for Data & AI",
+      "language": "Java",
+      "languageColor": "#B07219",
+      "starsToday": 68,
+      "totalStars": 4106,
+      "forks": 762,
+      "url": "https://github.com/unitycatalog/unitycatalog"
     },
     {
       "rank": 10,
-      "fullName": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 1419,
-      "totalStars": 19415,
-      "forks": 3273,
-      "url": "https://github.com/BitterSecurity/Decepticon"
+      "fullName": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "languageColor": "#DEA584",
+      "starsToday": 24,
+      "totalStars": 10690,
+      "forks": 889,
+      "url": "https://github.com/fastrepl/anarlog"
     }
   ],
   "languages": [
     {
       "name": "Python",
-      "count": 3,
-      "share": 30,
+      "count": 2,
+      "share": 20,
       "color": "#3572A5"
     },
     {
-      "name": "Go",
+      "name": "Shell",
       "count": 2,
       "share": 20,
-      "color": "#00ADD8"
+      "color": "#89E051"
     },
     {
-      "name": "C#",
+      "name": "C",
       "count": 1,
       "share": 10,
-      "color": "#8B949E"
+      "color": "#555555"
     },
     {
       "name": "HTML",
       "count": 1,
       "share": 10,
       "color": "#E34C26"
+    },
+    {
+      "name": "Java",
+      "count": 1,
+      "share": 10,
+      "color": "#B07219"
     },
     {
       "name": "JavaScript",
@@ -154,38 +160,37 @@
       "color": "#DEA584"
     },
     {
-      "name": "Shell",
+      "name": "TypeScript",
       "count": 1,
       "share": 10,
-      "color": "#89E051"
+      "color": "#3178C6"
     }
   ],
   "themes": [
     {
+      "name": "AI infrastructure",
+      "count": 3,
+      "repositories": [
+        "google-gemini/gemini-skills",
+        "unitycatalog/unitycatalog",
+        "fastrepl/anarlog"
+      ]
+    },
+    {
       "name": "Agent systems",
-      "count": 4,
+      "count": 3,
       "repositories": [
         "mattpocock/skills",
-        "google-gemini/gemini-skills",
-        "Zaneris/passenger",
-        "BitterSecurity/Decepticon"
+        "Leonxlnx/cinetic",
+        "google-gemini/gemini-skills"
       ]
     },
     {
       "name": "Developer tools",
-      "count": 3,
-      "repositories": [
-        "shanraisshan/claude-code-best-practice",
-        "aquasecurity/trivy",
-        "Zaneris/passenger"
-      ]
-    },
-    {
-      "name": "AI infrastructure",
       "count": 2,
       "repositories": [
-        "google-gemini/gemini-skills",
-        "Zaneris/passenger"
+        "Leonxlnx/cinetic",
+        "shanraisshan/claude-code-best-practice"
       ]
     }
   ]
