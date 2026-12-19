@@ -2,6 +2,7 @@
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import { useLanguage } from '../composables/useLanguage'
+import { heroInteraction } from '../utils/heroInteraction'
 
 const route = useRoute()
 const { currentLanguage } = useLanguage()
@@ -14,10 +15,10 @@ const home = computed(() => route.path === '/')
 const chapters = [
   { id: 'home', en: 'Introduction', zh: '开场', color: '112, 145, 229' },
   { id: 'in-motion', en: 'In motion', zh: '作品放映', color: '146, 143, 216' },
+  { id: 'work', en: 'Casebook', zh: '案例', color: '146, 143, 216' },
   { id: 'about', en: 'Approach', zh: '关于我', color: '133, 160, 184' },
   { id: 'experience', en: 'Experience', zh: '经历', color: '111, 161, 170' },
   { id: 'skills', en: 'Capabilities', zh: '能力', color: '124, 148, 208' },
-  { id: 'work', en: 'Casebook', zh: '案例', color: '146, 143, 216' },
   { id: 'blog', en: 'Writing', zh: '文章', color: '166, 157, 137' },
   { id: 'contact', en: 'Let’s talk', zh: '联系', color: '112, 145, 229' },
 ]
@@ -32,6 +33,7 @@ let scrollItems: HTMLElement[] = []
 let targets = new Set<HTMLElement>()
 let disposed = false
 const clamp = (n: number) => Math.max(0, Math.min(1, n))
+const heroControls = '.hero-copy, .trace-window, .hero-perspective-toggle'
 const update = () => {
   frame = 0
   const height = window.innerHeight
@@ -45,10 +47,16 @@ const update = () => {
       el.style.setProperty('--section-progress', phase.toFixed(4))
       if (el.id === 'home') {
         const cinematic = innerWidth > 1100 && innerHeight > 740
-        const exit = cinematic ? clamp(-box.top / Math.max(1, box.height - height)) : 0
-        el.style.setProperty('--hero-exit', exit.toFixed(4))
-        el.querySelectorAll<HTMLElement>('.hero-copy, .trace-window, .hero-perspective-toggle').forEach(node => { node.inert = exit > 0.65 })
-        el.querySelectorAll('.trace-steps li').forEach((node, i) => node.classList.toggle('trace-illuminated', i <= Math.floor(exit * 7)))
+        const handoff = cinematic ? -box.top / Math.max(1, box.height - height) : 0
+        const state = heroInteraction(handoff, !!document.activeElement?.closest(heroControls))
+        el.style.setProperty('--hero-exit', state.exit.toFixed(4))
+        el.style.setProperty('--hero-copy-opacity', String(state.opacity))
+        el.style.setProperty('--hero-trace-opacity', String(state.traceOpacity))
+        el.querySelectorAll<HTMLElement>(heroControls).forEach(node => {
+          const inert = node.classList.contains('hero-copy') ? state.inert : state.traceInert
+          if (node.inert !== inert) node.inert = inert
+        })
+        el.querySelectorAll('.trace-steps li').forEach((node, i) => node.classList.toggle('trace-illuminated', i <= Math.floor(state.exit * 7)))
       }
       if (el.id === 'in-motion') el.style.setProperty('--cinema-entry', clamp(1 - box.top / height).toFixed(4))
       if (el.id === 'about') {
@@ -84,6 +92,7 @@ const focusReveal = (event: FocusEvent) => {
   if (!(event.target instanceof HTMLElement)) return
   const el = event.target.closest<HTMLElement>('[data-scroll-reveal]')
   if (el) reveal(el)
+  schedule()
 }
 const scan = () => {
   scanFrame = 0
@@ -111,8 +120,15 @@ const reset = () => {
   targets.clear()
   scrollItems.forEach(el => { el.style.removeProperty('--item-travel'); el.classList.remove('reading-active') })
   scrollItems = []
-  sections.forEach(el => { el.style.removeProperty('--section-progress'); el.style.removeProperty('--hero-exit') })
-  document.querySelectorAll<HTMLElement>('#home [inert]').forEach(el => { el.inert = false })
+  sections.forEach(el => {
+    el.style.removeProperty('--section-progress')
+    if (el.id === 'home') {
+      el.style.removeProperty('--hero-exit')
+      el.style.removeProperty('--hero-copy-opacity')
+      el.style.removeProperty('--hero-trace-opacity')
+      el.querySelectorAll<HTMLElement>(heroControls).forEach(control => { control.inert = false })
+    }
+  })
   sections = []
 }
 const changeMotion = () => {
@@ -139,6 +155,7 @@ onMounted(() => {
   window.addEventListener('scroll', schedule, { passive: true })
   window.addEventListener('resize', schedule)
   document.addEventListener('focusin', focusReveal)
+  document.addEventListener('focusout', schedule)
   const content = document.getElementById('main-content')
   if (content) {
     mutation = new MutationObserver(records => { if (records.some(r => r.addedNodes.length)) queueScan() })
@@ -158,6 +175,7 @@ onBeforeUnmount(() => {
   window.removeEventListener('scroll', schedule)
   window.removeEventListener('resize', schedule)
   document.removeEventListener('focusin', focusReveal)
+  document.removeEventListener('focusout', schedule)
   document.documentElement.classList.remove('motion-on')
 })
 </script>
@@ -226,17 +244,17 @@ onBeforeUnmount(() => {
 .motion-on .case-hero__grid, .motion-on .signal-hero__grid { animation: page-arrive 750ms cubic-bezier(.16,1,.3,1) both; }
 @keyframes page-arrive { from { opacity: 0.35; transform: translateY(18px); } to { opacity: 1; transform: none; } }
 @media(min-width:1101px) and (min-height:741px) {
-  .motion-on #home.hero { display: block; height: 165svh; padding: 0; overflow: clip; }
-  .motion-on #home .hero-stage { position: sticky; top: 0; height: 100svh; display: grid; grid-template-rows: 1fr auto; align-items: center; padding: 130px 0 38px; }
-  .motion-on #home .hero-copy { translate: calc(var(--hero-exit, 0) * -80px) calc(var(--hero-exit, 0) * -15px); opacity: clamp(0, calc(1 - var(--hero-exit, 0) * 2.2), 1); }
-  .motion-on #home .hero-window-bridge { z-index: 2; transform: translateX(calc(var(--hero-exit, 0) * -22vw)) scale(calc(1 + var(--hero-exit, 0) * .3)); }
-  .motion-on #home .hero-window-bridge .trace-window, .motion-on #home .hero-perspective-toggle { opacity: clamp(0, calc(1 - var(--hero-exit, 0) * 1.7), 1); }
+  .motion-on #home.hero { display: block; height: 146svh; padding: 0; overflow: clip; }
+  .motion-on #home .hero-stage { position: sticky; top: 0; height: 100svh; display: grid; grid-template-rows: 1fr auto; align-items: center; padding: 98px 0 20px; gap: 14px; }
+  .motion-on #home .hero-copy { translate: calc(var(--hero-exit, 0) * -80px) calc(var(--hero-exit, 0) * -15px); opacity: var(--hero-copy-opacity, 1); }
+  .motion-on #home .hero-window-bridge { z-index: 2; transform: translateX(calc(var(--hero-exit, 0) * -44%)) scale(calc(1 + var(--hero-exit, 0) * .07)); }
+  .motion-on #home .hero-window-bridge .trace-window, .motion-on #home .hero-perspective-toggle { opacity: var(--hero-trace-opacity, 1); }
   .motion-on #home .hero-product-bridge { display: block; opacity: clamp(0, calc((var(--hero-exit, 0) - .22) * 1.8), 1); box-shadow: 0 30px 90px #15254940; }
-  .motion-on #home .hero-handoff-title { display: block; position: absolute; top: 92px; left: 0; width: 100%; margin: 0; text-align: center; font: 500 clamp(25px, 3.5vw, 48px) var(--display); letter-spacing: -.055em; opacity: clamp(0, calc((var(--hero-exit, 0) - .4) * 2), 1); translate: 0 calc((1 - var(--hero-exit, 0)) * 20px); }
+  .motion-on #home .hero-handoff-title { display: block; position: absolute; top: 84px; left: 0; width: 100%; margin: 0; text-align: center; font: 500 clamp(22px, 2.4vw, 36px) var(--display); letter-spacing: -.055em; opacity: clamp(0, calc((var(--hero-exit, 0) - .4) * 2), 1); translate: 0 calc((1 - var(--hero-exit, 0)) * 20px); }
   .motion-on #about .about-grid { align-items: stretch; }
   .motion-on #about .portrait-card { position: sticky; top: 145px; align-self: start; }
   .motion-on #about .portrait-card.has-entered { translate: none; }
-  .motion-on #about .principles > li { min-height: 250px; display: flex; align-items: center; opacity: .35; transition: opacity .5s, border-color .5s; }
+  .motion-on #about .principles > li { min-height: 174px; display: flex; align-items: center; opacity: .76; transition: opacity .5s, border-color .5s; }
   .motion-on #about .principles > li.principle-current { opacity: 1; border-color: var(--blue); }
   .motion-on #about .principles > li h3 { font-size: 27px; letter-spacing: -.045em; }
 }

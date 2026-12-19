@@ -159,7 +159,7 @@ const copy = computed(() => props.language === 'zh'
 
       <div class="evidence-workspace" aria-live="polite">
         <article class="evidence-object">
-          <p>{{ copy.phase }} / {{ activePhase.index }} · {{ t(activePhase.status) }}</p>
+          <p>{{ copy.phase }} / {{ activePhase.index }} · {{ t(activePhase.label) }} · {{ t(activePhase.status) }}</p>
           <h3>{{ t(activePhase.headline) }}</h3>
           <p>{{ t(activePhase.description) }}</p>
           <div class="evidence-object__record">
@@ -519,7 +519,10 @@ const copy = computed(() => props.language === 'zh'
   .knowledge-demo { border-radius: 12px; }
   .knowledge-demo__header { padding: 25px 18px; }
   .knowledge-demo__frame { width: calc(100% - 28px); }
-  .evidence-rail { padding: 8px; grid-template-columns: repeat(5, 128px); }
+  .evidence-rail { padding: 8px; grid-template-columns: repeat(5, minmax(44px, 1fr)); }
+  .evidence-rail button { display: grid; grid-template-columns: 1fr; place-items: center; min-height: 48px; padding: 0; }
+  .evidence-rail button strong,
+  .evidence-rail button small { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
   .evidence-object,
   .assertion-card { padding: 25px 20px; }
   .evidence-object { min-height: 360px; }

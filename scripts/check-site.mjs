@@ -36,6 +36,8 @@ const requiredFiles = [
   'dist/resume-zh.pdf',
   'dist/images/linkedin-avatar.webp',
   'dist/images/nav-portrait-20261023.webp',
+  'dist/images/optical-loop.webp',
+  'dist/demos/cinema/showreel.mp4',
   'dist/images/projects/yt-dub-studio-cover.webp',
   'dist/images/projects/shortcutype-cover.webp',
   'dist/images/projects/dsh-git-workbench-cover.jpg',
@@ -59,6 +61,12 @@ const requiredFiles = [
 for (const file of requiredFiles) {
   assert(existsSync(join(root, file)), `required output exists: ${file}`)
 }
+
+assert(!existsSync(join(dist, 'desktop')), 'private desktop screenshots are excluded from production')
+const previewLinks = walk(dist)
+  .filter(file => ['.js', '.html'].includes(extname(file)))
+  .filter(file => /\/desktop\/|桌面预览|Desktop view/.test(readFileSync(file, 'utf8')))
+assert(!previewLinks.length, `no desktop preview links in published pages or bundles: ${previewLinks.map(f => relative(dist, f)).join(', ')}`)
 
 const sourceIndex = read('index.html')
 assert(/<html lang="en">/.test(sourceIndex), 'document language is explicit')

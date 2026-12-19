@@ -30,10 +30,10 @@ watchEffect(() => {
   <main>
     <HeroSection />
     <WorkCinema />
+    <PortfolioSection />
     <AboutSection />
     <ExperienceSection />
     <SkillsSection />
-    <PortfolioSection />
     <BlogSection />
     <ContactSection />
   </main>

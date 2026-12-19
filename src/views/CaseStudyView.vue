@@ -13,11 +13,14 @@ const route = useRoute()
 const { currentLanguage } = useLanguage()
 
 const study = computed(() => caseStudies.find((item) => item.slug === route.params.slug))
+const next = computed(() => study.value && caseStudies[(caseStudies.indexOf(study.value) + 1) % caseStudies.length])
 const copy = computed(() => currentLanguage.value === 'zh'
   ? {
       back: '返回案例总览',
-      demo: '可体验 Demo',
-      demoNote: '先操作产品，再看系统解释。',
+      demo: '交互演示',
+      explore: '直接体验',
+      next: '下一个案例',
+      nav: '案例导航',
       evidence: '可核验证据',
       challenge: '问题与约束',
       constraints: '约束',
@@ -31,8 +34,10 @@ const copy = computed(() => currentLanguage.value === 'zh'
     }
   : {
       back: 'Back to casebook',
-      demo: 'Working demo',
-      demoNote: 'Use the product first; inspect the system second.',
+      demo: 'Interactive demo',
+      explore: 'Try the demo',
+      next: 'Next case',
+      nav: 'Case study navigation',
       evidence: 'Verifiable evidence',
       challenge: 'Problem & constraints',
       constraints: 'Constraints',
@@ -59,14 +64,15 @@ watchEffect(() => {
 </script>
 
 <template>
-  <main v-if="study" class="case-page">
-    <header :class="['case-hero', `accent-${study.accent}`]">
+  <main v-if="study" :class="['case-page', `accent-${study.accent}`]">
+    <header class="case-hero">
       <div class="shell">
         <RouterLink class="case-back" :to="{ path: '/', hash: '#work' }">← {{ copy.back }}</RouterLink>
         <div class="case-hero__grid">
           <div>
             <p class="eyebrow">{{ t(study.kind) }} · {{ study.period }}</p>
             <h1>{{ t(study.title) }}</h1>
+            <RouterLink class="demo-shortcut" to="#demo">{{ copy.explore }} <span aria-hidden="true">↓</span></RouterLink>
           </div>
           <div class="case-intro">
             <p class="case-thesis">{{ t(study.thesis) }}</p>
@@ -79,12 +85,14 @@ watchEffect(() => {
       </div>
     </header>
 
-    <section class="case-demo-section" :aria-labelledby="`${study.slug}-demo`">
+    <section id="demo" class="case-demo-section" tabindex="-1" :aria-labelledby="`${study.slug}-demo`">
       <div class="shell">
-        <div class="demo-section-label">
+        <nav class="demo-section-label" :aria-label="copy.nav">
           <p :id="`${study.slug}-demo`" class="mono-label">01 / {{ copy.demo }}</p>
-          <span>{{ copy.demoNote }}</span>
-        </div>
+          <RouterLink to="#evidence">{{ copy.evidence }}</RouterLink>
+          <RouterLink to="#system">{{ copy.architecture }}</RouterLink>
+          <RouterLink to="#outcomes">{{ copy.outcomes }}</RouterLink>
+        </nav>
         <RegressionReplayDemo v-if="study.slug === 'agent-failure-regression'" :language="currentLanguage" />
         <HiPilotTourDemo v-else-if="study.slug === 'hipilot-desktop'" :language="currentLanguage" />
         <DubStudioDemo v-else-if="study.slug === 'yt-dub-studio'" :language="currentLanguage" />
@@ -92,7 +100,7 @@ watchEffect(() => {
       </div>
     </section>
 
-    <section class="case-section evidence-section" :aria-labelledby="`${study.slug}-evidence`">
+    <section id="evidence" class="case-section evidence-section" :aria-labelledby="`${study.slug}-evidence`">
       <div class="shell">
         <p :id="`${study.slug}-evidence`" class="mono-label">02 / {{ copy.evidence }}</p>
         <div class="evidence-grid">
@@ -108,7 +116,7 @@ watchEffect(() => {
     <section class="case-section">
       <div class="shell case-two-column">
         <div>
-          <p class="mono-label">03 / {{ copy.challenge }}</p>
+          <p class="mono-label">03 / 06</p>
           <h2>{{ copy.challenge }}</h2>
         </div>
         <div class="case-prose">
@@ -121,10 +129,10 @@ watchEffect(() => {
       </div>
     </section>
 
-    <section class="case-section architecture-section">
+    <section id="system" class="case-section architecture-section">
       <div class="shell">
         <div class="case-section-heading">
-          <p class="mono-label">04 / {{ copy.architecture }}</p>
+          <p class="mono-label">04 / 06</p>
           <h2>{{ copy.architecture }}</h2>
         </div>
         <ol class="architecture-flow">
@@ -140,7 +148,7 @@ watchEffect(() => {
     <section class="case-section">
       <div class="shell">
         <div class="case-section-heading">
-          <p class="mono-label">05 / {{ copy.decisions }}</p>
+          <p class="mono-label">05 / 06</p>
           <h2>{{ copy.decisions }}</h2>
         </div>
         <div class="decision-grid">
@@ -153,10 +161,10 @@ watchEffect(() => {
       </div>
     </section>
 
-    <section class="case-section outcome-section">
+    <section id="outcomes" class="case-section outcome-section">
       <div class="shell case-two-column">
         <div>
-          <p class="mono-label">06 / {{ copy.outcomes }}</p>
+          <p class="mono-label">06 / 06</p>
           <h2>{{ copy.outcomes }}</h2>
         </div>
         <div>
@@ -173,7 +181,12 @@ watchEffect(() => {
       </div>
     </section>
 
-    <nav class="case-next" aria-label="Case study navigation">
+    <nav class="case-next" :aria-label="copy.nav">
+      <RouterLink v-if="next" class="shell next-study" :to="`/case-studies/${next.slug}`">
+        <span>{{ copy.next }}</span>
+        <strong>{{ t(next.title) }}</strong>
+        <span aria-hidden="true">→</span>
+      </RouterLink>
       <div class="shell">
         <RouterLink :to="{ path: '/', hash: '#work' }">← {{ copy.back }}</RouterLink>
         <a href="mailto:nathanshanusa@gmail.com">{{ currentLanguage === 'zh' ? '讨论类似系统' : 'Discuss a similar system' }} →</a>
@@ -191,32 +204,33 @@ watchEffect(() => {
 <style scoped>
 .case-page {
   padding-top: 72px;
+  overflow-wrap: anywhere;
+  --case-accent: var(--blue);
+  --case-soft: var(--blue-soft);
 }
 
 .case-hero {
-  --case-accent: var(--blue);
-  --case-soft: var(--blue-soft);
-  padding: 76px 0 88px;
+  padding: 30px 0 48px;
   border-bottom: 1px solid var(--line);
-  background: linear-gradient(135deg, var(--case-soft), var(--case-glow) 64%);
+  background: radial-gradient(ellipse at 5% 120%, var(--case-soft), transparent 65%);
 }
 
-.case-hero.accent-teal {
+.case-page.accent-teal {
   --case-accent: var(--teal);
   --case-soft: var(--teal-soft);
 }
 
-.case-hero.accent-amber {
+.case-page.accent-amber {
   --case-accent: var(--amber);
   --case-soft: var(--amber-soft);
 }
 
-.case-hero.accent-violet {
-  --case-accent: #8260dc;
+.case-page.accent-violet {
+  --case-accent: #6745b6;
   --case-soft: #eee8ff;
 }
 
-:global(html[data-theme='dark'] .case-hero.accent-violet) {
+:global(html[data-theme='dark'] .case-page.accent-violet) {
   --case-accent: #b397ff;
   --case-soft: #241c3b;
 }
@@ -227,8 +241,10 @@ watchEffect(() => {
 }
 
 .case-back {
-  display: inline-block;
-  margin-bottom: 64px;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-bottom: 28px;
   color: var(--muted);
   font-family: var(--mono);
   font-size: 0.72rem;
@@ -238,55 +254,79 @@ watchEffect(() => {
 .case-hero__grid {
   display: grid;
   grid-template-columns: minmax(0, 1.1fr) minmax(320px, 0.9fr);
-  gap: clamp(48px, 9vw, 120px);
+  gap: clamp(32px, 5vw, 80px);
   align-items: end;
 }
 
 .case-hero h1 {
   max-width: 760px;
   margin: 22px 0 0;
-  font-size: clamp(3.4rem, 7vw, 7.6rem);
-  line-height: 0.9;
+  font-size: clamp(3rem, 6.2vw, 5.6rem);
+  line-height: 1.02;
+  text-wrap: balance;
 }
 
-.case-thesis {
-  color: var(--ink) !important;
+.demo-shortcut {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 26px;
+  padding-inline: 18px;
+  min-height: 46px;
+  border-radius: 6px;
+  font: 500 .8rem var(--mono);
+  text-decoration: none;
+  color: var(--solid-text);
+  background: var(--solid-bg);
+}
+.demo-shortcut span { transition: translate .25s; }
+.demo-shortcut:is(:hover,:focus-visible) span { translate: 0 3px; }
+
+.case-intro .case-thesis {
+  color: var(--ink);
   font-family: var(--display);
-  font-size: clamp(1.45rem, 2.4vw, 2rem) !important;
+  font-size: clamp(1.35rem, 2.15vw, 1.85rem);
   font-weight: 500;
   letter-spacing: -0.03em;
-  line-height: 1.3 !important;
+  line-height: 1.3;
+  margin-bottom: 16px;
 }
 
 .case-intro > p {
   color: var(--muted);
   font-size: 1.02rem;
 }
+.case-intro > p:last-child { margin-bottom: 0; }
+.case-intro .text-link { min-height: 44px; }
 
 .case-demo-section {
-  padding: 48px 0 92px;
+  padding: 18px 0 60px;
   border-bottom: 1px solid var(--line);
   background: var(--paper-deep);
 }
 
 .demo-section-label {
   display: flex;
-  justify-content: space-between;
-  gap: 24px;
+  flex-wrap: wrap;
+  gap: 0 24px;
   align-items: center;
-  margin-bottom: 24px;
+  margin-bottom: 14px;
 }
 
 .demo-section-label p {
-  margin: 0;
+  margin: 0 auto 0 0;
   color: var(--case-accent);
 }
 
-.demo-section-label span {
-  color: var(--quiet);
-  font-family: var(--mono);
-  font-size: 0.68rem;
+.demo-section-label a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--muted);
+  font: .75rem var(--mono);
+  text-underline-offset: 5px;
 }
+.demo-section-label a:hover { color: var(--case-accent); }
 
 .case-section {
   padding: 96px 0;
@@ -305,7 +345,7 @@ watchEffect(() => {
 
 .evidence-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .evidence-grid article {
@@ -326,7 +366,8 @@ watchEffect(() => {
   margin-bottom: 16px;
   color: #f4f7fb;
   font-family: var(--display);
-  font-size: clamp(2.7rem, 5vw, 5rem);
+  font-size: clamp(2rem, 4.15vw, 3.9rem);
+  letter-spacing: -.05em;
   line-height: 1;
 }
 
@@ -349,11 +390,15 @@ watchEffect(() => {
   gap: clamp(48px, 9vw, 130px);
 }
 
-.case-section h2 {
+.case-section:not(.evidence-section) h2 {
   max-width: 560px;
   margin: 17px 0 0;
   font-size: clamp(2.4rem, 5vw, 4.9rem);
-  line-height: 0.98;
+  line-height: 1.05;
+}
+
+.case-section .case-two-column h2 {
+  font-size: clamp(2rem, 3.5vw, 3.4rem);
 }
 
 .case-prose .lead {
@@ -514,6 +559,27 @@ watchEffect(() => {
   gap: 30px;
 }
 
+.case-next .next-study {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  border-bottom: 1px solid #303845;
+  align-items: center;
+  padding: 12px 0 36px;
+  margin-bottom: 30px;
+  text-decoration: none;
+}
+.next-study strong {
+  color: var(--console-text);
+  font: 500 clamp(1.8rem, 4.5vw, 3.75rem)/1.1 var(--display);
+  letter-spacing: -.04em;
+}
+.next-study span:last-child {
+  font: 400 36px var(--display);
+  color: #9db7ff;
+  transition: translate .3s;
+}
+.next-study:is(:hover,:focus-visible) span:last-child { translate: 7px; }
+
 .case-next a {
   color: #d9e0ea;
   font-family: var(--mono);
@@ -539,9 +605,7 @@ watchEffect(() => {
     grid-template-columns: 1fr;
   }
 
-  .case-back {
-    margin-bottom: 45px;
-  }
+  .case-back { margin-bottom: 16px; }
 
   .evidence-grid,
   .decision-grid {
@@ -574,29 +638,29 @@ watchEffect(() => {
 
 @media (max-width: 560px) {
   .case-hero {
-    padding-top: 55px;
+    padding: 16px 0 30px;
   }
 
   .case-hero h1 {
-    font-size: clamp(3rem, 16vw, 5rem);
+    font-size: clamp(2.35rem, 11.7vw, 4rem);
   }
 
   .case-section {
-    padding: 74px 0;
+    padding: 50px 0;
   }
 
   .case-demo-section {
-    padding: 34px 0 70px;
+    padding: 24px 0 40px;
   }
 
   .demo-section-label {
-    display: block;
+    gap: 4px 16px;
   }
 
-  .demo-section-label span {
-    display: block;
-    margin-top: 6px;
-  }
+  .demo-section-label p { width: 100%; }
+  .demo-section-label a { font-size: 11px; }
+  .case-next .next-study { grid-template-columns: 1fr auto; gap: 12px; }
+  .next-study span:first-child { grid-column: 1 / -1; }
 
   .case-section-heading {
     align-items: flex-start;
@@ -605,6 +669,16 @@ watchEffect(() => {
 
   .case-next .shell {
     flex-direction: column;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .architecture-flow li {
+      animation: assemble linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 65%;
+    }
+    @keyframes assemble { from { opacity: .45; translate: 0 14px; } }
   }
 }
 </style>

@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { computed, nextTick, ref, watch } from 'vue'
+import { computed, ref, watch } from 'vue'
+import CaseCapture from '../CaseCapture.vue'
 import type { Language } from '../../data/portfolio'
 
 const props = defineProps<{ language: Language }>()
@@ -22,7 +23,7 @@ const copy = computed(() => props.language === 'zh'
       chineseLine: '当系统能够回放、比较并沉淀证据时，小故障也会变成有用的工程输入。',
       pipeline: '本次本地运行',
       app: '真实应用界面',
-      appDetail: 'Gradio 工作台实际成功生成后的页面截图；下方媒体另用原创样例，避免复用截图中的第三方视频。',
+      appDetail: 'Gradio 工作台实际成功生成后的页面截图。上方试听使用原创样例，未复用截图中的第三方视频。',
       report: '质量报告',
       sourceVoice: '源音色',
       sourceVoiceValue: 'CosyVoice2 · true',
@@ -75,20 +76,39 @@ const posterSrc = computed(() => activeTrack.value === 'original'
   ? '/demos/yt-dub/original-background.png'
   : '/demos/yt-dub/dubbed-background.png')
 
-const waveform = [10, 18, 28, 22, 42, 34, 16, 29, 48, 31, 24, 15, 34, 45, 22, 12, 26, 39, 51, 33, 18, 24, 44, 36, 20, 13, 30, 47, 29, 19, 38, 53, 34, 21, 14, 28, 40, 25, 17, 32, 46, 27]
+// RMS envelope of the 12 s MP4 tracks (mono, 150 ms windows), including trailing silence.
+const levels = {
+  original: [9, 47, 40, 33, 44, 46, 19, 37, 37, 52, 43, 26, 40, 47, 34, 39, 25, 41, 43, 46, 24, 42, 34, 23, 2, 31, 32, 44, 35, 28, 2, 32, 36, 44, 48, 48, 35, 44, 35, 37, 22, 6],
+  dubbed: [2, 42, 36, 32, 46, 47, 38, 33, 35, 44, 30, 18, 36, 3, 2, 47, 34, 46, 44, 39, 52, 39, 19, 27, 2, 2, 9, 37, 32, 45, 35, 12, 42, 36, 36, 47, 30, 52, 40, 46, 45, 25, 50, 37, 34, 44, 33],
+}
+const waveform = computed(() => Array.from({ length: 80 }, (_, i) => levels[activeTrack.value][i] ?? 2))
+const progress = ref(0)
+let pending: { time: number; playing: boolean; muted: boolean; volume: number; rate: number } | undefined
 
-watch(activeTrack, async () => {
+watch(activeTrack, () => {
   const video = player.value
   if (!video) return
-  const time = video.currentTime
-  const wasPlaying = !video.paused
-  await nextTick()
-  video.load()
-  video.addEventListener('loadedmetadata', () => {
-    video.currentTime = Math.min(time, video.duration || time)
-    if (wasPlaying) void video.play()
-  }, { once: true })
+  pending ??= { time: video.currentTime, playing: !video.paused, muted: video.muted, volume: video.volume, rate: video.playbackRate }
+  video.pause()
 })
+
+function restorePlayback(event: Event) {
+  const video = player.value
+  if (!video || event.target !== video || !pending) return
+  const { time, playing, muted, volume, rate } = pending
+  pending = undefined
+  video.currentTime = Math.min(time, video.duration)
+  video.muted = muted
+  video.volume = volume
+  video.playbackRate = rate
+  // If the browser blocks resuming after a source change, native controls remain available.
+  if (playing) void video.play().catch(() => {})
+}
+
+function updatePlayhead(event: Event) {
+  const video = player.value
+  if (video && event.target === video && video.duration && !pending) progress.value = video.currentTime / video.duration
+}
 </script>
 
 <template>
@@ -100,11 +120,6 @@ watch(activeTrack, async () => {
       </div>
       <p>{{ copy.intro }}</p>
     </header>
-
-    <figure class="app-proof">
-      <img src="/demos/yt-dub/app-workspace.webp" :alt="copy.app" width="1280" height="720" />
-      <figcaption><strong>{{ copy.app }}</strong><span>{{ copy.appDetail }}</span></figcaption>
-    </figure>
 
     <div class="edit-suite">
       <div class="player-column">
@@ -118,14 +133,15 @@ watch(activeTrack, async () => {
         </div>
 
         <div class="video-shell">
-          <video ref="player" :key="videoSrc" controls playsinline preload="metadata" :src="videoSrc" :poster="posterSrc">
+          <video ref="player" :key="videoSrc" controls playsinline preload="metadata" :src="videoSrc" :poster="posterSrc"
+            @loadedmetadata="restorePlayback" @timeupdate="updatePlayhead">
             <track kind="captions" :src="trackSrc" :srclang="activeTrack === 'original' ? 'en' : 'zh'" default />
           </video>
           <div class="video-label"><span></span>{{ activeTrack === 'original' ? copy.sourceLabel : copy.dubbedLabel }}</div>
         </div>
 
         <div class="waveform" aria-hidden="true">
-          <span v-for="(height, index) in waveform" :key="index" :style="{ height: `${height}px` }"></span>
+          <span v-for="(height, index) in waveform" :key="index" :class="{ played: index < progress * waveform.length }" :style="{ height: `${height}px` }"></span>
         </div>
         <div class="caption-card">
           <span>{{ copy.transcript }}</span>
@@ -139,7 +155,7 @@ watch(activeTrack, async () => {
           <li v-for="(stage, index) in copy.stages" :key="stage">
             <span>{{ String(index + 1).padStart(2, '0') }}</span>
             <div><strong>{{ stage }}</strong><small>{{ copy.stageDetails[index] }}</small></div>
-            <i aria-label="completed">✓</i>
+            <i :aria-label="language === 'zh' ? '已完成' : 'completed'">✓</i>
           </li>
         </ol>
         <div class="quality-report">
@@ -154,6 +170,10 @@ watch(activeTrack, async () => {
         </div>
       </aside>
     </div>
+    <figure class="app-proof">
+      <CaseCapture src="/demos/yt-dub/app-workspace.webp" :alt="copy.app" />
+      <figcaption><strong>{{ copy.app }}</strong><span>{{ copy.appDetail }}</span></figcaption>
+    </figure>
   </section>
 </template>
 
@@ -205,7 +225,7 @@ watch(activeTrack, async () => {
   margin: 12px 0 0;
   color: #f5fbfc;
   font-size: clamp(2.4rem, 5vw, 5rem);
-  line-height: 0.92;
+  line-height: 1.05;
 }
 
 .dub-header > p {
@@ -224,12 +244,10 @@ watch(activeTrack, async () => {
   background: #0d151a;
 }
 
-.app-proof img {
+.app-proof .capture {
   width: 100%;
-  height: 100%;
-  min-height: 300px;
-  object-fit: cover;
-  object-position: top left;
+  aspect-ratio: 1440 / 857;
+  align-self: center;
 }
 
 .app-proof figcaption {
@@ -323,6 +341,7 @@ watch(activeTrack, async () => {
 
 .video-label {
   position: absolute;
+  pointer-events: none;
   top: 12px;
   left: 12px;
   padding: 7px 10px;
@@ -349,9 +368,10 @@ watch(activeTrack, async () => {
   width: 2px;
   min-height: 4px;
   border-radius: 3px;
-  background: var(--dub-mint);
-  opacity: 0.72;
+  background: #46616a;
+  transition: height .28s, background .15s;
 }
+.waveform span.played { background: var(--dub-mint); }
 
 .caption-card {
   display: grid;
@@ -463,6 +483,5 @@ watch(activeTrack, async () => {
   .player-column,
   .run-report { padding: 18px 12px; }
   .caption-card { grid-template-columns: 1fr; gap: 6px; }
-  .app-proof img { min-height: 220px; }
 }
 </style>

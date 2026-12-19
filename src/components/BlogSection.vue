@@ -8,9 +8,8 @@ type LocalizedText = { en: string; zh: string }
 
 const posts = [
   {
-    number: '06',
     date: '2026.12.17',
-    category: { en: 'Real-time agents · Chinese', zh: '实时 Agent · 中文' },
+    category: { en: 'Real-time agents', zh: '实时 Agent' },
     title: {
       en: 'What Skydive Teaches Us About Interruptible Agents',
       zh: 'Skydive：一个实时桌面 Agent，怎样在你改口时停得下来？',
@@ -23,9 +22,8 @@ const posts = [
     href: '/blog/skydive-realtime-agent.html',
   },
   {
-    number: '05',
     date: '2026.10.23',
-    category: { en: 'Collected reading · Chinese', zh: '精选阅读 · 中文' },
+    category: { en: 'Collected reading', zh: '精选阅读' },
     title: {
       en: 'Vercel’s CEO on an Internet Rebuilt for AI Agents',
       zh: 'Vercel CEO：60% 的部署已来自 Agent，互联网正在为 AI 重做一遍',
@@ -38,7 +36,6 @@ const posts = [
     href: '/blog/vercel-agent-internet.html',
   },
   {
-    number: '01',
     date: '2026.06.24',
     category: { en: 'Agent architecture', zh: 'Agent 架构' },
     title: { en: 'AI Harness Dimension Summary', zh: 'AI Harness 维度摘要' },
@@ -50,7 +47,6 @@ const posts = [
     href: '/blog/ai-harness-summary.html',
   },
   {
-    number: '02',
     date: '2026.06.25',
     category: { en: 'Product policy', zh: '产品策略' },
     title: { en: 'Skill Sedimentation Strategy', zh: 'Skill 沉淀策略调整' },
@@ -62,7 +58,6 @@ const posts = [
     href: '/blog/skill-sedimentation-strategy.html',
   },
   {
-    number: '03',
     date: '2026.06.29',
     category: { en: 'Runtime design', zh: '运行时设计' },
     title: { en: 'Skill Sedimentation Algorithm', zh: 'Skill 沉淀算法外显' },
@@ -74,7 +69,6 @@ const posts = [
     href: '/blog/skill-sedimentation-algorithm.html',
   },
   {
-    number: '04',
     date: '2026.08.10',
     category: { en: 'Protocol evolution', zh: '协议演进' },
     title: {
@@ -89,23 +83,11 @@ const posts = [
     href: 'https://juejin.cn/post/7671947410311184403',
     external: true,
   },
-]
+].sort((a, b) => b.date.localeCompare(a.date))
 
 const copy = computed(() => currentLanguage.value === 'zh'
-  ? {
-      kicker: '技术笔记',
-      title: '把思考留成可复用的系统图。',
-      subtitle: '关于 Agent 架构、Harness 评估、Skill 学习与协议演进的技术笔记，以及精选行业阅读。',
-      read: '阅读笔记',
-      readExternal: '在掘金阅读',
-    }
-  : {
-      kicker: 'Technical notes',
-      title: 'Leave the thinking as a reusable system map.',
-      subtitle: 'Technical notes on agent architecture, harness evaluation, skill learning, and protocol evolution, alongside selected industry reading.',
-      read: 'Read note',
-      readExternal: 'Read on Juejin',
-    })
+  ? { kicker: '技术笔记', title: '写作与阅读', language: '中文', interrupt: '先别发。', read: '阅读全文', external: '在掘金阅读' }
+  : { kicker: 'Field notes', title: 'Writing & reading', language: 'In Chinese', interrupt: 'Don’t send it yet.', read: 'Read article', external: 'Read on Juejin' })
 
 const t = (text: LocalizedText) => text[currentLanguage.value]
 </script>
@@ -115,35 +97,55 @@ const t = (text: LocalizedText) => text[currentLanguage.value]
     <div class="shell">
       <div class="section-heading">
         <p class="eyebrow">{{ copy.kicker }}</p>
-        <div>
-          <h2 id="blog-title">{{ copy.title }}</h2>
-          <p class="section-heading__copy">{{ copy.subtitle }}</p>
-        </div>
+        <h2 id="blog-title">{{ copy.title }}</h2>
       </div>
-
       <div class="post-list">
-        <article v-for="post in posts" :key="post.href">
-          <div class="post-index">{{ post.number }}</div>
+        <article v-for="post in posts" :key="post.href" :class="{ 'cover-story': post.href === '/blog/skydive-realtime-agent.html' }">
+          <div v-if="post.href === '/blog/skydive-realtime-agent.html'" class="interrupt" aria-hidden="true">
+            <svg viewBox="0 0 520 340" fill="none">
+              <defs>
+                <linearGradient id="sky-trail" x1="0" x2="1" y1="1" y2="0">
+                  <stop stop-color="#2563eb" stop-opacity="0"/>
+                  <stop offset=".76" stop-color="#9db7ff"/>
+                  <stop offset="1" stop-color="white"/>
+                </linearGradient>
+                <path id="sky-pointer" d="M0 0L17 96L37 70L62 102L76 91L51 59L84 52Z" />
+              </defs>
+              <g stroke="url(#sky-trail)">
+                <path v-for="i in 38" :key="i" :d="`M-30 ${185 + i * 5}Q${118 + i * 4} ${310 + i * 3} 296 130`" stroke-width=".85"/>
+              </g>
+              <g transform="translate(296 130)" stroke="white">
+                <circle v-for="i in 6" :key="i" :r="24 + i * 26" :opacity=".28 / i"/>
+                <path d="M0-110v225M-132 0h275" opacity=".42" stroke-dasharray="2 6"/>
+                <g class="pointer">
+                  <use href="#sky-pointer" v-for="i in 8" :key="i" :transform="`translate(${-i * 13} ${i * 14 - .6 * i * i})`" :opacity="(9-i) / 12" />
+                  <use href="#sky-pointer" fill="white" stroke-width="3" stroke-linejoin="round"/>
+                </g>
+              </g>
+            </svg>
+            <span>{{ copy.interrupt }}</span>
+          </div>
           <div class="post-meta">
+            <time :datetime="post.date.replace(/\./g, '-')">{{ post.date }}</time>
             <span>{{ t(post.category) }}</span>
-            <time>{{ post.date }}</time>
+            <span>{{ copy.language }}</span>
           </div>
           <div class="post-copy">
-            <h3>{{ t(post.title) }}</h3>
+            <h3>
+              <a
+                :href="post.href"
+                :target="post.external ? '_blank' : undefined"
+                :rel="post.external ? 'noopener noreferrer' : undefined"
+              >{{ t(post.title) }}</a>
+            </h3>
             <p>{{ t(post.summary) }}</p>
-            <ul class="tag-list">
+            <ul>
               <li v-for="tag in post.tags" :key="tag">{{ tag }}</li>
             </ul>
           </div>
-          <a
-            class="post-link"
-            :href="post.href"
-            :target="post.external ? '_blank' : undefined"
-            :rel="post.external ? 'noopener noreferrer' : undefined"
-            :aria-label="`${post.external ? copy.readExternal : copy.read}: ${t(post.title)}`"
-          >
-            {{ post.external ? copy.readExternal : copy.read }} <span aria-hidden="true">↗</span>
-          </a>
+          <span class="post-link" aria-hidden="true">
+            {{ post.external ? copy.external : copy.read }} <span>{{ post.external ? '↗' : '→' }}</span>
+          </span>
         </article>
       </div>
     </div>
@@ -151,88 +153,78 @@ const t = (text: LocalizedText) => text[currentLanguage.value]
 </template>
 
 <style scoped>
-.blog {
-  background: var(--section-tint);
-}
-
-.section-heading__copy {
-  margin-top: 24px;
-}
-
-.post-list {
-  border-top: 1px solid var(--line-strong);
-}
-
+.blog { background: var(--section-tint); }
+.section-heading .eyebrow { margin-bottom: 4px; }
+.section-heading h2 { line-height: 1.06; }
 .post-list article {
+  position: relative;
   display: grid;
-  grid-template-columns: 50px 145px minmax(0, 1fr) 110px;
-  gap: 25px;
+  grid-template-columns: minmax(125px, .6fr) minmax(0, 2fr) auto;
+  gap: 24px clamp(24px, 4vw, 72px);
   align-items: start;
   padding: 34px 0;
-  border-bottom: 1px solid var(--line-strong);
+  border-bottom: 1px solid var(--line);
 }
-
-.post-index,
-.post-meta,
-.post-link {
-  font-family: var(--mono);
-  font-size: 0.66rem;
+.post-list .cover-story {
+  grid-template-columns: 1fr 1.15fr;
+  gap: 20px clamp(36px, 5vw, 78px);
+  padding: 0 0 50px;
+  align-items: center;
+  border-bottom-color: var(--line-strong);
 }
-
-.post-index {
-  color: var(--blue);
+.cover-story .post-meta { display: flex; flex-wrap: wrap; gap: 6px 16px; align-self: end; }
+.cover-story h3 { text-wrap: balance; }
+.cover-story .post-link { align-self: start; }
+.interrupt {
+  grid-row: span 3;
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  background: radial-gradient(ellipse at 65% 50%, #2563eb, #193da4 48%, #0b1b57);
+  isolation: isolate;
 }
-
-.post-meta {
-  display: grid;
-  gap: 6px;
-  color: var(--teal);
-  text-transform: uppercase;
+.interrupt svg { display: block; width: 100%; }
+.interrupt span {
+  position: absolute;
+  left: 11%;
+  top: 21%;
+  color: #0b1b57;
+  padding: .55em .95em;
+  font: 500 clamp(13px, 1.4vw, 18px) var(--display);
+  letter-spacing: -.02em;
+  background: white;
+  border-radius: 18px 18px 3px 18px;
 }
-
-.post-meta time {
-  color: var(--quiet);
-}
-
+.post-meta, .post-link, .post-copy ul { font: 12px/1.6 var(--mono); }
+.post-meta { display: grid; gap: 5px; color: var(--muted); }
+.post-meta time { color: var(--blue); }
 .post-copy h3 {
   margin-bottom: 10px;
-  font-size: clamp(1.45rem, 2.5vw, 2.2rem);
+  font-size: clamp(1.4rem, 2.2vw, 2rem);
+  line-height: 1.2;
+  transition: color .25s;
 }
-
-.post-copy > p {
-  max-width: 690px;
-  margin-bottom: 19px;
-  color: var(--muted);
+.cover-story .post-copy h3 { font-size: clamp(1.9rem, 3.4vw, 3.35rem); margin-bottom: 20px; }
+.post-copy a { text-decoration: none; }
+.post-copy a::after { content: ''; position: absolute; inset: 0; z-index: 1; }
+.post-copy a:focus-visible { outline: none; }
+.post-copy a:focus-visible::after { outline: 3px solid var(--focus-ring); outline-offset: 4px; }
+.post-copy p { max-width: 64ch; margin-bottom: 14px; color: var(--muted); }
+.post-copy ul { display: flex; flex-wrap: wrap; gap: 4px 12px; color: var(--muted); padding: 0; margin: 0; list-style: none; }
+.post-copy li:not(:last-child)::after { content: '/'; margin-left: 12px; color: var(--line-strong); }
+.post-link { display: flex; align-items: center; gap: 12px; color: var(--ink); font-weight: 600; }
+.post-link span { font: 22px var(--display); color: var(--blue); transition: translate .25s; }
+article:is(:hover,:focus-within) h3 { color: var(--blue); }
+article:is(:hover,:focus-within) .post-link span { translate: 5px; }
+@media (max-width: 780px) {
+  .post-list article { grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 26px 0; }
+  .post-list .cover-story { padding-top: 0; gap: 20px; }
+  .post-meta { display: flex; flex-wrap: wrap; gap: 5px 16px; }
+  .interrupt { grid-row: auto; }
+  .interrupt span { font-size: clamp(12px, 3.5vw, 21px); }
 }
-
-.post-link {
-  display: flex;
-  justify-content: space-between;
-  color: var(--ink);
-  font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: 5px;
-}
-
-.post-link:hover {
-  color: var(--blue);
-}
-
-@media (max-width: 760px) {
-  .post-list article {
-    grid-template-columns: 28px 1fr;
-    gap: 14px;
-  }
-
-  .post-meta,
-  .post-copy,
-  .post-link {
-    grid-column: 2;
-  }
-
-  .post-link {
-    width: max-content;
-    gap: 12px;
-  }
+@media (prefers-reduced-motion: no-preference) {
+  .cover-story:is(:hover,:focus-within) .pointer { animation: interrupt .85s cubic-bezier(.2,.7,.4,1); }
+  @keyframes interrupt { 0% { translate: -100px 98px; } 70% { translate: 5px -5px; } }
 }
 </style>

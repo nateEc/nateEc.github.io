@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import CaseGallery from './CaseGallery.vue'
+import CaseCapture from './CaseCapture.vue'
 import { localize, projects, upstreamContributions } from '../data/portfolio'
 import { useLanguage } from '../composables/useLanguage'
 
@@ -9,40 +10,38 @@ const { currentLanguage } = useLanguage()
 const copy = computed(() => currentLanguage.value === 'zh'
   ? {
       kicker: '精选工作',
-      title: '不是项目陈列，是工程证据。',
-      subtitle: '四个深度案例拆解问题、约束、系统路径、关键决策与结果。涉及公司内部工作的内容均已脱敏，只保留可公开的工程事实。',
-      open: '打开完整案例',
-      architecture: '系统路径',
-      evidence: '证据',
-      archiveKicker: '产品与开源归档',
-      archiveTitle: '更多完成的构建',
-      upstreamKicker: '上游合入记录',
-      upstreamTitle: '14 个补丁，已进入别人的代码库。',
-      upstreamIntro: '这里单独呈现被上游接受的贡献，不把它们伪装成我独立拥有的产品。每条均可回到公开 PR 记录核对。',
+      title: '工程案例',
+      subtitle: '回放一次失败，查看桌面 Agent，试听配音，或沿着结论追溯来源。企业案例均已脱敏。',
+      archiveKicker: '产品归档',
+      archiveTitle: '开源项目',
+      upstreamKicker: '开源贡献',
+      upstreamTitle: '上游合入记录',
+      upstreamIntro: '在 MetaBot 和 T3 Code 中合入的 14 个补丁，涵盖运行时可靠性、工作台稳定性与开发环境。',
       merged: '已合入',
       inspectMerge: '查看已合入 PR',
       snapshot: '核验快照 · 2026 年 8 月 31 日',
       role: '负责',
-      source: '源码',
+      screenshot: '应用截图',
+      details: '我的职责与技术栈',
+      source: '查看源码',
       live: '在线体验',
     }
   : {
       kicker: 'Selected work',
-      title: 'Not a gallery. An evidence archive.',
-      subtitle: 'Four deep cases unpack the problem, constraints, system path, decisions, and outcomes. Internal company work is sanitized and limited to facts that can be shared publicly.',
-      open: 'Open full case',
-      architecture: 'System path',
-      evidence: 'Evidence',
-      archiveKicker: 'Product & open-source archive',
-      archiveTitle: 'More finished builds',
-      upstreamKicker: 'Upstream contribution record',
-      upstreamTitle: '14 patches, accepted into someone else’s codebase.',
-      upstreamIntro: 'Accepted upstream contributions are deliberately separated from products I own. Every entry links back to its public merged-PR record.',
+      title: 'Engineering cases',
+      subtitle: 'Replay a failure, explore a desktop agent, compare voice tracks or trace a claim to its source. Company examples are sanitized.',
+      archiveKicker: 'Product archive',
+      archiveTitle: 'Open-source builds',
+      upstreamKicker: 'Contributions',
+      upstreamTitle: 'Merged upstream',
+      upstreamIntro: '14 patches to MetaBot and T3 Code covering runtime reliability, workbench stability and developer setup.',
       merged: 'merged',
       inspectMerge: 'Review merged PRs',
       snapshot: 'Verified snapshot · 31 Aug 2026',
       role: 'Scope',
-      source: 'Source',
+      screenshot: 'application screenshot',
+      details: 'My role and tools',
+      source: 'View source',
       live: 'Live',
     })
 
@@ -96,18 +95,18 @@ const mergedContributions = upstreamContributions.reduce((sum, contribution) => 
 
       <div class="project-grid">
         <article :class="['project-card', { 'project-card--featured': project.featured }]" v-for="project in projects" :key="project.title">
-          <div class="project-image">
-            <img :src="project.image" :alt="`${project.title} application interface`" width="1600" height="900" loading="lazy" />
-            <span>{{ project.period }}</span>
-          </div>
+          <CaseCapture class="project-image" :src="project.image" :alt="`${project.title} — ${copy.screenshot}`" />
           <div class="project-content">
-            <p class="mono-label">{{ t(project.context) }}</p>
+            <p class="mono-label"><span>{{ t(project.context) }}</span><span>{{ project.period }}</span></p>
             <h3>{{ project.title }}</h3>
             <p>{{ t(project.summary) }}</p>
-            <p class="project-role"><strong>{{ copy.role }}:</strong> {{ t(project.role) }}</p>
-            <ul class="tag-list">
-              <li v-for="item in project.stack" :key="item">{{ item }}</li>
-            </ul>
+            <details>
+              <summary>{{ copy.details }}</summary>
+              <p class="project-role"><strong>{{ copy.role }}:</strong> {{ t(project.role) }}</p>
+              <ul class="tag-list">
+                <li v-for="item in project.stack" :key="item">{{ item }}</li>
+              </ul>
+            </details>
             <div class="project-links">
               <a v-if="project.sourceUrl" class="text-link" :href="project.sourceUrl" target="_blank" rel="noopener noreferrer">{{ copy.source }} ↗</a>
               <a v-if="project.liveUrl" class="text-link" :href="project.liveUrl" target="_blank" rel="noopener noreferrer">{{ copy.live }} ↗</a>
@@ -121,6 +120,7 @@ const mergedContributions = upstreamContributions.reduce((sum, contribution) => 
 
 <style scoped>
 .portfolio {
+  --focus-ring: #9db7ff;
   background: var(--console-bg);
 }
 
@@ -174,7 +174,7 @@ const mergedContributions = upstreamContributions.reduce((sum, contribution) => 
 .upstream-ledger__heading > div:last-child > span {
   display: block;
   margin-top: 14px;
-  color: #67768b;
+  color: #a4b1c6;
   font-family: var(--mono);
   font-size: 0.62rem;
   letter-spacing: 0.06em;
@@ -273,10 +273,11 @@ const mergedContributions = upstreamContributions.reduce((sum, contribution) => 
 
 .upstream-entry a {
   margin-top: auto;
-  padding-top: 20px;
+  padding-top: 16px;
+  min-height: 44px;
   color: #dce9f8;
   font-family: var(--mono);
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   text-underline-offset: 4px;
 }
 
@@ -301,34 +302,33 @@ const mergedContributions = upstreamContributions.reduce((sum, contribution) => 
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 18px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(20px, 3.5vw, 48px);
+  align-items: start;
 }
 
 .project-card {
   min-width: 0;
-  border: 1px solid #303744;
-  background: #11161e;
 }
 
 .project-card--featured {
   display: grid;
   grid-column: span 2;
   grid-template-columns: minmax(0, 1.22fr) minmax(320px, 0.78fr);
+  align-items: center;
+  background: #11161e;
+  border: 1px solid #303744;
+  border-radius: 12px;
 }
 
 .project-card--featured .project-image {
-  width: 100%;
-  aspect-ratio: auto;
-  min-height: 100%;
-  border-right: 1px solid #303744;
-  border-bottom: 0;
+  margin: clamp(12px, 1.5vw, 20px);
+  aspect-ratio: 1450 / 690;
+  width: auto;
 }
 
 .project-card--featured .project-content {
-  display: flex;
-  flex-direction: column;
-  padding: clamp(25px, 3.4vw, 42px);
+  padding: clamp(20px, 2.5vw, 34px);
 }
 
 .project-card--featured .project-content h3 {
@@ -336,65 +336,54 @@ const mergedContributions = upstreamContributions.reduce((sum, contribution) => 
   line-height: 0.97;
 }
 
-.project-card--featured .project-links {
-  margin-top: auto;
-  padding-top: 28px;
-}
-
 .project-image {
-  position: relative;
+  width: 100%;
   aspect-ratio: 16 / 9;
-  border-bottom: 1px solid #303744;
-  background: #090d12;
+  border-radius: 10px;
+  background: #11161e;
   overflow: hidden;
 }
 
-.project-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 420ms ease, filter 420ms ease;
-}
-
-.project-card:hover .project-image img {
-  transform: scale(1.025);
-}
-
-.project-image > span {
-  position: absolute;
-  top: 13px;
-  right: 13px;
-  padding: 5px 8px;
-  color: #dce3ec;
-  background: rgba(9, 13, 18, 0.85);
-  font-family: var(--mono);
-  font-size: 0.6rem;
-}
-
 .project-content {
-  padding: 25px;
+  padding-top: 22px;
 }
 
 .project-content .mono-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  letter-spacing: .035em;
   margin-bottom: 12px;
-  color: #7d9fff;
+  color: #9db7ff;
 }
+
+.project-content .mono-label span:last-child { white-space: nowrap; color: #a4b1c6; }
 
 .project-content h3 {
   margin-bottom: 10px;
   color: var(--white);
-  font-size: 1.65rem;
+  font-size: clamp(1.75rem, 2.65vw, 2.3rem);
+  line-height: 1.1;
 }
 
 .project-content > p:not(.mono-label) {
-  color: #919dad;
-  font-size: 0.91rem;
+  color: #aab7c9;
+  font-size: 0.96rem;
 }
 
-.project-role {
-  padding-top: 15px;
+.project-content details {
+  color: #aab7c9;
   border-top: 1px solid #303744;
+  font-size: .9rem;
 }
+
+.project-content summary {
+  min-height: 44px;
+  padding: 12px 0;
+  font: 12px/1.5 var(--mono);
+  cursor: pointer;
+}
+.project-content summary:is(:hover, :focus-visible) { color: #9db7ff; }
 
 .project-role strong {
   color: #ccd4df;
@@ -410,10 +399,11 @@ const mergedContributions = upstreamContributions.reduce((sum, contribution) => 
 .project-links {
   display: flex;
   gap: 20px;
-  margin-top: 24px;
+  margin-top: 4px;
 }
 
 .project-links .text-link {
+  min-height: 44px;
   color: #dde5ef;
 }
 
@@ -456,11 +446,6 @@ const mergedContributions = upstreamContributions.reduce((sum, contribution) => 
     grid-template-columns: 1fr;
   }
 
-  .project-card--featured .project-image {
-    min-height: 0;
-    border-right: 0;
-    border-bottom: 1px solid #303744;
-  }
 }
 
 @media (max-width: 560px) {
@@ -487,8 +472,5 @@ const mergedContributions = upstreamContributions.reduce((sum, contribution) => 
     margin-top: 30px;
   }
 
-  .project-content {
-    padding: 20px;
-  }
 }
 </style>

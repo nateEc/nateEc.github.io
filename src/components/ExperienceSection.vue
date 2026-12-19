@@ -8,14 +8,14 @@ const copy = computed(() => currentLanguage.value === 'zh'
   ? {
       kicker: '经历',
       title: '从模型能力，到可交付系统。',
-      subtitle: '点击每段经历查看职责与结果。当前工作默认展开。',
+      subtitle: '展开职位，查看我交付的系统和成果。',
       current: '当前',
       details: '查看工作证据',
     }
   : {
       kicker: 'Experience',
       title: 'From model capability to shipped systems.',
-      subtitle: 'Open each role for responsibilities and outcomes. The current role starts expanded.',
+      subtitle: 'Open a role to see what I shipped.',
       current: 'Current',
       details: 'Inspect work evidence',
     })
@@ -193,10 +193,11 @@ summary:hover .experience-role h3 {
 .experience-index {
   color: var(--blue);
   font-family: var(--mono);
-  font-size: 0.67rem;
+  font-size: .8125rem;
 }
 
 .experience-role h3 {
+  overflow-wrap: anywhere;
   margin-bottom: 3px;
   font-size: clamp(1.15rem, 2vw, 1.55rem);
   transition: color 160ms ease;
@@ -218,7 +219,7 @@ summary:hover .experience-role h3 {
 
 .experience-meta time {
   font-family: var(--mono);
-  font-size: 0.65rem;
+  font-size: .8125rem;
   white-space: nowrap;
 }
 
@@ -229,7 +230,7 @@ summary:hover .experience-role h3 {
   color: var(--teal);
   background: var(--teal-soft);
   font-family: var(--mono);
-  font-size: 0.57rem;
+  font-size: .8125rem;
   text-transform: uppercase;
 }
 
@@ -280,17 +281,19 @@ details[open] .disclosure {
   position: absolute;
   left: 0;
   color: var(--blue);
-  content: '↳';
+  content: '—';
 }
 
 @media (max-width: 720px) {
   summary {
-    grid-template-columns: 26px 1fr 26px;
+    grid-template-columns: 26px minmax(0, 1fr) 26px;
     gap: 12px;
   }
 
   .experience-meta {
-    grid-column: 2;
+    grid-column: 2 / -1;
+    flex-wrap: wrap;
+    gap: 8px;
     justify-content: flex-start;
   }
 

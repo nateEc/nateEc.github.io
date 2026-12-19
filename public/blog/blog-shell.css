@@ -137,7 +137,7 @@ h4 {
 .portfolio-links a {
   color: var(--portfolio-muted) !important;
   font-family: var(--portfolio-mono);
-  font-size: 11px;
+  font-size: 14px;
   text-decoration: underline !important;
   text-underline-offset: 4px;
 }
@@ -444,7 +444,7 @@ html[data-theme='dark'][data-article='algorithm'] .pill.observe {
   }
 
   .portfolio-links a {
-    font-size: 10px;
+    font-size: 13px;
   }
 
   .portfolio-links a:first-child {

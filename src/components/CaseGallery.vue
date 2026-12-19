@@ -10,6 +10,12 @@ const zh = computed(() => currentLanguage.value === 'zh')
 const root = ref<HTMLElement>()
 const { active, phase, visible, reduced, select } = useScrollChapters(root, '.case-chapter')
 const study = computed(() => caseStudies[active.value]!)
+const demos: Record<string, { label: { en: string; zh: string }; action: { en: string; zh: string } }> = {
+  'agent-failure-regression': { label: { en: 'Replay', zh: '回归' }, action: { en: 'Replay a failure', zh: '回放失败案例' } },
+  'hipilot-desktop': { label: { en: 'HiPilot', zh: '桌面' }, action: { en: 'Tour the workbench', zh: '查看工作台' } },
+  'yt-dub-studio': { label: { en: 'Dubbing', zh: '配音' }, action: { en: 'Compare the voice tracks', zh: '试听双语配音' } },
+  'enterprise-knowledge-delivery': { label: { en: 'Evidence', zh: '知识' }, action: { en: 'Trace a claim', zh: '追溯结论来源' } },
+}
 const step = computed(() => Math.min(study.value.architecture.length - 1, Math.floor(phase.value * study.value.architecture.length)))
 const t = (text: { en: string; zh: string }) => localize(text, currentLanguage.value)
 const accent = computed(() => ({blue:'#7d9fff',teal:'#6dd8c6',amber:'#efb45c',violet:'#b397ff'}[study.value.accent]))
@@ -19,9 +25,13 @@ const video = ref<HTMLVideoElement>()
 const paused = ref(false)
 const failed = ref(false)
 function syncPlayback() {
-  if (!video.value) return
-  if (visible.value && !paused.value && !reduced.value && !document.hidden) void video.value.play().catch(() => { paused.value = true })
-  else video.value.pause()
+  const current = video.value
+  if (!current) return
+  if (visible.value && !paused.value && !reduced.value && !document.hidden) {
+    void current.play().catch((error) => {
+      if (current === video.value && error.name !== 'AbortError') paused.value = true
+    })
+  } else current.pause()
 }
 watch([active, visible, reduced, paused], async () => { await nextTick(); syncPlayback() })
 watch(active, () => { failed.value = false })
@@ -38,13 +48,19 @@ onBeforeUnmount(() => { video.value?.pause(); document.removeEventListener('visi
         <p class="case-chapter-thesis">{{ t(item.thesis) }}</p>
         <p class="case-chapter-summary">{{ t(item.summary) }}</p>
         <dl class="case-chapter-evidence"><div v-for="evidence in item.evidence" :key="evidence.value"><dt>{{ evidence.value }}</dt><dd>{{ t(evidence.label) }}</dd></div></dl>
-        <RouterLink :to="`/case-studies/${item.slug}`" class="case-chapter-link" :aria-label="`${zh ? '打开完整案例' : 'Open full case'}: ${t(item.title)}`">{{ zh ? '打开完整案例' : 'Open full case' }} <span>↗</span></RouterLink>
+        <div class="case-actions">
+          <RouterLink v-if="demos[item.slug]" :to="`/case-studies/${item.slug}#demo`" class="case-demo-link">{{ t(demos[item.slug]!.action) }} <span aria-hidden="true">→</span></RouterLink>
+          <RouterLink :to="`/case-studies/${item.slug}`" class="case-chapter-link" :aria-label="`${zh ? '打开完整案例' : 'Open full case'}: ${t(item.title)}`">{{ zh ? '完整案例' : 'Full case' }} <span aria-hidden="true">↗</span></RouterLink>
+        </div>
       </article>
     </div>
     <div class="case-visual-column" data-chapter-stage>
       <div class="case-visual-sticky">
         <nav class="case-switcher" :aria-label="zh ? '选择案例' : 'Choose a case study'">
-          <button v-for="(item, i) in caseStudies" :key="item.slug" type="button" :aria-label="t(item.title)" :aria-pressed="active === i" @click="select(i)">0{{ i + 1 }}<span></span></button>
+          <button v-for="(item, i) in caseStudies" :key="item.slug" type="button" :aria-label="t(item.title)" :aria-pressed="active === i" @click="select(i)">
+            {{ demos[item.slug] ? t(demos[item.slug]!.label) : t(item.title) }}
+            <span aria-hidden="true"><i :style="{transform: `scaleX(${active === i && !reduced ? phase : 1})`}"></i></span>
+          </button>
         </nav>
         <div class="case-monitor">
           <div class="monitor-chrome"><span><i></i>{{ zh ? '系统内部' : 'INSIDE THE SYSTEM' }}</span><span>CASE / 0{{ active + 1 }}</span></div>
@@ -75,7 +91,9 @@ onBeforeUnmount(() => { video.value?.pause(); document.removeEventListener('visi
               </div>
             </Transition>
           </div>
-          <div class="monitor-caption"><span>{{ clip ? (zh ? '真实界面制作的动态演绎' : 'MOTION STUDY / REAL APP CAPTURES') : (zh ? '脱敏系统路径示意' : 'SANITIZED SYSTEM ILLUSTRATION') }}</span><span>↘</span></div>
+          <div class="monitor-caption"><span>{{ clip ? (zh ? '基于真实应用截图制作' : 'Real app captures') : (zh ? '脱敏系统路径示意' : 'Illustrated workflow') }}</span>
+            <RouterLink :to="`/case-studies/${study.slug}#demo`" :aria-label="`${zh ? '进入演示' : 'Try demo'}: ${t(study.title)}`">{{ zh ? '进入演示' : 'Try demo' }} →</RouterLink>
+          </div>
         </div>
         <div class="case-system-path">
           <div v-for="(node, i) in study.architecture" :key="node.key" :class="{ reached: i <= step }"><span class="path-dot"></span><span>{{ t(node.label) }}</span></div>
@@ -87,37 +105,43 @@ onBeforeUnmount(() => { video.value?.pause(); document.removeEventListener('visi
 </template>
 
 <style scoped>
-.case-gallery { display: grid; grid-template-columns: .9fr 1.1fr; gap: 65px; color: #e5ebf4; }
-.case-chapter { min-height: 76svh; display: flex; flex-direction: column; justify-content: center; padding: 50px 0; opacity: .38; transition: opacity .6s; }
+.case-gallery { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 65px; color: #e5ebf4; }
+.case-chapter { min-height: 76svh; display: flex; flex-direction: column; justify-content: center; padding: 42px 0; opacity: .8; transition: opacity .6s; }
 .case-chapter.is-current, .case-chapter:focus-within { opacity: 1; }
-.case-chapter-meta { color: #a7b2c4; font: 9px var(--mono); letter-spacing: .05em; display: flex; gap: 16px; }
+.case-chapter-meta { color: #a7b2c4; font: 11px var(--mono); letter-spacing: .05em; display: flex; gap: 16px; }
 .case-chapter-meta > span { color: var(--gallery-accent); }
 .case-chapter h3 { font-size: clamp(30px, 3.4vw, 50px); letter-spacing: -.055em; line-height: 1.08; margin: 17px 0 22px; }
 .case-chapter-thesis { font-size: 18px; line-height: 1.5; color: #dce4f1; margin-bottom: 16px; }
-.case-chapter-summary { color: #94a2b7; font-size: 14px; line-height: 1.8; }
+.case-chapter-summary { color: #acbacf; font-size: 15px; line-height: 1.7; }
 .case-chapter-evidence { display: flex; gap: 25px; padding: 22px 0; border-top: 1px solid #2c3545; border-bottom: 1px solid #2c3545; margin: 15px 0 22px; }
-.case-chapter-evidence > div { flex: 1; }
-.case-chapter-evidence dt { font: 500 clamp(17px, 2vw, 26px) var(--display); color: var(--gallery-accent); }
-.case-chapter-evidence dd { font: 9px/1.5 var(--mono); margin: 8px 0 0; color: #93a1b6; }
-.case-chapter-link { display: flex; justify-content: space-between; align-items: center; font: 11px var(--mono); color: #ecf1fb; text-decoration: none; padding: 10px 0; }
-.case-chapter-link span { font-size: 24px; transition: translate .25s; }
-.case-chapter-link:hover span { translate: 4px -4px; }
+.case-chapter-evidence > div { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.case-chapter-evidence dt { font: 500 clamp(14px, 1.65vw, 21px) var(--display); color: var(--gallery-accent); }
+.case-chapter-evidence dd { font: 11px/1.5 var(--mono); margin: 8px 0 0; color: #b2bfd2; }
+.case-actions { display: flex; flex-wrap: wrap; gap: 6px 20px; }
+.case-actions a { display: inline-flex; gap: 8px; align-items: center; min-height: 44px; text-underline-offset: 4px; font: 500 12px var(--mono); }
+.case-demo-link { border-radius: 6px; text-decoration: none; color: #0b0d10; background: var(--gallery-accent); padding: 0 14px; }
+.case-actions span { font-size: 17px; transition: translate .25s; }
+.case-actions a:is(:hover, :focus-visible) span { translate: 3px 0; }
 .case-visual-column { min-width: 0; }
 .case-visual-sticky { position: sticky; top: max(105px, calc((100vh - 620px) / 2)); padding: 20px 0; }
-.case-switcher { display: flex; gap: 12px; margin-bottom: 25px; }
-.case-switcher button { display: flex; align-items: center; gap: 14px; flex: 1; padding: 9px 0; border: 0; color: #7c8ba2; background: none; font: 10px var(--mono); cursor: pointer; }
-.case-switcher button > span { height: 1px; flex: 1; background: #303d50; transition: background .5s; }
+.case-switcher { display: flex; gap: 12px; margin-bottom: 12px; }
+.case-switcher button { display: grid; align-content: center; gap: 9px; flex: 1; min-height: 44px; padding: 0; border: 0; color: #afbed2; background: none; font: 11px var(--mono); cursor: pointer; }
+.case-switcher button > span { height: 2px; background: #303d50; }
+.case-switcher button i { display: block; height: 100%; transform-origin: left; }
 .case-switcher button[aria-pressed='true'] { color: var(--gallery-accent); }
-.case-switcher button[aria-pressed='true'] > span { background: var(--gallery-accent); }
+.case-switcher button[aria-pressed='true'] > span { background: color-mix(in srgb, var(--gallery-accent) 30%, #303d50); }
+.case-switcher button[aria-pressed='true'] i { background: var(--gallery-accent); }
+.case-switcher button:hover { color: white; }
 .case-monitor { position: relative; border: 1px solid #3b485e; border-radius: 10px; background: #0e1625; box-shadow: 0 40px 80px #0005, 0 0 100px color-mix(in srgb, var(--gallery-accent) 8%, transparent); overflow: hidden; transform: perspective(1400px) rotateY(calc((var(--gallery-phase) - .5) * -3deg)); transition: box-shadow .8s; }
-.monitor-chrome, .monitor-caption { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 15px 18px; font: 8px var(--mono); letter-spacing: .05em; color: #a8b6cb; }
+.monitor-chrome, .monitor-caption { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 18px; font: 10px var(--mono); letter-spacing: .05em; color: #a8b6cb; }
 .monitor-chrome { border-bottom: 1px solid #253247; }
 .monitor-chrome i { display: inline-block; width: 5px; height: 5px; background: var(--gallery-accent); box-shadow: 0 0 12px var(--gallery-accent); border-radius: 50%; margin-right: 8px; }
-.monitor-caption { border-top: 1px solid #253247; }
+.case-monitor .monitor-caption { border-top: 1px solid #253247; padding-block: 0; font-size: 11px; letter-spacing: 0; }
+.monitor-caption a { display: flex; min-height: 44px; align-items: center; color: var(--gallery-accent); text-underline-offset: 4px; white-space: nowrap; }
 .case-monitor-screen { position: relative; aspect-ratio: 1.3; overflow: hidden; }
 .monitor-scene { width: 100%; height: 100%; position: absolute; inset: 0; }
 .monitor-poster, .monitor-scene video { position: absolute; width: 100%; height: 100%; object-fit: contain; }
-.monitor-play { position: absolute; bottom: 12px; right: 12px; background: #10192de8; color: #fff; border: 1px solid #55647d; border-radius: 4px; font: 9px var(--mono); padding: 7px 12px; cursor: pointer; }
+.monitor-play { position: absolute; bottom: 7px; right: 7px; background: #10192de8; color: #fff; border: 1px solid #55647d; border-radius: 4px; font: 11px var(--mono); padding: 10px 12px; cursor: pointer; }
 .monitor-scene-enter-active, .monitor-scene-leave-active { transition: opacity .28s, transform .4s; }.monitor-scene-enter-from { opacity: 0; transform: translateY(15px) scale(1.02); }.monitor-scene-leave-to { opacity: 0; transform: translateY(-10px); }
 .replay-visual, .knowledge-visual { position: relative; width: 100%; height: 100%; padding: 27px 25px; background: radial-gradient(ellipse at 50% 50%, color-mix(in srgb, var(--gallery-accent) 14%, #111b2d), #0d1626); }
 .replay-heading { display: grid; gap: 8px; }.replay-heading > span { font: 500 22px/1.2 var(--display); letter-spacing: -.03em; }.replay-heading small { font: 7px var(--mono); color: #95a6c0; letter-spacing: .12em; }
@@ -138,5 +162,16 @@ onBeforeUnmount(() => { video.value?.pause(); document.removeEventListener('visi
 @media(max-width:1000px) { .case-gallery { gap: 30px; }.case-chapter-evidence { gap: 10px; }.replay-heading > span { font-size: 18px; }.replay-fields strong { font-size: 8px; }.replay-visual,.knowledge-visual { padding: 20px 16px; }.knowledge-sheet { padding: 13px; } }
 @media(max-width:700px) { .case-gallery { display: flex; flex-direction: column; gap: 0; }.case-visual-column { order: -1; position: sticky; top: 72px; z-index: 5; background: var(--console-bg); padding-bottom: 10px; }.case-visual-sticky { position: static; padding: 0; }.case-switcher { margin-bottom: 6px; gap: 10px; }.case-monitor-screen { aspect-ratio: 1.85; }.monitor-chrome,.monitor-caption { font-size: 6px; padding: 9px 12px; }.case-system-path { padding-top: 12px; }.case-path-detail { display: none; }.case-system-path > div { font-size: 7px; gap: 6px; }.case-chapter { min-height: 600px; padding: 55px 0; }.case-chapter h3 { font-size: 35px; }.case-chapter-thesis { font-size: 16px; }.case-chapter-summary { font-size: 13px; }.replay-visual,.knowledge-visual { padding: 12px 15px; }.replay-heading > span { font-size: 16px; }.replay-heading small { font-size: 6px; }.replay-orbit { position: absolute; left: 40%; right: 0; top: 10%; height: 85%; }.replay-fields { position: absolute; left: 15px; bottom: 18px; display: grid; border: none; gap: 12px; width: 43%; }.orbit-label { display: none; }.knowledge-stack { position: absolute; width: 65%; right: 0; top: 15px; height: 95%; }.knowledge-sheet { padding: 10px; }.knowledge-sheet > span { font-size: 5px; margin-bottom: 12px; }.knowledge-sheet i { margin-bottom: 8px; }.sheet-evidence strong { font-size: 18px; }.sheet-evidence em { bottom: 10px; left: 10px; font-size: 5px; padding-top: 5px; } }
 @media(min-width:701px) and (max-height:820px) { .case-monitor-screen { aspect-ratio: 1.85; }.case-visual-sticky { top: 90px; }.case-switcher { margin-bottom: 12px; }.case-system-path { padding-top: 16px; } }
+@media(max-width:700px) {
+  .case-chapter { padding: 36px 0; min-height: 550px; }
+  .case-chapter-summary { font-size: 14px; }
+  .monitor-chrome, .case-system-path > div { font-size: 9px; }
+  .case-chapter h3 { font-size: clamp(28px, 8.7vw, 35px); }
+  .case-actions a { scroll-margin-top: min(55svh, 490px); }
+}
+@media(max-width:700px) and (max-height:620px) {
+  .case-visual-column { position: static; }
+  .case-actions a { scroll-margin-top: 0; }
+}
 @media(prefers-reduced-motion:reduce) { .case-chapter { opacity: 1; min-height: 0; transition: none; }.case-visual-sticky,.case-visual-column { position: static; }.case-monitor { transform: none; }.replay-route { animation: none !important; }.monitor-scene-enter-active,.monitor-scene-leave-active { transition: none; } }
 </style>

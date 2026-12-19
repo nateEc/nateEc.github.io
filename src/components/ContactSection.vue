@@ -9,7 +9,7 @@ const form = ref({ name: '', email: '', subject: '', message: '' })
 const copy = computed(() => currentLanguage.value === 'zh'
   ? {
       kicker: '联系',
-      title: '有一个难以稳定下来的 Agent？',
+      title: '聊聊你的项目',
       intro: '欢迎交流 Agent 可靠性、AI 产品和工程实践。你可以直接发邮件，也可以先在这里生成一封带上下文的邮件草稿。',
       email: '直接邮件',
       location: '北京，中国 · 可远程协作',
@@ -24,8 +24,8 @@ const copy = computed(() => currentLanguage.value === 'zh'
     }
   : {
       kicker: 'Contact',
-      title: 'Have an agent that refuses to stay reliable?',
-      intro: 'I’m open to thoughtful conversations about agent reliability, AI products, and engineering practice. Email me directly or prepare a contextual draft here.',
+      title: 'What are you building?',
+      intro: 'Tell me about an agent you’re working on, where it breaks, or an idea you’d like to try.',
       email: 'Direct email',
       location: 'Beijing, China · Remote-friendly',
       formTitle: 'Prepare an email draft',
@@ -61,7 +61,7 @@ const openDraft = () => {
             <dd><a href="mailto:nathanshanusa@gmail.com">nathanshanusa@gmail.com</a></dd>
           </div>
           <div>
-            <dt>Location</dt>
+            <dt>{{ currentLanguage === 'zh' ? '所在地' : 'Location' }}</dt>
             <dd>{{ copy.location }}</dd>
           </div>
         </dl>
@@ -99,7 +99,7 @@ const openDraft = () => {
           <textarea v-model.trim="form.message" name="message" rows="6" :placeholder="copy.placeholders.message" required></textarea>
         </label>
 
-        <button class="button" type="submit">{{ copy.send }} <span aria-hidden="true">↗</span></button>
+        <button class="button" type="submit">{{ copy.send }} </button>
         <p class="privacy-note"><span aria-hidden="true">ⓘ</span>{{ copy.privacy }}</p>
       </form>
     </div>
@@ -125,6 +125,7 @@ const openDraft = () => {
 
 .contact-copy h2 {
   max-width: 640px;
+  text-wrap: balance;
   margin: 28px 0;
   font-size: clamp(3rem, 6vw, 6rem);
   line-height: 0.94;
@@ -152,9 +153,9 @@ const openDraft = () => {
 }
 
 .contact-details dt {
-  color: #697587;
+  color: #b6bfd1;
   font-family: var(--mono);
-  font-size: 0.65rem;
+  font-size: .8125rem;
   text-transform: uppercase;
 }
 
@@ -176,7 +177,7 @@ const openDraft = () => {
 .social-links a {
   color: #dbe2eb;
   font-family: var(--mono);
-  font-size: 0.7rem;
+  font-size: .875rem;
   text-underline-offset: 5px;
 }
 
@@ -186,7 +187,7 @@ const openDraft = () => {
   padding: 30px;
   border: 1px solid #394250;
   background: #0b0f15;
-  box-shadow: 12px 12px 0 rgba(37, 99, 235, 0.17);
+  border-radius: 16px;
 }
 
 .form-heading {
@@ -203,9 +204,9 @@ const openDraft = () => {
 }
 
 .form-heading > span {
-  color: #5e6a7b;
+  color: #aab6c6;
   font-family: var(--mono);
-  font-size: 0.62rem;
+  font-size: .8125rem;
 }
 
 .field-row {
@@ -222,7 +223,7 @@ label {
 label > span {
   color: #8995a6;
   font-family: var(--mono);
-  font-size: 0.63rem;
+  font-size: .8125rem;
   text-transform: uppercase;
 }
 
@@ -248,7 +249,7 @@ textarea {
 
 input::placeholder,
 textarea::placeholder {
-  color: #606c7d;
+  color: #9ba9bf;
 }
 
 input:focus,
@@ -269,7 +270,7 @@ textarea:focus {
   display: flex;
   gap: 9px;
   margin: 0;
-  color: #727f91;
+  color: #aab6c6;
   font-size: 0.73rem;
 }
 

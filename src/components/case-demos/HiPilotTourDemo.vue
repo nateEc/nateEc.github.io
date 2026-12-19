@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
+import CaseCapture from '../CaseCapture.vue'
 import type { Language } from '../../data/portfolio'
 
 const props = defineProps<{ language: Language }>()
@@ -57,6 +58,8 @@ const copy = computed(() => props.language === 'zh'
       title: '点击式产品导览',
       intro: '这些画面来自本机实际运行的 HiPilot Desktop.app。点击检查点，查看桌面 Agent 在真实窗口中的不同工作面。',
       scene: '场景',
+      previous: '上一幕',
+      next: '下一幕',
       verified: '近期加固',
       verifiedValue: '上游同步 · 终端 · 项目偏好',
       auth: '输入边界',
@@ -70,6 +73,8 @@ const copy = computed(() => props.language === 'zh'
       title: 'Click-through product tour',
       intro: 'These frames come from HiPilot Desktop.app running on this machine. Select a checkpoint to inspect each working surface inside the real window.',
       scene: 'Scene',
+      previous: 'Previous scene',
+      next: 'Next scene',
       verified: 'Recent hardening',
       verifiedValue: 'upstream sync · terminal · project preferences',
       auth: 'Input boundary',
@@ -107,8 +112,10 @@ const next = () => {
         <small>localhost / packaged build 0.0.28</small>
       </div>
       <div class="capture-stage">
-        <img :src="activeScene.image" :alt="`${copy.imageAlt} — ${t(activeScene.title)}`" width="956" height="768" />
-        <span class="hotspot" :style="{ inset: activeScene.position }" aria-hidden="true"><i></i></span>
+        <div class="tour-image">
+          <CaseCapture :src="activeScene.image" :alt="`${copy.imageAlt} — ${t(activeScene.title)}`" />
+          <span class="hotspot" :style="{ inset: activeScene.position }" aria-hidden="true"><i></i></span>
+        </div>
         <article class="scene-card" aria-live="polite">
           <p>{{ copy.scene }} / {{ String(scenes.findIndex((scene) => scene.id === activeScene.id) + 1).padStart(2, '0') }}</p>
           <h3>{{ t(activeScene.title) }}</h3>
@@ -119,7 +126,7 @@ const next = () => {
     </div>
 
     <nav class="tour-nav" :aria-label="copy.title">
-      <button type="button" aria-label="Previous scene" @click="previous">←</button>
+      <button type="button" :aria-label="copy.previous" @click="previous">←</button>
       <button
         v-for="(scene, index) in scenes"
         :key="scene.id"
@@ -131,7 +138,7 @@ const next = () => {
         <span>{{ String(index + 1).padStart(2, '0') }}</span>
         {{ t(scene.title) }}
       </button>
-      <button type="button" aria-label="Next scene" @click="next">→</button>
+      <button type="button" :aria-label="copy.next" @click="next">→</button>
     </nav>
 
     <footer class="verification-strip">
@@ -188,7 +195,7 @@ const next = () => {
   margin: 12px 0 0;
   color: #f6fbf8;
   font-size: clamp(2.4rem, 5vw, 5rem);
-  line-height: 0.92;
+  line-height: 1.05;
 }
 
 .tour-header > p {
@@ -239,38 +246,18 @@ const next = () => {
 .window-bar small { margin-left: auto; color: #6f8479; }
 
 .capture-stage {
-  position: relative;
-  min-height: 530px;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(240px, 1fr);
+  align-items: center;
   overflow: hidden;
-  background: #161616;
+  background: #101813;
 }
 
-.capture-stage img {
-  width: 100%;
-  min-height: 530px;
-  object-fit: cover;
-  object-position: top left;
-}
-
-.capture-stage::after {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  content: '';
-  background: linear-gradient(90deg, transparent 50%, rgb(3 8 6 / 60%) 100%), linear-gradient(0deg, rgb(3 8 6 / 50%), transparent 46%);
-}
+.tour-image { position: relative; background: #161616; }
+.tour-image .capture { aspect-ratio: 956 / 768; }
 
 .scene-card {
-  position: absolute;
-  right: clamp(18px, 4vw, 44px);
-  bottom: clamp(18px, 4vw, 40px);
-  z-index: 2;
-  width: min(390px, calc(100% - 36px));
-  padding: 22px;
-  border: 1px solid rgb(131 196 169 / 35%);
-  border-radius: 10px;
-  background: rgb(7 15 11 / 90%);
-  backdrop-filter: blur(18px);
+  padding: clamp(20px, 2.6vw, 34px);
 }
 
 .scene-card h3 {
@@ -296,7 +283,9 @@ const next = () => {
 
 .hotspot {
   position: absolute;
-  z-index: 3;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  transition: inset .35s ease;
   width: 19px;
   height: 19px;
   border: 1px solid #b8ffdf;
@@ -371,9 +360,7 @@ const next = () => {
 
 @media (max-width: 820px) {
   .tour-header { grid-template-columns: 1fr; gap: 20px; }
-  .capture-stage,
-  .capture-stage img { min-height: 470px; }
-  .capture-stage img { object-position: 25% top; }
+  .capture-stage { grid-template-columns: 1fr; }
   .tour-nav { grid-template-columns: repeat(4, 1fr); }
   .tour-nav button:first-child,
   .tour-nav button:last-child { display: none; }
@@ -383,12 +370,9 @@ const next = () => {
   .tour-demo { border-radius: 12px; }
   .tour-header { padding: 25px 18px; }
   .window-bar small { display: none; }
-  .capture-stage,
-  .capture-stage img { min-height: 430px; }
-  .capture-stage img { width: auto; max-width: none; height: 430px; }
-  .scene-card { right: 12px; bottom: 12px; width: calc(100% - 24px); padding: 17px; }
+  .scene-card { padding: 17px; }
   .hotspot { display: none; }
-  .tour-nav { overflow-x: auto; grid-template-columns: repeat(4, 138px); }
+  .tour-nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .verification-strip { grid-template-columns: 1fr; gap: 14px; }
   .verification-strip div + div { padding: 14px 0 0; border-top: 1px solid #28372f; border-left: 0; }
 }

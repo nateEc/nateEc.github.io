@@ -124,6 +124,14 @@ const steps = computed(() => props.language === 'zh'
   ? ['捕获候选', '脱敏快照', '原路径回放', '稳定字段比对', '生成审查包']
   : ['Capture candidate', 'Redact snapshot', 'Replay origin path', 'Compare stable fields', 'Build review bundle'])
 
+const stepEvidence = computed(() => [
+  activeFixture.value.signal,
+  `${copy.value.privacy}: ${copy.value.privacyValue}`,
+  `${copy.value.cost}: ${copy.value.costValue}`,
+  activeFixture.value.evidence,
+  activeFixture.value.verdict === 'pass' ? copy.value.pass : copy.value.review,
+])
+
 const runReplay = () => {
   if (timer) window.clearInterval(timer)
   running.value = true
@@ -141,9 +149,11 @@ const runReplay = () => {
 }
 
 const selectFixture = (fixture: ReplayFixture) => {
+  if (timer) window.clearInterval(timer)
+  running.value = false
   activeFixtureId.value = fixture.id
   completed.value = true
-  activeStep.value = steps.value.length - 1
+  activeStep.value = 0
 }
 
 onBeforeUnmount(() => {
@@ -198,15 +208,18 @@ onBeforeUnmount(() => {
           <li
             v-for="(step, index) in steps"
             :key="step"
-            :class="{ reached: completed || index <= activeStep, current: running && index === activeStep }"
+            :class="{ reached: index <= activeStep, current: index === activeStep }"
           >
-            <button type="button" @click="activeStep = index">
+            <button type="button" :disabled="running" :aria-label="`${index + 1}. ${step}`" :aria-pressed="index === activeStep" @click="activeStep = index">
               <span>{{ String(index + 1).padStart(2, '0') }}</span>
               {{ step }}
             </button>
           </li>
         </ol>
 
+        <p class="step-evidence" :aria-live="running ? 'off' : 'polite'">
+          <span>{{ steps[activeStep] }}</span>{{ stepEvidence[activeStep] }}
+        </p>
         <div class="comparison-grid" :class="{ muted: !completed }" aria-live="polite">
           <article>
             <p>{{ copy.baseline }}</p>
@@ -410,6 +423,8 @@ onBeforeUnmount(() => {
 }
 
 .case-bar button {
+  min-height: 42px;
+  flex-shrink: 0;
   padding: 7px 10px;
   border: 1px solid #3c4d66;
   border-radius: 5px;
@@ -444,7 +459,7 @@ onBeforeUnmount(() => {
 .trace {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
-  padding: 26px 0;
+  padding: 26px 0 14px;
   margin: 0;
   list-style: none;
 }
@@ -473,12 +488,25 @@ onBeforeUnmount(() => {
   width: 100%;
   padding: 0 5px;
   border: 0;
-  color: #6e7c8f;
+  color: #98a9c1;
   background: transparent;
   font-family: var(--mono);
-  font-size: 0.59rem;
+  font-size: 0.68rem;
   cursor: pointer;
 }
+.trace button:disabled { cursor: wait; }
+.step-evidence {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  align-items: center;
+  padding: 12px 16px;
+  color: #d8e0ec;
+  background: #131f30;
+  border-radius: 6px;
+  font: .75rem/1.4 var(--mono);
+}
+.step-evidence span { color: var(--demo-blue); }
 
 .trace button span {
   display: grid;
@@ -605,7 +633,10 @@ onBeforeUnmount(() => {
   .fixture-rail { grid-template-columns: 1fr; }
   .replay-workspace { padding: 12px; }
   .prompt-strip { grid-template-columns: 1fr; gap: 5px; }
-  .trace { overflow-x: auto; grid-template-columns: repeat(5, 105px); }
+  .trace { padding-top: 14px; }
+  .trace button { height: 44px; color: transparent; font-size: 0; }
+  .trace button span { font-size: .7rem; color: #98a9c1; margin: 0 auto; }
+  .trace li:not(:last-child)::after { top: 22px; }
   .comparison-grid { grid-template-columns: 1fr; }
   .schema-note { flex-direction: column; }
 }

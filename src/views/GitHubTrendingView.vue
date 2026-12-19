@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { computed, onMounted, ref, watchEffect } from 'vue'
-import { RouterLink } from 'vue-router'
+import { computed, onMounted, ref, watch, watchEffect } from 'vue'
+import SignalDesk from '../components/SignalDesk.vue'
 import { useLanguage } from '../composables/useLanguage'
 import { setPageMeta } from '../composables/usePageMeta'
 
@@ -17,17 +17,21 @@ const language = ref('all')
 const activeRepo = ref(0)
 
 const copy = computed(() => currentLanguage.value === 'zh' ? {
-  back: '返回作品集', desk: 'Tech Signal', radar: 'Repository Radar', kicker: 'NATHAN’S SIGNAL DESK · OPEN SOURCE',
-  titleLead: '今天，代码世界的', titleAccent: '引力正落向哪里？', intro: '每天观察 GitHub Trending。排名告诉我注意力在哪里，语言和主题告诉我开发者正在为什么下注。',
-  fresh: '今日雷达', stale: '最近快照', repos: '仓库', stars: '今日新增 stars', languages: '种语言', orbit: '趋势轨道', orbitHint: '轨道长度对应今日 star 增量', updated: '采样时间', cadence: '每日 14:30 · 北京时间',
-  all: '全部', filter: '语言频谱', ranking: '今日前十', open: '查看仓库', total: '累计 stars', forks: 'forks', today: '今日', themes: '注意力聚类', themesTitle: '热度之外，开发者在反复解决什么？', source: '查看 GitHub Trending',
-  loading: '正在校准今日雷达…', empty: '今天还没有可展示的趋势仓库。', error: '趋势快照暂时不可用。', retry: '重新读取', unknown: '未标注',
+  intro: '每天 14:30（北京时间）记录 GitHub Trending 前十名，按语言筛选，比较当天新增的星标。',
+  repos: '仓库', stars: '新增星标', languages: '编程语言',
+  orbit: '新增星标', orbitHint: '选择柱形查看仓库', updated: '采样时间',
+  all: '全部', filter: '按语言筛选', ranking: '热门仓库', open: '查看仓库',
+  total: '累计星标', forks: '复刻', today: '新增星标',
+  themes: '按主题浏览', themesTitle: '这些仓库在解决什么问题？', source: '查看 GitHub Trending',
+  loading: '正在读取趋势数据…', empty: '最近的快照中还没有仓库。', error: '趋势快照暂时不可用。', retry: '重新读取', unknown: '未标注',
 } : {
-  back: 'Back to portfolio', desk: 'Tech Signal', radar: 'Repository Radar', kicker: 'NATHAN’S SIGNAL DESK · OPEN SOURCE',
-  titleLead: 'Where is gravity', titleAccent: 'pulling code today?', intro: 'A daily read of GitHub Trending. Rank shows where attention lands; language and themes reveal what developers are betting on.',
-  fresh: 'Today’s radar', stale: 'Latest snapshot', repos: 'repositories', stars: 'stars gained today', languages: 'languages', orbit: 'Momentum orbit', orbitHint: 'lane length maps today’s star gain', updated: 'Sampled', cadence: 'Daily at 14:30 · Beijing time',
-  all: 'All', filter: 'Language spectrum', ranking: 'Today’s top ten', open: 'Open repository', total: 'total stars', forks: 'forks', today: 'today', themes: 'Attention clusters', themesTitle: 'Beyond velocity, what are builders solving repeatedly?', source: 'Open GitHub Trending',
-  loading: 'Calibrating today’s radar…', empty: 'No trending repositories are available today.', error: 'The radar snapshot is temporarily unavailable.', retry: 'Read again', unknown: 'Unknown',
+  intro: 'The top ten on GitHub Trending at 14:30 Beijing time each day. Filter by language and compare new stars.',
+  repos: 'Repositories', stars: 'New stars', languages: 'Languages',
+  orbit: 'New stars by rank', orbitHint: 'Select a bar to preview', updated: 'Sampled',
+  all: 'All', filter: 'Filter by language', ranking: 'Trending repositories', open: 'Open repository',
+  total: 'Total stars', forks: 'Forks', today: 'New stars',
+  themes: 'By topic', themesTitle: 'What are these projects building?', source: 'Open GitHub Trending',
+  loading: 'Reading GitHub trends…', empty: 'No trending repositories are available yet.', error: 'The radar snapshot is temporarily unavailable.', retry: 'Read again', unknown: 'Unknown',
 })
 
 watchEffect(() => setPageMeta(currentLanguage.value === 'zh' ? {
@@ -62,10 +66,12 @@ onMounted(loadRadar)
 const today = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date())
 const isFresh = computed(() => payload.value.date === today())
 const filteredRepos = computed(() => language.value === 'all' ? payload.value.repositories : payload.value.repositories.filter((repo) => repo.language === language.value))
-const activeRepository = computed(() => payload.value.repositories[activeRepo.value])
+const activeRepository = computed(() => filteredRepos.value[activeRepo.value])
+watch(language, () => { activeRepo.value = 0 })
+const languageName = (name: string) => name === 'Unknown' ? copy.value.unknown : name
 const maxStars = computed(() => Math.max(...payload.value.repositories.map((repo) => repo.starsToday), 1))
 const totalStarsToday = computed(() => payload.value.repositories.reduce((sum, repo) => sum + repo.starsToday, 0))
-const orbitWidth = (stars: number) => `${Math.max(7, (stars / maxStars.value) * 100)}%`
+const orbitHeight = (stars: number) => `${(stars / maxStars.value) * 100}%`
 const formatNumber = (value: number) => new Intl.NumberFormat(currentLanguage.value === 'zh' ? 'zh-CN' : 'en-US', { notation: value >= 10_000 ? 'compact' : 'standard', maximumFractionDigits: 1 }).format(value)
 const displayDate = (value: string, time = false) => { if (!value) return '—'; const parsed = new Date(time ? value : `${value.slice(0, 10)}T00:00:00+08:00`); if (Number.isNaN(parsed.getTime())) return value; return new Intl.DateTimeFormat(currentLanguage.value === 'zh' ? 'zh-CN' : 'en-US', { timeZone: 'Asia/Shanghai', month: 'short', day: '2-digit', ...(time ? { hour: '2-digit', minute: '2-digit', hour12: false } : {}) }).format(parsed) }
 const themeName = (name: string) => currentLanguage.value === 'zh' ? ({ 'Agent systems': 'Agent 系统', 'Developer tools': '开发者工具', 'AI infrastructure': 'AI 基础设施', 'Data & systems': '数据与系统', Security: '安全' }[name] ?? name) : name
@@ -73,49 +79,345 @@ const themeName = (name: string) => currentLanguage.value === 'zh' ? ({ 'Agent s
 
 <template>
   <main class="radar-page">
-    <header class="radar-hero">
-      <div class="shell">
-        <RouterLink class="radar-back" to="/">← {{ copy.back }}</RouterLink>
-        <nav class="signal-switcher" aria-label="Signal desk sections"><RouterLink to="/tech-news">{{ copy.desk }}</RouterLink><RouterLink class="is-current" to="/tech-news/github" aria-current="page">{{ copy.radar }}</RouterLink></nav>
-        <div class="radar-hero__grid">
-          <div class="radar-thesis">
-            <p class="radar-kicker">{{ copy.kicker }}</p><h1><span>{{ copy.titleLead }}</span><strong>{{ copy.titleAccent }}</strong></h1><p class="radar-intro">{{ copy.intro }}</p>
-            <dl class="radar-facts"><div><dt>{{ isFresh ? copy.fresh : copy.stale }}</dt><dd>{{ displayDate(payload.date) }}</dd></div><div><dt>{{ copy.repos }}</dt><dd>{{ payload.repositories.length }}</dd></div><div><dt>{{ copy.stars }}</dt><dd>+{{ formatNumber(totalStarsToday) }}</dd></div><div><dt>{{ copy.languages }}</dt><dd>{{ payload.languages.length }}</dd></div></dl>
+    <SignalDesk
+      radar :intro="copy.intro" :date="payload.date" :date-label="displayDate(payload.date)"
+      :ready="status === 'ready'" :fresh="isFresh"
+      :facts="[
+        { label: copy.repos, value: payload.repositories.length },
+        { label: copy.stars, value: '+' + formatNumber(totalStarsToday) },
+        { label: copy.languages, value: payload.languages.length },
+      ]"
+      :chart="copy.orbit" :scale="copy.orbitHint"
+    >
+      <div class="orbit">
+        <button v-for="(repo, index) in filteredRepos" :key="repo.fullName"
+          type="button" :aria-pressed="activeRepo === index"
+          :aria-label="`${repo.rank}. ${repo.fullName}, ${copy.stars}: ${repo.starsToday}`"
+          @mouseenter="activeRepo = index" @focus="activeRepo = index" @click="activeRepo = index">
+          <i :style="{ height: orbitHeight(repo.starsToday), animationDelay: index * 35 + 'ms' }"></i>
+          <span>{{ String(repo.rank).padStart(2, '0') }}</span>
+        </button>
+      </div>
+      <footer v-if="activeRepository">
+        <span>
+          {{ languageName(activeRepository.language) }} · +{{ formatNumber(activeRepository.starsToday) }} {{ copy.stars.toLowerCase() }}
+        </span>
+        <a :href="activeRepository.url" target="_blank" rel="noopener noreferrer">{{ activeRepository.fullName }} ↗</a>
+      </footer>
+    </SignalDesk>
+
+    <section class="radar-board" aria-labelledby="ranking-title">
+      <div class="shell radar-board__grid">
+        <aside class="spectrum">
+          <div class="spectrum__sticky">
+            <p class="mono-label">{{ copy.filter }}</p>
+            <nav :aria-label="copy.filter">
+              <button type="button" :aria-pressed="language === 'all'" @click="language = 'all'">
+                <span>{{ copy.all }}</span><b>{{ payload.repositories.length }}</b>
+              </button>
+              <button v-for="item in payload.languages" :key="item.name" type="button"
+                :aria-pressed="language === item.name" @click="language = item.name">
+                <span><i :style="{ backgroundColor: item.color }"></i>{{ languageName(item.name) }}</span>
+                <b>{{ item.share }}%</b>
+              </button>
+            </nav>
+            <div class="spectrum__note">
+              <span>{{ copy.updated }}</span>
+              <time :datetime="payload.updatedAt">{{ displayDate(payload.updatedAt, true) }}</time>
+            </div>
           </div>
-          <aside class="orbit-console" :aria-label="copy.orbit">
-            <header><div><span class="radar-live"><i></i>{{ isFresh ? copy.fresh : copy.stale }}</span><h2>{{ copy.orbit }}</h2></div><p>{{ copy.orbitHint }}</p></header>
-            <ol class="orbit-list"><li v-for="(repo, index) in payload.repositories" :key="repo.fullName" :class="{ active: activeRepo === index }" @mouseenter="activeRepo = index"><button type="button" :aria-label="repo.fullName" :aria-pressed="activeRepo === index" @focus="activeRepo = index" @click="activeRepo = index"><span>{{ String(repo.rank).padStart(2, '0') }}</span><i><b :style="{ width: orbitWidth(repo.starsToday), '--repo-color': repo.languageColor }"></b></i><strong>+{{ formatNumber(repo.starsToday) }}</strong></button></li></ol>
-            <footer v-if="activeRepository"><span :style="{ '--repo-color': activeRepository.languageColor }"><i></i>{{ activeRepository.language }}</span><strong>{{ activeRepository.fullName }}</strong></footer>
-          </aside>
+        </aside>
+        <div class="repo-river">
+          <h2 id="ranking-title" aria-live="polite">
+            {{ language === 'all' ? copy.ranking : languageName(language) }}
+          </h2>
+          <div v-if="status === 'loading'" class="radar-state" role="status">{{ copy.loading }}</div>
+          <div v-else-if="status === 'empty'" class="radar-state">{{ copy.empty }}</div>
+          <div v-else-if="status === 'error'" class="radar-state" role="alert">
+            <p>{{ copy.error }}</p><button type="button" @click="loadRadar">{{ copy.retry }}</button>
+          </div>
+          <ol v-else class="repo-list">
+            <li v-for="repo in filteredRepos" :key="repo.fullName">
+              <article class="repo-card">
+                <strong class="repo-rank">{{ String(repo.rank).padStart(2, '0') }}</strong>
+                <div class="repo-copy">
+                  <p class="repo-language"><i :style="{ backgroundColor: repo.languageColor }"></i>{{ languageName(repo.language) }}</p>
+                  <h3><a :href="repo.url" target="_blank" rel="noopener noreferrer">{{ repo.fullName }}</a></h3>
+                  <p class="repo-description">{{ repo.description || '—' }}</p>
+                  <a class="repo-open" :href="repo.url" target="_blank" rel="noopener noreferrer">{{ copy.open }} ↗</a>
+                </div>
+                <dl class="repo-metrics">
+                  <div class="repo-metrics__today">
+                    <dt>{{ copy.today }}</dt><dd>+{{ formatNumber(repo.starsToday) }}</dd>
+                  </div>
+                  <div><dt>{{ copy.total }}</dt><dd>{{ formatNumber(repo.totalStars) }}</dd></div>
+                  <div><dt>{{ copy.forks }}</dt><dd>{{ formatNumber(repo.forks) }}</dd></div>
+                </dl>
+              </article>
+            </li>
+          </ol>
         </div>
       </div>
-    </header>
+    </section>
 
-    <section class="radar-board" aria-labelledby="ranking-title"><div class="shell radar-board__grid">
-      <aside class="spectrum"><div class="spectrum__sticky"><p class="mono-label">{{ copy.filter }}</p><button type="button" :class="{ active: language === 'all' }" :aria-pressed="language === 'all'" @click="language = 'all'"><span>{{ copy.all }}</span><b>{{ payload.repositories.length }}</b></button><button v-for="item in payload.languages" :key="item.name" type="button" :class="{ active: language === item.name }" :aria-pressed="language === item.name" @click="language = item.name"><span><i :style="{ background: item.color }"></i>{{ item.name === 'Unknown' ? copy.unknown : item.name }}</span><b>{{ item.share }}%</b></button><div class="spectrum__note"><span>{{ copy.updated }}</span><time :datetime="payload.updatedAt">{{ displayDate(payload.updatedAt, true) }}</time><small>{{ copy.cadence }}</small></div></div></aside>
-      <div class="repo-river"><header><p class="mono-label">{{ copy.ranking }}</p><h2 id="ranking-title">{{ language === 'all' ? copy.ranking : language }}</h2></header><div v-if="status === 'loading'" class="radar-state" role="status">{{ copy.loading }}</div><div v-else-if="status === 'empty'" class="radar-state">{{ copy.empty }}</div><div v-else-if="status === 'error'" class="radar-state" role="alert"><p>{{ copy.error }}</p><button type="button" @click="loadRadar">{{ copy.retry }}</button></div>
-        <ol v-else class="repo-list"><li v-for="repo in filteredRepos" :key="repo.fullName"><article class="repo-card"><div class="repo-rank"><span>RANK</span><strong>{{ String(repo.rank).padStart(2, '0') }}</strong></div><div class="repo-copy"><p><span :style="{ background: repo.languageColor }"></span>{{ repo.language === 'Unknown' ? copy.unknown : repo.language }}</p><h3><a :href="repo.url" target="_blank" rel="noopener noreferrer">{{ repo.fullName }}</a></h3><p class="repo-description">{{ repo.description || '—' }}</p><a class="repo-open" :href="repo.url" target="_blank" rel="noopener noreferrer">{{ copy.open }} ↗</a></div><dl class="repo-metrics"><div class="repo-metrics__today"><dt>{{ copy.today }}</dt><dd>+{{ formatNumber(repo.starsToday) }}</dd></div><div><dt>{{ copy.total }}</dt><dd>{{ formatNumber(repo.totalStars) }}</dd></div><div><dt>{{ copy.forks }}</dt><dd>{{ formatNumber(repo.forks) }}</dd></div></dl></article></li></ol>
+    <section v-if="payload.themes.length" class="attention" aria-labelledby="attention-title">
+      <div class="shell attention__grid">
+        <div>
+          <p class="mono-label">{{ copy.themes }}</p>
+          <h2 id="attention-title">{{ copy.themesTitle }}</h2>
+        </div>
+        <ol>
+          <li v-for="(theme, index) in payload.themes" :key="theme.name">
+            <span>{{ String(index + 1).padStart(2, '0') }}</span>
+            <div><h3>{{ themeName(theme.name) }}</h3><p>{{ theme.repositories.join(' · ') }}</p></div>
+            <strong>{{ theme.count }}/{{ payload.repositories.length }}</strong>
+          </li>
+        </ol>
+        <a v-if="payload.source" :href="payload.source" target="_blank" rel="noopener noreferrer">{{ copy.source }} ↗</a>
       </div>
-    </div></section>
-
-    <section class="attention" aria-labelledby="attention-title"><div class="shell attention__grid"><div><p class="mono-label">{{ copy.themes }}</p><h2 id="attention-title">{{ copy.themesTitle }}</h2></div><ol><li v-for="(theme, index) in payload.themes" :key="theme.name"><span>{{ String(index + 1).padStart(2, '0') }}</span><div><h3>{{ themeName(theme.name) }}</h3><p>{{ theme.repositories.join(' · ') }}</p></div><strong>{{ theme.count }}/{{ payload.repositories.length }}</strong></li></ol><a v-if="payload.source" :href="payload.source" target="_blank" rel="noopener noreferrer">{{ copy.source }} ↗</a></div></section>
+    </section>
   </main>
 </template>
 
 <style scoped>
-.radar-page { --radar: #3155d9; --radar-hot: #f06449; --radar-violet: #7961d8; --radar-soft: #e9edff; --console: #10131c; --console-line: #2a3040; padding-top: 72px; }
-:global(html[data-theme='dark'] .radar-page) { --radar: #8ea6ff; --radar-hot: #ff8c73; --radar-violet: #b7a9ff; --radar-soft: #202947; --console: #090b10; --console-line: #293044; }
-.radar-hero { position: relative; padding: 38px 0 80px; overflow: hidden; border-bottom: 1px solid var(--line); }.radar-hero::before { position: absolute; inset: 0 0 auto; height: 3px; background: linear-gradient(90deg, var(--radar) 0 38%, transparent 38% 42%, var(--radar-hot) 42% 61%, transparent 61%); content: ''; }
-.radar-back { display: inline-block; margin: 16px 0 28px; color: var(--muted); font: .7rem var(--mono); text-underline-offset: 4px; }.signal-switcher { display: inline-flex; gap: 6px; margin-left: 28px; padding: 4px; border: 1px solid var(--line); border-radius: 999px; }.signal-switcher a { padding: 7px 12px; border-radius: 999px; color: var(--muted); font: .62rem var(--mono); text-decoration: none; }.signal-switcher a.is-current { color: white; background: var(--radar); }
-.radar-hero__grid { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(430px, .92fr); gap: clamp(54px, 8vw, 110px); align-items: end; margin-top: 44px; }.radar-kicker { margin: 0 0 22px; color: var(--radar); font: 600 .68rem var(--mono); letter-spacing: .12em; }.radar-thesis h1 { max-width: 780px; margin: 0 0 28px; font-size: clamp(3.2rem, 6vw, 6.8rem); letter-spacing: -.066em; line-height: .88; }.radar-thesis h1 span, .radar-thesis h1 strong { display: block; }.radar-thesis h1 strong { margin-top: .16em; color: var(--radar); font-weight: 600; }.radar-intro { max-width: 650px; margin: 0 0 34px; color: var(--muted); font-size: 1.02rem; line-height: 1.72; }
-.radar-facts { display: grid; grid-template-columns: 1.2fr .7fr 1.1fr .7fr; margin: 0; border-block: 1px solid var(--line); }.radar-facts div { padding: 14px; border-right: 1px solid var(--line); }.radar-facts div:first-child { padding-left: 0; }.radar-facts div:last-child { border: 0; }.radar-facts dt { color: var(--quiet); font: .58rem var(--mono); text-transform: uppercase; }.radar-facts dd { margin: 5px 0 0; font-family: var(--display); font-size: 1.08rem; font-weight: 650; }
-.orbit-console { color: #edf1ff; background: var(--console); box-shadow: 11px 11px 0 var(--radar-hot); }.orbit-console > header { display: flex; justify-content: space-between; gap: 20px; padding: 18px 20px; border-bottom: 1px solid var(--console-line); }.orbit-console h2 { margin: 6px 0 0; font-size: 1.15rem; }.orbit-console header p { max-width: 150px; margin: 0; color: #818ba2; font: .56rem/1.5 var(--mono); text-align: right; text-transform: uppercase; }.radar-live { display: flex; gap: 7px; align-items: center; color: #aab4cb; font: .56rem var(--mono); letter-spacing: .08em; text-transform: uppercase; }.radar-live i { width: 7px; height: 7px; border-radius: 50%; background: var(--radar-hot); box-shadow: 0 0 0 4px rgb(240 100 73 / 17%); }
-.orbit-list { display: grid; gap: 1px; padding: 11px 18px; margin: 0; list-style: none; background: var(--console-line); }.orbit-list li { background: var(--console); }.orbit-list button { display: grid; grid-template-columns: 28px 1fr 58px; gap: 10px; align-items: center; width: 100%; padding: 7px 3px; border: 0; color: #738097; background: transparent; font: .58rem var(--mono); cursor: pointer; }.orbit-list button > i { height: 2px; background: #242b39; }.orbit-list button b { display: block; height: 100%; background: linear-gradient(90deg, var(--repo-color), var(--radar-hot)); transform-origin: left; transition: transform .3s, filter .3s; }.orbit-list strong { color: #8995aa; font-weight: 500; text-align: right; }.orbit-list li.active button { color: white; }.orbit-list li.active button b { filter: brightness(1.4); transform: scaleY(3); }.orbit-list li.active strong { color: white; }.orbit-console footer { display: flex; justify-content: space-between; gap: 16px; padding: 13px 20px; border-top: 1px solid var(--console-line); font: .58rem var(--mono); }.orbit-console footer span { display: flex; gap: 7px; align-items: center; color: #8d98ad; }.orbit-console footer span i { width: 7px; height: 7px; border-radius: 50%; background: var(--repo-color); }.orbit-console footer strong { overflow: hidden; max-width: 65%; color: #d9dfeb; font-weight: 500; text-overflow: ellipsis; white-space: nowrap; }
-.radar-board { background: var(--surface); }.radar-board__grid { display: grid; grid-template-columns: minmax(205px, .42fr) minmax(0, 1.58fr); gap: clamp(54px, 8vw, 112px); }.spectrum { border-right: 1px solid var(--line); }.spectrum__sticky { position: sticky; top: 96px; padding: 78px 36px 78px 0; }.spectrum .mono-label, .repo-river .mono-label, .attention .mono-label { color: var(--radar); }.spectrum button { display: flex; justify-content: space-between; width: 100%; padding: 13px 0; border: 0; border-bottom: 1px solid var(--line); color: var(--muted); background: transparent; font: .67rem var(--mono); cursor: pointer; }.spectrum button:first-of-type { margin-top: 22px; border-top: 1px solid var(--line-strong); }.spectrum button span { display: flex; gap: 8px; align-items: center; }.spectrum button span i { width: 7px; height: 7px; border-radius: 50%; }.spectrum button b { color: var(--quiet); font-weight: 500; }.spectrum button.active, .spectrum button.active b { color: var(--radar); }.spectrum__note { display: grid; gap: 5px; margin-top: 36px; color: var(--quiet); font: .59rem var(--mono); }.spectrum__note time { color: var(--ink); font-size: .7rem; }.spectrum__note small { line-height: 1.5; }
-.repo-river { padding: 78px 0 96px; }.repo-river > header { display: flex; justify-content: space-between; align-items: end; margin-bottom: 30px; }.repo-river h2 { margin: 0; font-size: clamp(2rem, 4vw, 4.4rem); letter-spacing: -.05em; }.repo-list { display: grid; padding: 0; margin: 0; border-top: 1px solid var(--line-strong); list-style: none; }.repo-card { display: grid; grid-template-columns: 82px minmax(0, 1fr) 190px; gap: 28px; padding: 30px 0; border-bottom: 1px solid var(--line); transition: padding .25s, border-color .25s; }.repo-card:hover { padding-inline: 12px; border-color: var(--radar); }.repo-rank { display: grid; align-content: start; gap: 5px; }.repo-rank span { color: var(--quiet); font: .55rem var(--mono); }.repo-rank strong { color: var(--radar); font: 500 1.8rem var(--mono); }.repo-copy > p:first-child { display: flex; gap: 7px; align-items: center; margin: 0 0 9px; color: var(--muted); font: .59rem var(--mono); }.repo-copy > p:first-child span { width: 7px; height: 7px; border-radius: 50%; }.repo-copy h3 { margin: 0; font-size: clamp(1.25rem, 2.2vw, 2rem); letter-spacing: -.035em; }.repo-copy h3 a { color: var(--ink); text-decoration: none; overflow-wrap: anywhere; }.repo-copy h3 a:hover { color: var(--radar); }.repo-description { max-width: 680px; margin: 12px 0 15px; color: var(--muted); line-height: 1.65; }.repo-open { color: var(--radar); font: .63rem var(--mono); text-underline-offset: 4px; }
-.repo-metrics { display: grid; grid-template-columns: 1fr 1fr; margin: 0; align-content: start; }.repo-metrics div { padding: 10px 0 10px 13px; border-left: 1px solid var(--line); }.repo-metrics__today { grid-column: 1 / -1; }.repo-metrics dt { color: var(--quiet); font: .54rem var(--mono); text-transform: uppercase; }.repo-metrics dd { margin: 4px 0 0; font: 600 1rem var(--mono); }.repo-metrics__today dd { color: var(--radar-hot); font-size: 1.45rem; }.radar-state { padding: 60px 0; border-block: 1px solid var(--line); color: var(--muted); }.radar-state button { margin-top: 12px; padding: 9px 13px; border: 1px solid var(--radar); color: var(--radar); background: transparent; cursor: pointer; }
-.attention { padding: 94px 0; border-top: 1px solid var(--line); background: color-mix(in srgb, var(--surface) 92%, var(--radar-soft)); }.attention__grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(48px, 8vw, 112px); }.attention h2 { max-width: 480px; margin: 16px 0 0; font-size: clamp(2.3rem, 4.2vw, 4.9rem); letter-spacing: -.055em; line-height: .98; }.attention ol { padding: 0; margin: 0; border-top: 1px solid var(--line-strong); list-style: none; }.attention li { display: grid; grid-template-columns: 36px 1fr auto; gap: 18px; align-items: center; padding: 22px 0; border-bottom: 1px solid var(--line); }.attention li > span { color: var(--radar); font: .7rem var(--mono); }.attention h3 { margin: 0 0 6px; font-size: 1.25rem; }.attention li p { margin: 0; color: var(--muted); font: .62rem/1.6 var(--mono); overflow-wrap: anywhere; }.attention li > strong { color: var(--radar-hot); font: 500 1rem var(--mono); }.attention__grid > a { grid-column: 2; justify-self: start; color: var(--radar); font: .66rem var(--mono); text-underline-offset: 5px; }
-@media (max-width: 900px) { .radar-hero__grid { grid-template-columns: 1fr; }.radar-board__grid { grid-template-columns: 1fr; }.spectrum { border-right: 0; border-bottom: 1px solid var(--line); }.spectrum__sticky { position: static; padding: 42px 0; }.spectrum__note { display: none; }.repo-river { padding-top: 56px; }.attention__grid { grid-template-columns: 1fr; }.attention__grid > a { grid-column: 1; }.repo-card { grid-template-columns: 62px minmax(0, 1fr); }.repo-metrics { grid-column: 2; grid-template-columns: repeat(3, 1fr); }.repo-metrics__today { grid-column: auto; } }
-@media (max-width: 600px) { .radar-hero { padding-bottom: 58px; }.signal-switcher { display: flex; width: fit-content; margin: 0 0 28px; }.radar-hero__grid { margin-top: 18px; }.radar-thesis h1 { font-size: clamp(3rem, 16vw, 4.7rem); }.radar-facts { grid-template-columns: 1fr 1fr; }.radar-facts div:nth-child(2) { border-right: 0; }.radar-facts div:nth-child(-n+2) { border-bottom: 1px solid var(--line); }.radar-facts div:nth-child(3) { padding-left: 0; }.orbit-console { box-shadow: 7px 7px 0 var(--radar-hot); }.repo-card { grid-template-columns: 44px minmax(0, 1fr); gap: 16px; }.repo-card:hover { padding-inline: 0; }.repo-metrics { grid-column: 1 / -1; }.repo-river > header { display: block; }.repo-river h2 { margin-top: 10px; }.attention { padding: 70px 0; } }
-@media (prefers-reduced-motion: reduce) { .orbit-list button b, .repo-card { transition: none; } }
+.radar-page { overflow-wrap: anywhere; }
+.orbit {
+  display: flex;
+  height: 114px;
+  margin-bottom: 32px;
+  background: linear-gradient(#ffffff19 1px, transparent 1px) 0 0 / 100% 25%;
+}
+.orbit button {
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  flex: 1;
+}
+.orbit button i {
+  display: block;
+  width: 62%;
+  max-width: 46px;
+  background: linear-gradient(180deg, #649dff 0%, #3364d6 100%);
+  mask-image: repeating-linear-gradient(to bottom, black 0 5px, transparent 5px 6px);
+  opacity: .8;
+  transform-origin: bottom;
+  animation: acquire 650ms cubic-bezier(.2,.75,.27,1) backwards;
+  transition: opacity .18s ease;
+}
+.orbit button[aria-pressed="true"] i {
+  background: linear-gradient(180deg, #dcfaff 0%, #76c6ff 45%, #3d76fa 100%);
+  opacity: 1;
+}
+.orbit button span {
+  position: absolute;
+  top: calc(100% + 6px);
+}
+@keyframes acquire { from { transform: scaleY(0); } }
+.radar-board {
+  border-top: 1px solid var(--line);
+  background: var(--surface);
+}
+.radar-board__grid {
+  display: grid;
+  grid-template-columns: minmax(205px, .42fr) minmax(0, 1.58fr);
+  gap: clamp(36px, 5vw, 76px);
+}
+.spectrum {
+  border-right: 1px solid var(--line);
+}
+.spectrum__sticky {
+  position: sticky;
+  top: 96px;
+  padding: 42px 26px 42px 0;
+}
+.spectrum .mono-label { margin-bottom: 25px; }
+.spectrum nav { border-top: 1px solid var(--line-strong); }
+.spectrum button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 0;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  background: transparent;
+  font: 0.78rem var(--mono);
+  cursor: pointer;
+}
+.spectrum button span, .repo-language {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.spectrum i, .repo-language i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px #80808055;
+}
+.spectrum button b { font-weight: 500; }
+.spectrum button:hover, .spectrum button[aria-pressed="true"] {
+  color: var(--blue);
+  border-color: currentColor;
+}
+.spectrum__note {
+  display: grid;
+  gap: 5px;
+  margin-top: 36px;
+  color: var(--muted);
+  font: 0.74rem var(--mono);
+}
+.spectrum__note time { color: var(--ink); }
+.repo-river { padding: 42px 0 82px; }
+.repo-river h2 {
+  margin: 0 0 22px;
+  font-size: clamp(2rem, 3vw, 2.5rem);
+  line-height: 1;
+}
+.repo-list {
+  padding: 0;
+  margin: 0;
+  border-top: 2px solid var(--blue);
+  list-style: none;
+}
+.repo-card {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr) 202px;
+  gap: 22px;
+  padding: 28px 0;
+  border-bottom: 1px solid var(--line);
+  transition: border-color .2s ease;
+}
+.repo-card:is(:hover, :focus-within) { border-color: var(--blue); }
+.repo-rank {
+  color: var(--blue);
+  font: 500 1.7rem/1 var(--mono);
+}
+.repo-language {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font: 0.78rem var(--mono);
+}
+.repo-copy h3 {
+  margin: 0;
+  font-size: clamp(1.25rem, 2.1vw, 2rem);
+  line-height: 1.2;
+}
+.repo-copy h3 a { text-decoration: none; }
+.repo-copy h3 a:hover { color: var(--blue); }
+.repo-description {
+  margin: 12px 0 4px;
+  color: var(--muted);
+}
+.repo-open, .attention__grid > a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--blue);
+  font: 500 0.8rem var(--mono);
+  text-underline-offset: 4px;
+}
+.repo-metrics {
+  display: grid;
+  grid-template-columns: 1.12fr 1fr;
+  margin: 0;
+  align-content: start;
+}
+.repo-metrics div {
+  padding: 10px 0 10px 12px;
+  border-left: 1px solid var(--line);
+}
+.repo-metrics__today { grid-column: 1 / -1; }
+.repo-metrics dt { color: var(--muted); font: 0.74rem var(--mono); }
+.repo-metrics dd {
+  margin: 4px 0 0;
+  font: 600 1rem var(--mono);
+}
+.repo-metrics__today dd { color: var(--blue); font-size: 1.35rem; }
+.radar-state {
+  padding: 40px 0;
+  border-block: 1px solid var(--line);
+  color: var(--muted);
+}
+.radar-state button {
+  min-height: 44px;
+  padding: 9px 13px;
+  border: 1px solid var(--blue);
+  color: var(--blue);
+  background: transparent;
+  cursor: pointer;
+}
+.attention {
+  padding: 82px 0;
+  border-top: 1px solid var(--line);
+  background: var(--paper-deep);
+}
+.attention__grid {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 20px clamp(40px, 6vw, 110px);
+}
+.attention h2 {
+  margin: 16px 0 0;
+  font-size: clamp(2rem, 4vw, 3.8rem);
+  line-height: 1.08;
+}
+.attention ol {
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid var(--line-strong);
+  list-style: none;
+}
+.attention li {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: center;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+}
+.attention li > span { color: var(--blue); font: 0.75rem var(--mono); }
+.attention h3 { margin: 0 0 6px; font-size: 1.25rem; }
+.attention li p { margin: 0; color: var(--muted); font: 0.8rem/1.6 var(--mono); }
+.attention li > strong { color: var(--blue); font: 500 1rem var(--mono); }
+.attention__grid > a { grid-column: 2; justify-self: start; }
+@media (max-width: 960px) {
+  .radar-board__grid, .attention__grid { grid-template-columns: minmax(0, 1fr); }
+  .radar-board__grid { gap: 0; }
+  .spectrum { border-right: 0; }
+  .spectrum__sticky { position: static; padding: 0; }
+  .spectrum .mono-label, .spectrum__note { display: none; }
+  .spectrum nav {
+    display: flex;
+    overflow-x: auto;
+    gap: 14px;
+    border: none;
+    scrollbar-width: thin;
+  }
+  .spectrum button {
+    flex: none;
+    width: max-content;
+    min-height: 52px;
+    padding: 12px 4px;
+    font: 500 0.82rem var(--body);
+    border-width: 2px;
+    outline-offset: -3px;
+  }
+  .repo-river { padding: 24px 0 52px; }
+  .repo-river h2 { margin-bottom: 16px; font-size: 1.75rem; }
+  .attention { padding: 48px 0; }
+  .attention__grid > a { grid-column: 1; }
+}
+@media (max-width: 720px) {
+  .repo-card { grid-template-columns: 36px minmax(0, 1fr); gap: 14px; padding-block: 22px; }
+  .repo-rank { font-size: 1.45rem; }
+  .repo-description { font-size: 0.94rem; }
+  .repo-metrics { grid-column: 1 / -1; grid-template-columns: 1fr 1fr 1fr; }
+  .repo-metrics div { padding: 0 0 0 8px; }
+  .repo-metrics__today { grid-column: auto; }
+  .repo-metrics__today dd { font-size: 1rem; }
+}
 </style>

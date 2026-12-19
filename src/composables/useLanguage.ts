@@ -7,7 +7,7 @@ const currentLanguage = ref<Language>('en')
 export function useLanguage() {
   const setLanguage = (lang: Language) => {
     currentLanguage.value = lang
-    localStorage.setItem('preferred-language', lang)
+    try { localStorage.setItem('preferred-language', lang) } catch { /* Private browsing may block storage. */ }
     document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en'
   }
 
@@ -17,10 +17,11 @@ export function useLanguage() {
   }
 
   const initLanguage = () => {
-    const saved = localStorage.getItem('preferred-language') as Language
-    if (saved && (saved === 'en' || saved === 'zh')) {
-      currentLanguage.value = saved
-    }
+    let saved
+    try { saved = localStorage.getItem('preferred-language') } catch { /* Use browser language. */ }
+    currentLanguage.value = saved === 'en' || saved === 'zh'
+      ? saved
+      : navigator.language.toLowerCase().startsWith('zh') ? 'zh' : 'en'
     document.documentElement.lang = currentLanguage.value === 'zh' ? 'zh-CN' : 'en'
   }
 

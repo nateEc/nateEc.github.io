@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { computed, onMounted, ref, watchEffect } from 'vue'
-import { RouterLink } from 'vue-router'
+import { computed, onMounted, ref, watch, watchEffect } from 'vue'
+import SignalDesk from '../components/SignalDesk.vue'
 import { useLanguage } from '../composables/useLanguage'
 import { setPageMeta } from '../composables/usePageMeta'
 
@@ -40,29 +40,23 @@ const payload = ref<NewsPayload>({ updatedAt: '', date: '', sections: [] })
 
 const copy = computed(() => currentLanguage.value === 'zh'
   ? {
-      back: '返回作品集',
-      kicker: 'NATHAN’S SIGNAL DESK · DAILY',
-      titleLead: '我不追完所有新闻。',
-      titleAccent: '只保留值得改变判断的信号。',
-      intro: '每天从 Hacker News 与 TechCrunch 各选 8 条，关注开发者社区与科技产业。热度只负责排序；是否值得读，仍由事实、工程影响和后续问题决定。',
-      fresh: '今日快照',
-      stale: '最近快照',
+      intro: '每天从 Hacker News 和 TechCrunch 各选 8 篇，按讨论热度和工程相关性排序。',
       updated: '生成时间',
-      cadence: '每日 11:30 · 北京时间',
+      cadence: '每日 · 北京时间',
       sources: '信息源',
-      signals: '条信号',
-      trace: '今日信号强度',
-      traceHint: '公开信号排序 · 原文可核验',
+      signals: '篇报道',
+      trace: '热度曲线',
+      traceHint: '按得分排列 · 选择节点查看原文',
       filter: '按来源筛选',
-      all: '全部信号',
-      lead: '最高信号',
-      feed: '信号流',
+      all: '全部',
+      lead: '头条',
+      feed: '新闻速览',
       score: '趋势',
       why: '入选依据',
       open: '阅读原文',
       sourcePage: '查看来源',
       method: '筛选方法',
-      methodTitle: '让热度进入视野，让判断留在人手里。',
+      methodTitle: '这些报道如何排序？',
       methodBody: '每天汇总 Hacker News 与 TechCrunch 各 8 条，保留原文链接、发布时间与趋势依据，并提供中英文阅读。分数用于建立阅读顺序，不替代事实核验。',
       methodTags: ['时效性', '讨论热度', '工程相关性'],
       loading: '正在读取最新信号…',
@@ -71,29 +65,23 @@ const copy = computed(() => currentLanguage.value === 'zh'
       retry: '重新读取',
     }
   : {
-      back: 'Back to portfolio',
-      kicker: 'NATHAN’S SIGNAL DESK · DAILY',
-      titleLead: 'I don’t read everything.',
-      titleAccent: 'I keep the signals that might change my mind.',
-      intro: 'Eight stories each from Hacker News and TechCrunch, every day. Momentum sets the reading order; facts, engineering impact, and open questions decide what deserves attention.',
-      fresh: 'Today’s snapshot',
-      stale: 'Latest snapshot',
+      intro: 'Eight stories each from Hacker News and TechCrunch, ranked by discussion and relevance to engineers.',
       updated: 'Generated',
-      cadence: 'Daily at 11:30 · Beijing time',
+      cadence: 'Daily · Beijing time',
       sources: 'sources',
       signals: 'signals',
-      trace: 'Today’s signal strength',
-      traceHint: 'ranked from public signals · source-linked',
+      trace: 'Story scores',
+      traceHint: 'Select a point to preview',
       filter: 'Filter by source',
-      all: 'All signals',
-      lead: 'Strongest signal',
-      feed: 'Signal stream',
+      all: 'All',
+      lead: 'Top story',
+      feed: 'Headlines',
       score: 'trend',
       why: 'Why it surfaced',
       open: 'Read original',
       sourcePage: 'Open source',
       method: 'Selection method',
-      methodTitle: 'Let momentum into the room. Keep judgment human.',
+      methodTitle: 'How are stories ranked?',
       methodBody: 'Eight stories from Hacker News and eight from TechCrunch, available in English and Chinese with original links, publication times, and ranking evidence. The score sets an order; it does not replace verification.',
       methodTags: ['Recency', 'Discussion', 'Engineering relevance'],
       loading: 'Reading the latest signals…',
@@ -199,27 +187,23 @@ const filteredItems = computed(() => activeSource.value === 'all'
 
 const leadItem = computed(() => filteredItems.value[0])
 const streamItems = computed(() => filteredItems.value.slice(1))
-const traceItems = computed(() => allItems.value.slice(0, 8))
+const traceItems = computed(() => filteredItems.value.slice(0, 8))
 const maxScore = computed(() => Math.max(...allItems.value.map((item) => item.score ?? 0), 1))
+const activePoint = ref(0)
+const selectedItem = computed(() => traceItems.value[activePoint.value])
+watch(activeSource, () => { activePoint.value = 0 })
 
-const tracePoints = computed(() => {
-  const items = traceItems.value
-  if (!items.length) return ''
-  return items.map((item, index) => {
-    const x = items.length === 1 ? 300 : 22 + (index * 556) / (items.length - 1)
-    const y = 140 - ((item.score ?? 0) / maxScore.value) * 108
-    return `${x.toFixed(1)},${y.toFixed(1)}`
-  }).join(' ')
+// Give each rank a full-width hit area; the polyline runs through column centers.
+const trace = computed(() => {
+  const scores = traceItems.value.map((item) => item.score ?? 0)
+  const top = Math.max(...scores)
+  const bottom = Math.min(...scores)
+  return scores.map((score, index) => ({
+    x: ((index + 0.5) / scores.length) * 100,
+    y: top === bottom ? 50 : 12 + 76 * (top - score) / (top - bottom),
+  }))
 })
-
-const pointPosition = (item: RankedNewsItem, index: number) => {
-  const count = traceItems.value.length
-  const left = count === 1 ? 50 : 3.67 + (index * 92.66) / (count - 1)
-  const top = 87.5 - ((item.score ?? 0) / maxScore.value) * 67.5
-  return { left: `${left}%`, top: `${top}%` }
-}
-
-const sourceLabel = (name: string) => name
+const tracePoints = computed(() => trace.value.map(({ x, y }) => `${x},${y}`).join(' '))
 
 const displayDate = (value?: string, withTime = false) => {
   if (!value) return '—'
@@ -243,7 +227,7 @@ const todayInBeijing = () => new Intl.DateTimeFormat('en-CA', {
 }).format(new Date())
 
 const isFresh = computed(() => payload.value.date === todayInBeijing())
-const scoreWidth = (score?: number) => `${Math.max(8, Math.min(100, ((score ?? 0) / maxScore.value) * 100))}%`
+const scoreWidth = (score?: number) => `${Math.max(0, Math.min(100, ((score ?? 0) / maxScore.value) * 100))}%`
 const itemReasons = (item: NewsItem) => item.reasons?.map((reason) => {
   if (currentLanguage.value === 'zh') return reason
   if (reason.startsWith('HN分数')) return reason.replace('HN分数', 'HN score ')
@@ -257,85 +241,50 @@ const itemReasons = (item: NewsItem) => item.reasons?.map((reason) => {
 
 <template>
   <main class="signal-page">
-    <header class="signal-hero">
-      <div class="shell">
-        <RouterLink class="signal-back" to="/">← {{ copy.back }}</RouterLink>
-        <nav class="signal-switcher" aria-label="Signal desk sections">
-          <RouterLink class="is-current" to="/tech-news" aria-current="page">Tech Signal</RouterLink>
-          <RouterLink to="/tech-news/github">Repository Radar</RouterLink>
-        </nav>
-
-        <div class="signal-hero__grid">
-          <div class="signal-thesis">
-            <p class="signal-kicker">{{ copy.kicker }}</p>
-            <h1>
-              <span>{{ copy.titleLead }}</span>
-              <strong>{{ copy.titleAccent }}</strong>
-            </h1>
-            <p class="signal-intro">{{ copy.intro }}</p>
-
-            <dl class="signal-facts">
-              <div>
-                <dt>{{ isFresh ? copy.fresh : copy.stale }}</dt>
-                <dd>{{ displayDate(payload.date) }}</dd>
-              </div>
-              <div>
-                <dt>{{ copy.sources }}</dt>
-                <dd>{{ payload.sections.length }}</dd>
-              </div>
-              <div>
-                <dt>{{ copy.signals }}</dt>
-                <dd>{{ allItems.length }}</dd>
-              </div>
-            </dl>
-          </div>
-
-          <aside class="signal-trace" :aria-label="copy.trace">
-            <header>
-              <div>
-                <span class="trace-live"><i></i>{{ isFresh ? copy.fresh : copy.stale }}</span>
-                <h2>{{ copy.trace }}</h2>
-              </div>
-              <p>{{ copy.traceHint }}</p>
-            </header>
-
-            <div class="trace-plot" aria-hidden="true">
-              <svg viewBox="0 0 600 160" preserveAspectRatio="none">
-                <line x1="0" y1="36" x2="600" y2="36" />
-                <line x1="0" y1="86" x2="600" y2="86" />
-                <line x1="0" y1="136" x2="600" y2="136" />
-                <polyline v-if="tracePoints" :points="tracePoints" />
-              </svg>
-              <span
-                v-for="(item, index) in traceItems"
-                :key="item.url"
-                class="trace-point"
-                :style="pointPosition(item, index)"
-              ></span>
-            </div>
-
-            <ol class="trace-labels">
-              <li v-for="(item, index) in traceItems" :key="item.url">
-                <span>{{ String(index + 1).padStart(2, '0') }}</span>
-                <b>{{ item.score?.toFixed(1) ?? '—' }}</b>
-              </li>
-            </ol>
-
-            <footer>
-              <span>{{ copy.updated }} · {{ displayDate(payload.updatedAt, true) }}</span>
-              <span>{{ copy.cadence }}</span>
-            </footer>
-          </aside>
-        </div>
+    <SignalDesk
+      :intro="copy.intro" :date="payload.date" :date-label="displayDate(payload.date)"
+      :ready="status === 'ready'" :fresh="isFresh"
+      :facts="[
+        { label: copy.sources, value: payload.sections.length },
+        { label: copy.signals, value: allItems.length },
+        { label: copy.cadence, value: '11:30' },
+      ]"
+      :chart="copy.trace" :scale="copy.traceHint"
+    >
+      <div class="trace">
+        <svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="signal-ink" x1="0" x2="0" y1="0" y2="1">
+              <stop stop-color="#559aff" stop-opacity=".5" />
+              <stop offset="1" stop-color="#2563eb" stop-opacity="0" />
+            </linearGradient>
+          </defs>
+          <polygon v-if="trace.length > 1"
+            :points="`${trace[0]?.x},100 ${tracePoints} ${trace[trace.length - 1]?.x},100`"
+            fill="url(#signal-ink)" />
+          <polyline :points="tracePoints" fill="none" stroke="#80bcff" stroke-width="2"
+            vector-effect="non-scaling-stroke" />
+        </svg>
+        <button v-for="(item, index) in traceItems" :key="item.url"
+          type="button" :aria-pressed="index === activePoint"
+          :aria-label="`${index + 1}. ${item.title}, ${copy.score}: ${item.score ?? '—'}`"
+          @mouseenter="activePoint = index" @focus="activePoint = index" @click="activePoint = index">
+          <i :style="{ top: trace[index]?.y + '%' }"></i>
+          <span>{{ item.score?.toFixed(2) ?? '—' }}</span>
+        </button>
       </div>
-    </header>
+      <footer v-if="selectedItem">
+        <span>{{ String(activePoint + 1).padStart(2, '0') }} / {{ selectedItem.sectionName }}</span>
+        <a :href="selectedItem.url" target="_blank" rel="noopener noreferrer">{{ selectedItem.title }} ↗</a>
+      </footer>
+    </SignalDesk>
 
     <section class="signal-feed" aria-labelledby="signal-feed-title">
       <div class="shell signal-feed__shell">
         <aside class="source-rail">
           <div class="source-rail__sticky">
             <p class="mono-label">{{ copy.filter }}</p>
-            <nav aria-label="News sources">
+            <nav :aria-label="copy.filter">
               <button
                 type="button"
                 :class="{ active: activeSource === 'all' }"
@@ -353,7 +302,7 @@ const itemReasons = (item: NewsItem) => item.reasons?.map((reason) => {
                 :aria-pressed="activeSource === section.name"
                 @click="activeSource = section.name"
               >
-                <span>{{ sourceLabel(section.name) }}</span>
+                <span>{{ section.name }}</span>
                 <b>{{ section.items.length }}</b>
               </button>
             </nav>
@@ -361,15 +310,13 @@ const itemReasons = (item: NewsItem) => item.reasons?.map((reason) => {
             <div class="source-rail__note">
               <p>{{ copy.updated }}</p>
               <time :datetime="payload.updatedAt">{{ displayDate(payload.updatedAt, true) }}</time>
-              <span>{{ copy.cadence }}</span>
             </div>
           </div>
         </aside>
 
         <div class="signal-river">
           <div class="signal-river__heading">
-            <p class="mono-label">{{ copy.feed }}</p>
-            <h2 id="signal-feed-title">{{ activeSource === 'all' ? copy.all : sourceLabel(activeSource) }}</h2>
+            <h2 id="signal-feed-title" aria-live="polite">{{ activeSource === 'all' ? copy.feed : activeSource }}</h2>
           </div>
 
           <div v-if="status === 'loading'" class="signal-state" role="status">{{ copy.loading }}</div>
@@ -384,7 +331,7 @@ const itemReasons = (item: NewsItem) => item.reasons?.map((reason) => {
               <div class="lead-signal__copy">
                 <div class="signal-meta">
                   <span>{{ copy.lead }}</span>
-                  <span>{{ sourceLabel(leadItem.sectionName) }}</span>
+                  <span>{{ leadItem.sectionName }}</span>
                   <time :datetime="leadItem.published">{{ displayDate(leadItem.published) }}</time>
                 </div>
                 <h3>
@@ -414,7 +361,7 @@ const itemReasons = (item: NewsItem) => item.reasons?.map((reason) => {
               <article v-for="(item, index) in streamItems" :key="item.url" class="signal-row">
                 <div class="signal-row__index">
                   <b>{{ String(index + 2).padStart(2, '0') }}</b>
-                  <span>{{ sourceLabel(item.sectionName) }}</span>
+                  <span>{{ item.sectionName }}</span>
                   <time :datetime="item.published">{{ displayDate(item.published) }}</time>
                 </div>
 
@@ -454,310 +401,69 @@ const itemReasons = (item: NewsItem) => item.reasons?.map((reason) => {
 
 <style scoped>
 .signal-page {
-  --signal: #e13f67;
-  --signal-deep: #9e183b;
-  --signal-soft: #ffe8ef;
-  --signal-violet: #635bdb;
-  --signal-console: #0c1420;
-  --signal-console-line: #263548;
-  padding-top: 72px;
+  overflow-wrap: anywhere;
 }
 
-:global(html[data-theme='dark'] .signal-page) {
-  --signal: #ff6f91;
-  --signal-deep: #ff9bb2;
-  --signal-soft: #3a1724;
-  --signal-violet: #a69cff;
-  --signal-console: #070d14;
-  --signal-console-line: #243245;
-}
-
-.signal-hero {
+.trace {
   position: relative;
-  padding: 54px 0 78px;
-  overflow: hidden;
-  border-bottom: 1px solid var(--line);
-}
-
-.signal-hero::before {
-  position: absolute;
-  top: 0;
-  right: max(24px, calc((100vw - 1180px) / 2));
-  width: 136px;
-  height: 5px;
-  background: linear-gradient(90deg, var(--signal), var(--signal-violet));
-  content: '';
-}
-
-.signal-back {
-  display: inline-block;
-  margin-bottom: 68px;
-  color: var(--muted);
-  font-family: var(--mono);
-  font-size: 0.72rem;
-  text-underline-offset: 4px;
-}
-
-.signal-back:hover {
-  color: var(--signal);
-}
-
-.signal-switcher {
-  display: inline-flex;
-  gap: 6px;
-  margin-left: 28px;
-  padding: 4px;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-}
-
-.signal-switcher a {
-  padding: 7px 12px;
-  border-radius: 999px;
-  color: var(--muted);
-  font: 0.62rem var(--mono);
-  text-decoration: none;
-}
-
-.signal-switcher a.is-current {
-  color: white;
-  background: var(--signal);
-}
-
-@media (max-width: 600px) {
-  .signal-switcher {
-    display: flex;
-    width: fit-content;
-    margin: -48px 0 48px;
-  }
-}
-
-.signal-hero__grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.08fr) minmax(430px, 0.92fr);
-  gap: clamp(52px, 8vw, 112px);
-  align-items: end;
-}
-
-.signal-kicker {
-  margin-bottom: 24px;
-  color: var(--signal);
-  font-family: var(--mono);
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-}
-
-.signal-thesis h1 {
-  max-width: 780px;
-  margin-bottom: 32px;
-  font-size: clamp(3.25rem, 6.1vw, 6.9rem);
-  letter-spacing: -0.067em;
-  line-height: 0.89;
-}
-
-.signal-thesis h1 span,
-.signal-thesis h1 strong {
-  display: block;
-}
-
-.signal-thesis h1 strong {
-  margin-top: 0.15em;
-  color: var(--signal);
-  font-weight: 600;
-}
-
-.signal-intro {
-  max-width: 680px;
-  margin-bottom: 38px;
-  color: var(--muted);
-  font-size: 1.02rem;
-  line-height: 1.75;
-}
-
-.signal-facts {
-  display: grid;
-  grid-template-columns: 1.5fr 1fr 1fr;
-  margin: 0;
-  border-top: 1px solid var(--line-strong);
-  border-bottom: 1px solid var(--line);
-}
-
-.signal-facts div {
-  padding: 15px 16px;
-  border-right: 1px solid var(--line);
-}
-
-.signal-facts div:first-child {
-  padding-left: 0;
-}
-
-.signal-facts div:last-child {
-  border-right: 0;
-}
-
-.signal-facts dt {
-  color: var(--quiet);
-  font-family: var(--mono);
-  font-size: 0.61rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
-
-.signal-facts dd {
-  margin: 4px 0 0;
-  font-family: var(--display);
-  font-size: 1.15rem;
-  font-weight: 600;
-}
-
-.signal-trace {
-  color: #eaf0f8;
-  background: var(--signal-console);
-  box-shadow: 12px 12px 0 var(--signal);
-}
-
-.signal-trace > header {
   display: flex;
-  align-items: start;
-  justify-content: space-between;
-  gap: 22px;
-  padding: 20px 22px 17px;
-  border-bottom: 1px solid var(--signal-console-line);
+  height: 114px;
+  margin-bottom: 32px;
+  background: linear-gradient(#ffffff19 1px, transparent 1px) 0 0 / 100% 25%;
 }
-
-.signal-trace h2 {
-  margin: 7px 0 0;
-  font-size: 1.25rem;
-  letter-spacing: -0.025em;
-}
-
-.signal-trace header p {
-  max-width: 170px;
-  margin: 0;
-  color: #7f8ea2;
-  font-family: var(--mono);
-  font-size: 0.58rem;
-  line-height: 1.5;
-  text-align: right;
-  text-transform: uppercase;
-}
-
-.trace-live {
-  display: inline-flex;
-  gap: 7px;
-  align-items: center;
-  color: #aeb9c8;
-  font-family: var(--mono);
-  font-size: 0.58rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.trace-live i {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--signal);
-  box-shadow: 0 0 0 4px rgba(225, 63, 103, 0.16);
-}
-
-.trace-plot {
-  position: relative;
-  height: 184px;
-  margin: 10px 18px 0;
-}
-
-.trace-plot svg {
+.trace svg {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
-  overflow: visible;
+  animation: trace-draw 800ms cubic-bezier(.22,.68,.3,1) both;
 }
-
-.trace-plot line {
-  stroke: var(--signal-console-line);
-  stroke-width: 1;
-  stroke-dasharray: 3 8;
-}
-
-.trace-plot polyline {
-  fill: none;
-  stroke: var(--signal);
-  stroke-linecap: square;
-  stroke-linejoin: miter;
-  stroke-width: 3;
-  vector-effect: non-scaling-stroke;
-  stroke-dasharray: 900;
-  animation: trace-draw 900ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
-}
-
-.trace-point {
-  position: absolute;
-  width: 9px;
-  height: 9px;
-  border: 2px solid var(--signal-console);
-  border-radius: 50%;
-  background: #ffffff;
-  box-shadow: 0 0 0 2px var(--signal);
-  transform: translate(-50%, -50%);
-}
-
-.trace-labels {
-  display: grid;
-  grid-template-columns: repeat(8, 1fr);
-  padding: 0 18px;
-  margin: -5px 0 20px;
-  list-style: none;
-}
-
-.trace-labels li {
-  display: grid;
-  justify-items: center;
-  border-right: 1px solid var(--signal-console-line);
-  font-family: var(--mono);
-}
-
-.trace-labels li:last-child {
-  border-right: 0;
-}
-
-.trace-labels span {
-  color: #68778c;
-  font-size: 0.54rem;
-}
-
-.trace-labels b {
-  color: #d9e2ed;
-  font-size: 0.66rem;
-  font-weight: 500;
-}
-
-.signal-trace footer {
-  display: flex;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 12px 20px;
-  border-top: 1px solid var(--signal-console-line);
-  color: #77869a;
-  font-family: var(--mono);
-  font-size: 0.56rem;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
-}
-
 @keyframes trace-draw {
-  from { stroke-dashoffset: 900; }
-  to { stroke-dashoffset: 0; }
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0); }
+}
+.trace button {
+  flex: 1;
+  background-image: linear-gradient(#ffffff15, #ffffff15);
+  background-size: 1px 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.trace button i {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--ice);
+  box-shadow: 0 0 0 2px #153759;
+  transition: box-shadow 160ms ease, top 250ms ease;
+}
+.trace button[aria-pressed="true"] i {
+  background: white;
+  box-shadow: 0 0 0 5px #579bff77, 0 0 19px 6px #408dff88;
+}
+.trace button span {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 50%;
+  white-space: nowrap;
+  transform: translateX(-50%);
+}
+@media (max-width: 400px) {
+  .trace button span { font-size: 0.67rem; }
 }
 
 .signal-feed {
+  border-top: 1px solid var(--line);
   background: var(--surface);
 }
 
 .signal-feed__shell {
   display: grid;
   grid-template-columns: minmax(205px, 0.42fr) minmax(0, 1.58fr);
-  gap: clamp(54px, 8vw, 112px);
+  gap: clamp(36px, 5vw, 76px);
 }
 
 .source-rail {
@@ -768,13 +474,12 @@ const itemReasons = (item: NewsItem) => item.reasons?.map((reason) => {
 .source-rail__sticky {
   position: sticky;
   top: 96px;
-  padding: 82px 38px 82px 0;
+  padding: 42px 26px 42px 0;
 }
 
 .source-rail .mono-label,
-.signal-river .mono-label,
 .signal-method .mono-label {
-  color: var(--signal);
+  color: var(--blue);
 }
 
 .source-rail nav {
@@ -802,14 +507,14 @@ const itemReasons = (item: NewsItem) => item.reasons?.map((reason) => {
 
 .source-rail button b {
   min-width: 28px;
-  color: var(--quiet);
+  color: var(--muted);
   font-weight: 500;
   text-align: right;
 }
 
 .source-rail button:hover,
 .source-rail button.active {
-  color: var(--signal);
+  color: var(--blue);
 }
 
 .source-rail button.active span::before {
@@ -826,9 +531,9 @@ const itemReasons = (item: NewsItem) => item.reasons?.map((reason) => {
   display: grid;
   gap: 4px;
   margin-top: 48px;
-  color: var(--quiet);
+  color: var(--muted);
   font-family: var(--mono);
-  font-size: 0.6rem;
+  font-size: 0.74rem;
 }
 
 .source-rail__note p {
@@ -843,16 +548,16 @@ const itemReasons = (item: NewsItem) => item.reasons?.map((reason) => {
 
 .signal-river {
   min-width: 0;
-  padding: 82px 0 94px;
+  padding: 42px 0 82px;
 }
 
 .signal-river__heading {
-  margin-bottom: 36px;
+  margin-bottom: 22px;
 }
 
 .signal-river__heading h2 {
-  margin: 9px 0 0;
-  font-size: clamp(2.1rem, 4vw, 4rem);
+  margin: 0;
+  font-size: clamp(2rem, 3vw, 2.5rem);
   line-height: 1;
 }
 
@@ -869,6 +574,7 @@ const itemReasons = (item: NewsItem) => item.reasons?.map((reason) => {
 }
 
 .signal-state button {
+  min-height: 44px;
   padding: 8px 12px;
   border: 1px solid var(--ink);
   color: var(--surface);
@@ -881,13 +587,13 @@ const itemReasons = (item: NewsItem) => item.reasons?.map((reason) => {
 .lead-signal {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 190px;
-  border-top: 4px solid var(--signal);
+  border-top: 2px solid var(--blue);
   border-bottom: 1px solid var(--line-strong);
-  background: linear-gradient(135deg, var(--signal-soft), transparent 58%);
+  background: linear-gradient(135deg, var(--blue-soft), transparent 58%);
 }
 
 .lead-signal__copy {
-  padding: clamp(28px, 4vw, 48px) clamp(24px, 4vw, 46px);
+  padding: clamp(22px, 2.5vw, 34px);
 }
 
 .signal-meta {
@@ -895,23 +601,23 @@ const itemReasons = (item: NewsItem) => item.reasons?.map((reason) => {
   flex-wrap: wrap;
   gap: 9px 16px;
   margin-bottom: 22px;
-  color: var(--quiet);
+  color: var(--muted);
   font-family: var(--mono);
-  font-size: 0.62rem;
+  font-size: 0.74rem;
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
 
 .signal-meta span:first-child {
-  color: var(--signal-deep);
+  color: var(--blue);
   font-weight: 600;
 }
 
 .lead-signal h3 {
   max-width: 760px;
   margin-bottom: 20px;
-  font-size: clamp(1.8rem, 3.5vw, 3.2rem);
-  line-height: 1.04;
+  font-size: clamp(1.75rem, 2.8vw, 2.6rem);
+  line-height: 1.15;
 }
 
 .lead-signal h3 a,
@@ -921,7 +627,7 @@ const itemReasons = (item: NewsItem) => item.reasons?.map((reason) => {
 
 .lead-signal h3 a:hover,
 .signal-row h3 a:hover {
-  color: var(--signal);
+  color: var(--blue);
 }
 
 .lead-signal__copy > p {
@@ -937,6 +643,9 @@ const itemReasons = (item: NewsItem) => item.reasons?.map((reason) => {
 }
 
 .lead-signal__footer a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   color: var(--ink);
   font-family: var(--mono);
   font-size: 0.7rem;
@@ -945,7 +654,7 @@ const itemReasons = (item: NewsItem) => item.reasons?.map((reason) => {
 }
 
 .lead-signal__footer a:hover {
-  color: var(--signal);
+  color: var(--blue);
 }
 
 .lead-score {
@@ -957,16 +666,16 @@ const itemReasons = (item: NewsItem) => item.reasons?.map((reason) => {
 
 .lead-score > span,
 .signal-row__score > span {
-  color: var(--quiet);
+  color: var(--muted);
   font-family: var(--mono);
-  font-size: 0.57rem;
+  font-size: 0.74rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 
 .lead-score strong {
   margin: 7px 0 16px;
-  color: var(--signal-deep);
+  color: var(--blue);
   font-family: var(--display);
   font-size: 3.35rem;
   line-height: 1;
@@ -983,14 +692,14 @@ const itemReasons = (item: NewsItem) => item.reasons?.map((reason) => {
 .signal-row__score i b {
   display: block;
   height: 100%;
-  background: var(--signal);
+  background: var(--blue);
 }
 
 .lead-score p {
   margin: 18px 0 0;
   color: var(--muted);
   font-family: var(--mono);
-  font-size: 0.62rem;
+  font-size: 0.74rem;
   line-height: 1.55;
 }
 
@@ -1000,8 +709,8 @@ const itemReasons = (item: NewsItem) => item.reasons?.map((reason) => {
 
 .signal-row {
   display: grid;
-  grid-template-columns: 122px minmax(0, 1fr) 116px;
-  gap: 30px;
+  grid-template-columns: 102px minmax(0, 1fr) 100px;
+  gap: 24px;
   padding: 33px 0;
   border-bottom: 1px solid var(--line);
 }
@@ -1018,15 +727,15 @@ const itemReasons = (item: NewsItem) => item.reasons?.map((reason) => {
 }
 
 .signal-row__index b {
-  color: var(--signal);
+  color: var(--blue);
   font-size: 1.35rem;
   line-height: 1;
 }
 
 .signal-row__index span,
 .signal-row__index time {
-  color: var(--quiet);
-  font-size: 0.6rem;
+  color: var(--muted);
+  font-size: 0.74rem;
 }
 
 .signal-row__copy h3 {
@@ -1038,20 +747,20 @@ const itemReasons = (item: NewsItem) => item.reasons?.map((reason) => {
 .signal-row__copy > p:not(.signal-reasons) {
   margin: 0;
   color: var(--muted);
-  font-size: 0.88rem;
+  font-size: 1rem;
   line-height: 1.65;
 }
 
 .signal-reasons {
   margin: 14px 0 0;
-  color: var(--quiet);
+  color: var(--muted);
   font-family: var(--mono);
-  font-size: 0.61rem;
+  font-size: 0.74rem;
 }
 
 .signal-reasons span {
   margin-right: 10px;
-  color: var(--signal-deep);
+  color: var(--blue);
   font-weight: 600;
 }
 
@@ -1072,13 +781,13 @@ const itemReasons = (item: NewsItem) => item.reasons?.map((reason) => {
 .signal-row__score em {
   justify-self: end;
   margin-top: 7px;
-  color: var(--quiet);
+  color: var(--muted);
   font-style: normal;
   transition: color 150ms ease, transform 150ms ease;
 }
 
 .signal-row__score:hover em {
-  color: var(--signal);
+  color: var(--blue);
   transform: translate(3px, -3px);
 }
 
@@ -1091,7 +800,7 @@ const itemReasons = (item: NewsItem) => item.reasons?.map((reason) => {
 .signal-method__grid {
   display: grid;
   grid-template-columns: minmax(200px, 0.42fr) minmax(0, 1.58fr);
-  gap: clamp(54px, 8vw, 112px);
+  gap: clamp(36px, 5vw, 76px);
 }
 
 .signal-method h2 {
@@ -1121,145 +830,79 @@ const itemReasons = (item: NewsItem) => item.reasons?.map((reason) => {
   color: var(--muted);
   background: var(--surface-soft);
   font-family: var(--mono);
-  font-size: 0.66rem;
+  font-size: 0.74rem;
 }
 
-@media (max-width: 1040px) {
-  .signal-hero__grid {
-    grid-template-columns: 1fr;
-  }
-
-  .signal-trace {
-    max-width: 720px;
-  }
-
+@media (max-width: 960px) {
   .signal-feed__shell,
   .signal-method__grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 0;
   }
-
-  .source-rail {
-    border-right: 0;
-    border-bottom: 1px solid var(--line);
-  }
-
-  .source-rail__sticky {
-    position: static;
-    padding: 52px 0 34px;
-  }
-
+  .source-rail { border: none; }
+  .source-rail__sticky { position: static; padding: 0; }
+  .source-rail .mono-label, .source-rail__note { display: none; }
   .source-rail nav {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: auto 1fr 1fr;
+    gap: 6px;
+    margin: 0;
+    border-top: 0;
   }
-
   .source-rail button {
-    padding: 12px;
-    border-right: 1px solid var(--line);
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 4px;
+    min-height: 52px;
+    font: 500 0.82rem var(--body);
+    border-width: 2px;
   }
-
-  .source-rail__note {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px 18px;
-    margin-top: 24px;
-  }
+  .source-rail button.active { border-color: currentColor; }
+  .source-rail button.active span::before { display: none; }
+  .source-rail button b { min-width: 0; }
+  .signal-river { padding-block: 24px 52px; }
+  .signal-river__heading { margin: 0 0 16px; }
+  .signal-river__heading h2 { font-size: 1.75rem; }
+  .signal-method { padding: 48px 0; }
 }
 
 @media (max-width: 720px) {
-  .signal-hero {
-    padding-top: 38px;
-  }
-
-  .signal-back {
-    margin-bottom: 48px;
-  }
-
-  .signal-thesis h1 {
-    font-size: clamp(3rem, 15vw, 5rem);
-  }
-
-  .signal-facts {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .signal-facts div:first-child {
-    grid-column: 1 / -1;
-    padding-left: 0;
-    border-right: 0;
-    border-bottom: 1px solid var(--line);
-  }
-
-  .signal-facts div:nth-child(2) {
-    padding-left: 0;
-  }
-
-  .signal-trace > header,
-  .signal-trace footer {
-    align-items: start;
-    flex-direction: column;
-  }
-
-  .signal-trace header p {
-    max-width: none;
-    text-align: left;
-  }
-
-  .trace-plot {
-    height: 150px;
-  }
-
-  .trace-labels li:nth-child(even) span {
-    visibility: hidden;
-  }
-
-  .source-rail nav {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .signal-river {
-    padding-top: 62px;
-  }
-
   .lead-signal {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
-
+  .lead-signal__copy { padding: 22px 16px 8px; }
+  .lead-signal__copy > p { margin-bottom: 12px; }
+  .lead-signal h3 { font-size: 1.55rem; line-height: 1.18; margin-bottom: 14px; }
+  .lead-signal__footer { gap: 0 18px; }
+  .signal-meta { margin-bottom: 14px; }
   .lead-score {
-    grid-template-columns: auto 1fr;
-    gap: 12px 18px;
+    grid-template-columns: auto auto minmax(0, 1fr);
+    align-items: center;
+    gap: 6px 12px;
+    padding: 16px;
     border-top: 1px solid var(--line);
     border-left: 0;
   }
-
-  .lead-score strong {
-    margin: 0;
-    font-size: 2rem;
-    text-align: right;
-  }
-
-  .lead-score i,
-  .lead-score p {
-    grid-column: 1 / -1;
-  }
-
+  .lead-score strong { margin: 0; font-size: 1.25rem; }
+  .lead-score p { grid-column: 1 / -1; margin: 0; }
   .signal-row {
-    grid-template-columns: 78px minmax(0, 1fr);
-    gap: 20px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    padding: 24px 0 14px;
   }
-
+  .signal-row__index { display: flex; align-items: center; gap: 14px; }
+  .signal-row__index time { margin-left: auto; }
+  .signal-row__copy h3 { font-size: 1.25rem; line-height: 1.3; }
+  .signal-row__copy > p:not(.signal-reasons) { font-size: 0.94rem; }
   .signal-row__score {
-    grid-column: 2;
-    grid-template-columns: auto 1fr auto;
+    grid-template-columns: auto auto minmax(0, 1fr) auto;
     align-items: center;
+    min-height: 44px;
+    gap: 12px;
   }
-
-  .signal-row__score i {
-    min-width: 80px;
-  }
-
-  .signal-row__score em {
-    margin: 0;
-  }
+  .signal-row__score strong { font-size: 1.1rem; }
+  .signal-row__score em { margin: 0; }
+}
+@media (max-width: 400px) {
+  .source-rail button b { display: none; }
 }
 </style>
