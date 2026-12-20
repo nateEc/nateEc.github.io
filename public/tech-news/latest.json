@@ -1,123 +1,123 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-19T11:31:22+08:00",
-  "date": "2026-12-19",
+  "updatedAt": "2026-12-20T11:31:20+08:00",
+  "date": "2026-12-20",
   "sections": [
     {
       "name": "Hacker News",
       "source": "https://news.ycombinator.com/news",
       "items": [
         {
-          "title": "Anna's Archive Torrent Swarm Triage",
-          "summary": "Want to refresh the data? Clone the repo , run python3 scrape_swarm.py , and submit a PR with the updated JSON.",
-          "titleZh": "Anna's Archive 种子群体分诊",
-          "summaryZh": "想要更新数据？克隆代码仓库，运行 python3 scrape_swarm.py，并提交包含更新后 JSON 的拉取请求。",
-          "url": "https://project-elyx.github.io/ATor/",
+          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "summary": "body { -ms-overflow-style: scrollbar; overflow-y: scroll; overscroll-behavior-y: none; } .errorContainer { background-color: #fff; color: #0f1419; max-width: 600px; margin: 0 auto; padding: 10%; font-family: Helvetica, s…",
+          "titleZh": "Anthropic 正成为科学自由的最大威胁之一",
+          "summaryZh": "body { -ms-overflow-style: 滚动条; overflow-y: 滚动; overscroll-behavior-y: 无; } .errorContainer { background-color: #fff; color: #0f1419; max-width: 600px; margin: 0 auto; padding: 10%; font-family: Helvetica, …",
+          "url": "https://twitter.com/mark_k/status/2134189805395120497",
           "source": "Hacker News",
-          "score": 4.58,
+          "score": 4.86,
           "reasons": [
-            "HN分数933",
-            "讨论量286"
+            "HN分数2119",
+            "讨论量741"
           ],
-          "published": "2026-12-18T18:06:01+00:00"
+          "published": "2026-12-19T14:06:24+00:00"
         },
         {
-          "title": "Gemini Helium",
-          "summary": "Google introduces Gemini Helium to power high-volume workflows and coding tasks with lower latency and costs. See what's new.",
-          "titleZh": "Gemini 氦",
-          "summaryZh": "Google 推出 Gemini Helium，用于支持高吞吐量工作流和编码任务，并降低延迟与成本。了解新功能。",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+          "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC - the-shop/mitnc",
+          "titleZh": "MIT + 禁用 Claude 许可证（MITNC-1.0）",
+          "summaryZh": "MIT + 禁用 Claude 许可证（MITNC-1.0）：除 Anthropic, PBC 外，所有人均可适用的 MIT 风格宽松条款 - the-shop/mitnc",
+          "url": "https://github.com/the-shop/mitnc",
           "source": "Hacker News",
-          "score": 4.56,
+          "score": 4.76,
           "reasons": [
-            "HN分数633",
-            "讨论量520"
+            "HN分数1738",
+            "讨论量415"
           ],
-          "published": "2026-12-18T16:33:12+00:00"
+          "published": "2026-12-19T16:14:51+00:00"
         },
         {
-          "title": "Anthropic's Rattle Language",
-          "summary": "Contribute to anthropics/rattle development by creating an account on GitHub.",
-          "titleZh": "Anthropic 的 Rattle 语言",
-          "summaryZh": "在 GitHub 上创建账号，为 anthropics/rattle 项目的开发做贡献。",
-          "url": "https://github.com/anthropics/rattle",
+          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code 1176 points by f6v 9 hours ago | past | favorite | 390 comments I'm a postdoc and work…",
+          "titleZh": "HN 分享：Opus 5.5 拒绝处理任何「与生物学相关」的代码",
+          "summaryZh": "Hacker News 新帖 | 过往 | 评论 | 提问 | 展示 | 招聘 | 投稿 登录。HN 分享：Opus 5.5 拒绝处理任何「与生物学相关」的代码。f6v 发布于 9 小时前，获 1176 点赞，390 条评论。发帖者是一名博士后，研究工作……",
+          "url": "https://news.ycombinator.com/item?id=50968353",
           "source": "Hacker News",
-          "score": 4.46,
+          "score": 4.71,
           "reasons": [
-            "HN分数594",
-            "讨论量366"
+            "HN分数1178",
+            "讨论量390"
           ],
-          "published": "2026-12-18T16:15:01+00:00"
+          "published": "2026-12-19T18:29:30+00:00"
         },
         {
-          "title": "GTA VI Now Playable at 30 FPS on Linux",
-          "summary": "Live tracker of every community effort to recompile, emulate or port the leaked Xbox Series build of GTA VI to PC, scored from groundwork to a game you can play to the end.",
-          "titleZh": "GTA VI 现已可在 Linux 上以 30 FPS 游玩",
-          "summaryZh": "实时追踪社区为将泄露的 Xbox Series 版本 GTA VI 重新编译、模拟或移植到 PC 所做的各项努力，并按进展从基础工作到可通关游戏进行评分。",
-          "url": "https://portwatch-vi.xyz/",
+          "title": "Don't pay Claude API rates",
+          "summary": "If you’re paying Claude’s API rates, are you sure they aren’t fleecing you? Maybe you’re building an application that uses Anthropic’s models for intelligence. Maybe you use Opus 5.5 in Pi. Maybe, like me, you’re develop…",
+          "titleZh": "别按 Claude API 的费率付费",
+          "summaryZh": "如果你正在按 Claude 的 API 费率付费，确定自己没有被宰吗？也许你在开发一款调用 Anthropic 模型提供智能能力的应用；也许你在 Pi 中使用 Opus 5.5；也许你和我一样，正在开发……",
+          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
           "source": "Hacker News",
-          "score": 4.35,
+          "score": 4.52,
           "reasons": [
-            "HN分数269",
-            "讨论量251"
+            "HN分数512",
+            "讨论量238"
           ],
-          "published": "2026-12-18T21:47:17+00:00"
+          "published": "2026-12-19T22:47:07+00:00"
         },
         {
-          "title": "Muse Glimmer 1.5",
-          "summary": "Muse Glimmer 1.5 is our strongest local open model: a 30B model with best-in-class agentic and coding performance for its size, built to run on your machine.",
-          "titleZh": "Muse 微光 1.5",
-          "summaryZh": "Muse Glimmer 1.5 是我们的最强本地开放模型：一款 30B 模型，在同等规模中具备一流的智能体和编码性能，专为在你的设备上运行而打造。",
-          "url": "https://dev.meta.ai/models/muse-glimmer",
-          "source": "Hacker News",
-          "score": 4.26,
-          "reasons": [
-            "HN分数365",
-            "讨论量115"
-          ],
-          "published": "2026-12-18T21:24:54+00:00"
-        },
-        {
-          "title": "GPT‑Live‑1.2 with full-duplex video",
-          "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-          "titleZh": "GPT‑Live‑1.2 带来全双工视频",
-          "summaryZh": "GPT-Live-1.2 为 ChatGPT 和 OpenAI API 带来全双工视频功能。它可以在实时聆听并回应你的同时，观察你分享的内容。",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-          "source": "Hacker News",
-          "score": 4.23,
-          "reasons": [
-            "HN分数413",
-            "讨论量181"
-          ],
-          "published": "2026-12-18T16:04:39+00:00"
-        },
-        {
-          "title": "New versions of CockroachDB are going to be closed source",
-          "summary": "Cockroach Labs explains why future CockroachDB and Pebble source code will be developed privately, while licensing and open source contributions continue.",
-          "titleZh": "CockroachDB 新版本将改为闭源",
-          "summaryZh": "Cockroach Labs 解释了为何未来的 CockroachDB 和 Pebble 源代码将在内部开发，同时继续沿用现有许可方式并接受开源贡献。",
-          "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
-          "source": "Hacker News",
-          "score": 4.21,
-          "reasons": [
-            "HN分数250",
-            "讨论量161"
-          ],
-          "published": "2026-12-18T20:50:26+00:00"
-        },
-        {
-          "title": "Three bugs in Anthropic's verified Rattle parser",
-          "summary": "Rattle's parser is formally verified against its grammar. That grammar rejects three kinds of programs it was probably meant to accept.",
-          "titleZh": "Anthropic 经过验证的 Rattle 解析器中的三个漏洞",
-          "summaryZh": "Rattle 的解析器经过形式化验证，符合其语法规则。但该语法会拒绝三类它原本可能意在接受的程序。",
-          "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+          "title": "1Password to stop using Linux devices after fake job interview led to breach",
+          "summary": "Password manager's postmortem reveals holes in endpoint security and software release controls",
+          "titleZh": "虚假求职面试导致安全漏洞后，1Password 将停用 Linux 设备",
+          "summaryZh": "这家密码管理器公司的事后复盘揭示了终端安全和软件发布管控方面的漏洞。",
+          "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
           "source": "Hacker News",
           "score": 4.2,
           "reasons": [
-            "HN分数317",
-            "讨论量78"
+            "HN分数295",
+            "讨论量269"
           ],
-          "published": "2026-12-18T23:17:24+00:00"
+          "published": "2026-12-19T15:15:45+00:00"
+        },
+        {
+          "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+          "summary": "We prove that for every elliptic curve $E/\\mathbb{Q}$ the rank of $E(\\mathbb{Q})$ equals the order of vanishing of $L(E,s)$ at $1$. This establishes the rank equality in the Birch and...",
+          "titleZh": "Q 上椭圆曲线的 Birch–Swinnerton-Dyer 秩猜想",
+          "summaryZh": "我们证明，对每条椭圆曲线 $E/\\mathbb{Q}$，$E(\\mathbb{Q})$ 的秩等于 $L(E,s)$ 在 $s=1$ 处的零点阶数。这就确立了 Birch–……中的秩等式。",
+          "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+          "source": "Hacker News",
+          "score": 3.82,
+          "reasons": [
+            "HN分数90",
+            "讨论量44"
+          ],
+          "published": "2026-12-20T00:59:15+00:00"
+        },
+        {
+          "title": "Claudnt: A chatbot that refuses every request",
+          "summary": "A new model for researchers in AI and cryptography.",
+          "titleZh": "Claudnt：一个拒绝所有请求的聊天机器人",
+          "summaryZh": "一个面向人工智能与密码学研究人员的新模型。",
+          "url": "https://www.daniellitt.com/research-preview/",
+          "source": "Hacker News",
+          "score": 3.75,
+          "reasons": [
+            "HN分数114",
+            "讨论量19"
+          ],
+          "published": "2026-12-20T02:16:33+00:00"
+        },
+        {
+          "title": "What code looks like when you're blind",
+          "summary": "I write code in Notepad2, listen to it at about 910 words a minute, and picture it in a variety of braille that I",
+          "titleZh": "盲人眼中的代码是什么样子",
+          "summaryZh": "我用 Notepad2 编写代码，以每分钟约 910 个单词的速度听代码，并在脑海中将它想象成各种盲文形式……",
+          "url": "https://quin.fyi/posts/what-code-looks-like.html",
+          "source": "Hacker News",
+          "score": 3.75,
+          "reasons": [
+            "HN分数252",
+            "讨论量38"
+          ],
+          "published": "2026-12-19T14:10:05+00:00"
         }
       ]
     },
@@ -126,13 +126,39 @@
       "source": "https://techcrunch.com/",
       "items": [
         {
+          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+          "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+          "titleZh": "FAA 举报者称，AI 部署让空中交通管制员「困惑又沮丧」",
+          "summaryZh": "一名联邦航空管理局的空中交通管制员表示，一款名为 SMART 的 AI 工具「仓促整合」，让同事们感到「困惑又沮丧」。",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+          "source": "TechCrunch",
+          "score": 4.41,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-19T20:43:28+00:00"
+        },
+        {
+          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+          "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+          "titleZh": "Anthropic 限制 AI 研究是出于安全考虑，还是为了「打压」竞争对手？",
+          "summaryZh": "Anthropic 表示：「我们预计这种做法不会受欢迎。」",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+          "source": "TechCrunch",
+          "score": 4.39,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-19T20:05:57+00:00"
+        },
+        {
           "title": "Cybersecurity leaders are not alright",
           "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
           "titleZh": "网络安全领导者处境不妙",
           "summaryZh": "AI 驱动的网络攻击激增，让首席信息安全官们提高警惕、深感担忧，并对自己抵御网络犯罪分子和政府攻击者的能力感到不安。一些人认为，最糟糕的情况还在后头。",
           "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
           "source": "TechCrunch",
-          "score": 4.58,
+          "score": 3.91,
           "reasons": [
             "AI"
           ],
@@ -145,7 +171,7 @@
           "summaryZh": "Andreessen Horowitz 的明星 AI 投资人 Martin Casado 表示，在所有让他担忧的 AI 问题中（他列了不少），网络安全并不会让他感到害怕。",
           "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
           "source": "TechCrunch",
-          "score": 4.5,
+          "score": 3.83,
           "reasons": [
             "AI"
           ],
@@ -158,7 +184,7 @@
           "summaryZh": "这个数字权利组织还推出了一款免费的浏览器扩展程序，可移除 Google 和 Bing 中由 AI 生成的摘要。",
           "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
           "source": "TechCrunch",
-          "score": 4.46,
+          "score": 3.79,
           "reasons": [
             "AI"
           ],
@@ -171,61 +197,33 @@
           "summaryZh": "华尔街预测 Anthropic 的收入将达到数万亿美元。与此同时，这家 AI 公司、安全研究人员和立法者正推动限制日益强大的 AI 模型的开发速度。",
           "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
           "source": "TechCrunch",
-          "score": 4.41,
+          "score": 3.75,
           "reasons": [
             "AI"
           ],
           "published": "2026-12-18T20:48:26+00:00"
         },
         {
-          "title": "OpenAI adds live video chat to ChatGPT",
-          "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-          "titleZh": "OpenAI 为 ChatGPT 添加实时视频聊天",
-          "summaryZh": "这意味着用户可以通过手机摄像头向 ChatGPT 展示周围环境，并根据眼前所见获取答案。",
-          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+          "summary": "NYC passed a separate ban on December 12.",
+          "titleZh": "Kathy Hochul 的否决似乎为纽约市监控定价禁令带来利好",
+          "summaryZh": "纽约市于 12 月 12 日通过了另一项独立禁令。",
+          "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
           "source": "TechCrunch",
-          "score": 4.28,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-18T16:00:00+00:00"
-        },
-        {
-          "title": "Thinking Machines launches its real-time AI model in limited preview",
-          "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-          "titleZh": "Thinking Machines 限量预览其实时 AI 模型，距首次展示约七个月",
-          "summaryZh": "经历动荡的一年后，穆拉蒂创办的 Thinking Machines 终于取得一项虽小但切实的进展——推出了此前宣布将开发的实时 AI 模型。",
-          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-          "source": "TechCrunch",
-          "score": 3.88,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-18T01:32:25+00:00"
-        },
-        {
-          "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-          "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-          "titleZh": "印度深科技雄心与风险投资人的风险偏好发生冲突",
-          "summaryZh": "Copperhead 融资受挫之际，2026 年获得首笔投资的印度深科技初创公司数量下降了 53%。",
-          "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-          "source": "TechCrunch",
-          "score": 3.86,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-18T01:02:00+00:00"
-        },
-        {
-          "title": "What Colossal didn’t say about its dire wolves",
-          "summary": "The dire wolf story is coming apart.",
-          "titleZh": "Colossal 对其恐狼语焉不详之处",
-          "summaryZh": "恐狼的故事正在逐渐露出破绽。",
-          "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
-          "source": "TechCrunch",
-          "score": 1.94,
+          "score": 1.83,
           "reasons": [],
-          "published": "2026-12-19T01:10:18+00:00"
+          "published": "2026-12-19T21:26:42+00:00"
+        },
+        {
+          "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+          "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+          "titleZh": "Xteink X4 Classic 是一款出色的迷你阅读器，但并非真正免受干扰",
+          "summaryZh": "X4 Classic 目前售价 59 美元，性能相当出色，但要小心它的应用商店带来的诱惑。",
+          "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+          "source": "TechCrunch",
+          "score": 1.74,
+          "reasons": [],
+          "published": "2026-12-19T18:00:00+00:00"
         }
       ]
     }
@@ -233,7 +231,7 @@
   "jobs": {
     "hn": {
       "id": "0d56c417b34c",
-      "lastRunAt": "2026-12-19T11:01:51.901791+08:00"
+      "lastRunAt": "2026-12-20T11:02:04.079646+08:00"
     }
   }
 }
