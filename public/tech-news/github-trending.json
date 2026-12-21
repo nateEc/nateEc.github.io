@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T14:30:24+08:00",
-  "date": "2026-12-20",
+  "updatedAt": "2026-12-21T14:30:33+08:00",
+  "date": "2026-12-21",
   "period": "daily",
   "source": "https://github.com/trending?since=daily",
   "repositories": [
@@ -11,117 +11,129 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "starsToday": 351,
-      "totalStars": 3225,
-      "forks": 304,
+      "starsToday": 1240,
+      "totalStars": 4761,
+      "forks": 421,
       "url": "https://github.com/google/GNM"
     },
     {
       "rank": 2,
-      "fullName": "Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "language": "TypeScript",
-      "languageColor": "#3178C6",
-      "starsToday": 1319,
-      "totalStars": 5618,
-      "forks": 365,
-      "url": "https://github.com/Leonxlnx/cinetic"
-    },
-    {
-      "rank": 3,
-      "fullName": "sickn33/agentic-awesome-skills",
-      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 91,
-      "totalStars": 52289,
-      "forks": 7602,
-      "url": "https://github.com/sickn33/agentic-awesome-skills"
-    },
-    {
-      "rank": 4,
       "fullName": "HiveForensics-AI/knolo-core",
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
       "languageColor": "#F1E05A",
-      "starsToday": 21,
-      "totalStars": 531,
-      "forks": 283,
+      "starsToday": 327,
+      "totalStars": 956,
+      "forks": 339,
       "url": "https://github.com/HiveForensics-AI/knolo-core"
     },
     {
+      "rank": 3,
+      "fullName": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "starsToday": 1369,
+      "totalStars": 7417,
+      "forks": 486,
+      "url": "https://github.com/Leonxlnx/cinetic"
+    },
+    {
+      "rank": 4,
+      "fullName": "ag-ui-protocol/ag-ui",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "starsToday": 57,
+      "totalStars": 23503,
+      "forks": 2071,
+      "url": "https://github.com/ag-ui-protocol/ag-ui"
+    },
+    {
       "rank": 5,
-      "fullName": "mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "languageColor": "#89E051",
-      "starsToday": 1170,
-      "totalStars": 353237,
-      "forks": 29941,
-      "url": "https://github.com/mattpocock/skills"
+      "fullName": "1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "language": "Rust",
+      "languageColor": "#DEA584",
+      "starsToday": 180,
+      "totalStars": 23190,
+      "forks": 2738,
+      "url": "https://github.com/1jehuang/jcode"
     },
     {
       "rank": 6,
-      "fullName": "commaai/openpilot",
-      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 382,
-      "totalStars": 66269,
-      "forks": 11643,
-      "url": "https://github.com/commaai/openpilot"
-    },
-    {
-      "rank": 7,
-      "fullName": "fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "language": "Rust",
-      "languageColor": "#DEA584",
-      "starsToday": 595,
-      "totalStars": 11206,
-      "forks": 912,
-      "url": "https://github.com/fastrepl/anarlog"
-    },
-    {
-      "rank": 8,
-      "fullName": "NVIDIA/physicsnemo",
-      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 304,
-      "totalStars": 4184,
-      "forks": 912,
-      "url": "https://github.com/NVIDIA/physicsnemo"
-    },
-    {
-      "rank": 9,
       "fullName": "antirez/ds4",
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
       "languageColor": "#555555",
-      "starsToday": 77,
-      "totalStars": 24910,
-      "forks": 2449,
+      "starsToday": 202,
+      "totalStars": 25129,
+      "forks": 2460,
       "url": "https://github.com/antirez/ds4"
     },
     {
-      "rank": 10,
-      "fullName": "0x4m4/hexstrike-ai",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world off",
+      "rank": 7,
+      "fullName": "sickn33/agentic-awesome-skills",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "starsToday": 299,
-      "totalStars": 15863,
-      "forks": 3282,
-      "url": "https://github.com/0x4m4/hexstrike-ai"
+      "starsToday": 613,
+      "totalStars": 52988,
+      "forks": 7654,
+      "url": "https://github.com/sickn33/agentic-awesome-skills"
+    },
+    {
+      "rank": 8,
+      "fullName": "google-research/harness2",
+      "description": "",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "starsToday": 352,
+      "totalStars": 31199,
+      "forks": 3096,
+      "url": "https://github.com/google-research/harness2"
+    },
+    {
+      "rank": 9,
+      "fullName": "SnailSploit/Claude-Red",
+      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "starsToday": 188,
+      "totalStars": 13098,
+      "forks": 1852,
+      "url": "https://github.com/SnailSploit/Claude-Red"
+    },
+    {
+      "rank": 10,
+      "fullName": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "languageColor": "#DEA584",
+      "starsToday": 533,
+      "totalStars": 11985,
+      "forks": 944,
+      "url": "https://github.com/fastrepl/anarlog"
     }
   ],
   "languages": [
     {
       "name": "Python",
-      "count": 5,
-      "share": 50,
+      "count": 4,
+      "share": 40,
       "color": "#3572A5"
+    },
+    {
+      "name": "Rust",
+      "count": 2,
+      "share": 20,
+      "color": "#DEA584"
+    },
+    {
+      "name": "TypeScript",
+      "count": 2,
+      "share": 20,
+      "color": "#3178C6"
     },
     {
       "name": "C",
@@ -134,52 +146,35 @@
       "count": 1,
       "share": 10,
       "color": "#F1E05A"
-    },
-    {
-      "name": "Rust",
-      "count": 1,
-      "share": 10,
-      "color": "#DEA584"
-    },
-    {
-      "name": "Shell",
-      "count": 1,
-      "share": 10,
-      "color": "#89E051"
-    },
-    {
-      "name": "TypeScript",
-      "count": 1,
-      "share": 10,
-      "color": "#3178C6"
     }
   ],
   "themes": [
     {
-      "name": "AI infrastructure",
-      "count": 6,
-      "repositories": [
-        "sickn33/agentic-awesome-skills",
-        "HiveForensics-AI/knolo-core",
-        "fastrepl/anarlog",
-        "NVIDIA/physicsnemo"
-      ]
-    },
-    {
       "name": "Agent systems",
       "count": 5,
       "repositories": [
-        "Leonxlnx/cinetic",
-        "sickn33/agentic-awesome-skills",
         "HiveForensics-AI/knolo-core",
-        "mattpocock/skills"
+        "Leonxlnx/cinetic",
+        "ag-ui-protocol/ag-ui",
+        "1jehuang/jcode"
+      ]
+    },
+    {
+      "name": "AI infrastructure",
+      "count": 4,
+      "repositories": [
+        "HiveForensics-AI/knolo-core",
+        "antirez/ds4",
+        "sickn33/agentic-awesome-skills",
+        "fastrepl/anarlog"
       ]
     },
     {
       "name": "Developer tools",
-      "count": 2,
+      "count": 3,
       "repositories": [
         "Leonxlnx/cinetic",
+        "1jehuang/jcode",
         "sickn33/agentic-awesome-skills"
       ]
     }
