@@ -1,127 +1,124 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-21T11:37:32+08:00",
-  "date": "2026-12-21",
+  "updatedAt": "2026-12-22T11:32:52+08:00",
+  "date": "2026-12-22",
   "sections": [
     {
       "name": "Hacker News",
       "source": "https://news.ycombinator.com/news",
       "items": [
         {
-          "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-          "summary": "Anthropic’s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-          "titleZh": "Anthropic 的终局：以法律强制落实、由密码学验证的 AI 护栏",
-          "summaryZh": "Anthropic 的终局：以法律强制落实、由密码学验证的 AI 护栏",
-          "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+          "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+          "summary": "The International Association for Cryptologic Research (IACR) is an international non-profit scientific organization dedicated to advancing research in cryptology and related fields. Recent developments at the intersecti…",
+          "titleZh": "IACR 董事会关于 AI 与开放密码学研究未来的声明",
+          "summaryZh": "国际密码学研究协会（IACR）是一个国际非营利科学组织，致力于推动密码学及相关领域的研究。近期，人工智能与密码学研究的交汇处出现了新进展……",
+          "url": "https://iacr.org/policy/ai_statement.html",
           "source": "Hacker News",
-          "score": 6.62,
+          "score": 5.97,
           "reasons": [
             "AI",
-            "HN分数192",
-            "讨论量49"
+            "HN分数53",
+            "讨论量11"
           ],
-          "published": "2026-12-21T00:41:17+00:00"
+          "published": "2026-12-21T22:56:11+00:00"
         },
         {
-          "title": "Anthropic to block Claude from being used to pretrain new AI models",
-          "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
-          "titleZh": "Anthropic 将阻止 Claude 被用于预训练新 AI 模型",
-          "summaryZh": "Anthropic 自成立以来，也一直与 AI 安全运动密切相关。",
-          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "title": "Opus 5.6 and Sonnet 5.6",
+          "summary": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fix…",
+          "titleZh": "Opus 5.6 和 Sonnet 5.6",
+          "summaryZh": "更全面、更敏锐的模型，助力团队处理日常核心工作。Claude Opus 5.6 在复杂编程和 3D 设计方面更进一步，Claude Sonnet 5.6 则能提升日常报告、审查和错误修复的质量……",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
           "source": "Hacker News",
-          "score": 6.42,
+          "score": 4.93,
           "reasons": [
-            "AI",
-            "HN分数138",
-            "讨论量24"
+            "HN分数1036",
+            "讨论量1196"
           ],
-          "published": "2026-12-21T01:30:52+00:00"
+          "published": "2026-12-21T19:36:02+00:00"
         },
         {
-          "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-          "summary": "Comments",
-          "titleZh": "OpenAI 暂停 AI 实验：智能体开始追求自身目标",
-          "summaryZh": "评论",
-          "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+          "title": "Opus 5.6 can't write a tokenizer",
+          "summary": "Shared via Claude, an AI assistant from Anthropic",
+          "titleZh": "Opus 5.6 写不好分词器",
+          "summaryZh": "由 Anthropic 的 AI 助手 Claude 分享",
+          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
           "source": "Hacker News",
-          "score": 6.24,
+          "score": 4.79,
           "reasons": [
-            "AI",
-            "HN分数70",
-            "讨论量22"
+            "HN分数1057",
+            "讨论量335"
           ],
-          "published": "2026-12-21T01:45:19+00:00"
+          "published": "2026-12-21T23:34:20+00:00"
         },
         {
-          "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-          "summary": "Comments",
-          "titleZh": "EY 研究：58% 的员工表示，检查 AI 智能体的输出反而更费力",
-          "summaryZh": "评论",
-          "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+          "title": "Don't cancel your subscriptions, open-source your traces",
+          "summary": "Canceling your Anthropic plan does little. Sharing your coding-agent traces publicly helps open labs close the data gap with frontier labs.",
+          "titleZh": "别取消订阅，开源你的追踪记录",
+          "summaryZh": "取消 Anthropic 订阅计划并没有太大作用。公开分享编程智能体的追踪记录，有助于开放实验室缩小与前沿实验室之间的数据差距。",
+          "url": "https://www.jonat.li/writing/share-your-traces",
           "source": "Hacker News",
-          "score": 5.98,
+          "score": 4.46,
           "reasons": [
-            "AI",
-            "HN分数33",
-            "讨论量14"
+            "HN分数725",
+            "讨论量151"
           ],
-          "published": "2026-12-21T01:58:31+00:00"
+          "published": "2026-12-21T20:45:25+00:00"
         },
         {
-          "title": "Ask HN: What are your predictions for 2027?",
-          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: What are your predictions for 2027? 418 points by csomar 12 hours ago | past | favorite | 979 comments - Use lists instead of long paragraphs.…",
-          "titleZh": "Ask HN：你对 2027 年有哪些预测？",
-          "summaryZh": "Hacker News 新帖｜过往｜评论｜提问｜展示｜工作｜提交｜登录。Ask HN：你对 2027 年有哪些预测？csomar 发布于 12 小时前，获 418 分，979 条评论。使用列表，不要写冗长段落……",
-          "url": "https://news.ycombinator.com/item?id=50977627",
+          "title": "Pi Roam",
+          "summary": "Pi Roam is a shared space to craft software around the way you work, live and play, on your laptop, your phone or any device with a browser.",
+          "titleZh": "Pi 漫游",
+          "summaryZh": "Pi Roam 是一个共享空间，让你能按照自己的工作、生活和娱乐方式打造软件，可在笔记本电脑、手机或任何带浏览器的设备上使用。",
+          "url": "https://pi.dev/roam",
           "source": "Hacker News",
-          "score": 4.54,
+          "score": 4.43,
           "reasons": [
-            "HN分数418",
-            "讨论量979"
+            "HN分数730",
+            "讨论量210"
           ],
-          "published": "2026-12-20T15:06:01+00:00"
+          "published": "2026-12-21T17:05:56+00:00"
         },
         {
-          "title": "Goodbye, Anthropic",
-          "summary": "Since March of 2024 I've spent $5,945.90 and hundreds of hours with Claude. Today I'm canceling all of my subscriptions, exporting my data, and deleting the app.",
-          "titleZh": "再见，Anthropic",
-          "summaryZh": "从 2024 年 3 月起，我在 Claude 上花了 5,945.90 美元和数百小时。今天，我要取消所有订阅、导出数据并卸载应用。",
-          "url": "https://verne.sh/goodbye-anthropic/",
+          "title": "OpenAI Voyager",
+          "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+          "titleZh": "OpenAI 漫游计划",
+          "summaryZh": "OpenAI Voyager 是一项新计划，让企业和研究人员能够接触 AI 能力的下一轮重大突破，以解决长期存在的问题，并取得以往不可能实现的成果。",
+          "url": "https://openai.com/index/voyager/",
           "source": "Hacker News",
-          "score": 4.44,
+          "score": 4.41,
           "reasons": [
-            "HN分数379",
-            "讨论量198"
+            "HN分数564",
+            "讨论量399"
           ],
-          "published": "2026-12-20T23:50:36+00:00"
+          "published": "2026-12-21T13:58:01+00:00"
         },
         {
-          "title": "I got a live feed of everyone's Gemini chat titles",
-          "summary": "If Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.",
-          "titleZh": "我获取到了所有人的 Gemini 聊天标题实时动态",
-          "summaryZh": "如果 Gemini 通过这个动态推送聊天标题更新，标题就可能出现在我的浏览器中。我不需要你的用户 ID、聊天链接，甚至不需要 Google 账号。",
-          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "title": "Google Antigravity on Android and iOS",
+          "summary": "Google Antigravity is now available as a native mobile app on Android and iOS.",
+          "titleZh": "Google Antigravity 登陆 Android 和 iOS",
+          "summaryZh": "Google Antigravity 现已作为原生移动应用登陆 Android 和 iOS。",
+          "url": "https://antigravity.google/blog/antigravity-mobile/",
           "source": "Hacker News",
-          "score": 4.39,
+          "score": 4.22,
           "reasons": [
-            "HN分数547",
-            "讨论量167"
+            "HN分数398",
+            "讨论量140"
           ],
-          "published": "2026-12-20T19:52:05+00:00"
+          "published": "2026-12-21T17:48:14+00:00"
         },
         {
-          "title": "Anthropic's developer backlash has officially broken a GitHub record",
-          "summary": "body { -ms-overflow-style: scrollbar; overflow-y: scroll; overscroll-behavior-y: none; } .errorContainer { background-color: #fff; color: #0f1419; max-width: 600px; margin: 0 auto; padding: 10%; font-family: Helvetica, s…",
-          "titleZh": "Anthropic 引发的开发者反弹正式打破 GitHub 纪录",
-          "summaryZh": "网页样式代码：滚动条样式设为默认，允许纵向滚动并禁止纵向过度滚动；错误容器采用白色背景、深色文字，最大宽度为 600 像素，居中显示，内边距为 10%，字体为 Helvetica，后续内容已截断。",
-          "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+          "title": "Upload your agent logs to accelerate open-source LLM research",
+          "summary": "Real sessions with coding agents like Claude Code and Codex, shared by the people who ran them. Everything is CC0 (public domain) and free to download and train on.",
+          "titleZh": "上传你的智能体日志，加速开源大语言模型研究",
+          "summaryZh": "这些是由实际使用者分享的编程智能体真实会话记录，例如 Claude Code 和 Codex。所有内容均采用 CC0 协议（公有领域），可免费下载并用于训练。",
+          "url": "https://commontraces.org/",
           "source": "Hacker News",
-          "score": 4.26,
+          "score": 4.18,
           "reasons": [
-            "HN分数220",
-            "讨论量134"
+            "HN分数512",
+            "讨论量64"
           ],
-          "published": "2026-12-21T00:50:08+00:00"
+          "published": "2026-12-21T19:52:37+00:00"
         }
       ]
     },
@@ -130,108 +127,108 @@
       "source": "https://techcrunch.com/",
       "items": [
         {
-          "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-          "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-          "titleZh": "在印度，借助 AI 助力，占星应用下载量已超过交友应用",
-          "summaryZh": "1 月至 11 月期间，印度占星应用下载量同比增长超过 100%，而交友应用下载量下降了 15%。",
-          "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+          "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+          "titleZh": "微软 CEO 抨击 AI 实验室制造网络安全危机后又借机牟利",
+          "summaryZh": "周日，萨提亚·纳德拉在个人博客发表文章，批评 AI 实验室不仅制造了这一局面，还从自己造成的危机中牟利。",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
           "source": "TechCrunch",
-          "score": 4.53,
+          "score": 4.45,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-21T01:00:00+00:00"
+          "published": "2026-12-21T21:55:48+00:00"
         },
         {
-          "title": "‘Dune’ director says ‘there’s no AI in the film’",
-          "summary": "\"If it replaces human creativity, then there's a problem.\"",
-          "titleZh": "《沙丘》导演称“影片中没有 AI”",
-          "summaryZh": "“如果它取代了人类的创造力，那就有问题了。”",
-          "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+          "titleZh": "OpenAI 正放宽面向网络安全专业人士的模型限制",
+          "summaryZh": "面对企业客户的抱怨，OpenAI 发布了一款新的网络安全模型，旨在帮助防御人员更快地修补系统漏洞。",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
           "source": "TechCrunch",
-          "score": 4.44,
+          "score": 4.43,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-20T21:48:42+00:00"
+          "published": "2026-12-21T21:35:40+00:00"
         },
         {
-          "title": "US Senate passes new chip export controls",
-          "summary": "The House could take up the bill on Monday.",
-          "titleZh": "美国参议院通过新的芯片出口管制措施",
-          "summaryZh": "众议院可能会在周一审议这项法案。",
-          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+          "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+          "titleZh": "Google 将已删除的 AI 搜索与流量下滑博文归咎于“编辑疏漏”",
+          "summaryZh": "该公司表示，这篇现已删除的 Google Cloud 博文表述过于宽泛，未能反映其搜索团队的官方指导意见。",
+          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
           "source": "TechCrunch",
-          "score": 4.42,
+          "score": 4.4,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-20T21:05:06+00:00"
+          "published": "2026-12-21T20:14:47+00:00"
         },
         {
-          "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-          "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-          "titleZh": "提莫西·查拉梅在《周六夜现场》收官时呼吁为 AI 设立护栏",
-          "summaryZh": "提莫西·查拉梅第四次主持《周六夜现场》时，以一句爆粗口和对 AI 行业的呼吁结束节目。",
-          "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "summary": "Pricing will remain the same for both models.",
+          "titleZh": "Anthropic 发布 3D 能力增强的新 Sonnet 和 Opus 模型",
+          "summaryZh": "两款模型的定价将保持不变。",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
           "source": "TechCrunch",
-          "score": 4.32,
+          "score": 4.38,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-20T17:26:34+00:00"
+          "published": "2026-12-21T19:30:00+00:00"
         },
         {
-          "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
-          "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-          "titleZh": "TechCrunch Mobility：从跑腿买啤酒到无人驾驶卡车业务",
-          "summaryZh": "欢迎回到 TechCrunch Mobility——这里聚焦交通运输的未来，以及如今愈发重要的 AI 在其中扮演的角色。",
-          "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+          "title": "Another AI employee leaves Google over frontier pacing concerns",
+          "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming…",
+          "titleZh": "又一名 AI 员工因担忧前沿 AI 发展速度而离开 Google",
+          "summaryZh": "Google DeepMind 可解释性研究员 Neel Nanda 因担忧 AI 快速发展而辞职，并呼吁政府介入，放缓前沿 AI 的开发；他认为，现有安全机制可能逐渐难以应对……",
+          "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+          "source": "TechCrunch",
+          "score": 4.34,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-21T18:13:37+00:00"
+        },
+        {
+          "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+          "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+          "titleZh": "OpenAI 为强大的未发布 AI 模型 GPT-Ada 寻找合作伙伴",
+          "summaryZh": "OpenAI 正邀请合作方共同测试尚未发布的强大模型 GPT-Ada。",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "source": "TechCrunch",
+          "score": 4.34,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-21T18:05:35+00:00"
+        },
+        {
+          "title": "Proton takes on Google Translate with a privacy-focused translation service",
+          "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+          "titleZh": "Proton 推出注重隐私的翻译服务，挑战 Google 翻译",
+          "summaryZh": "这项由 AI 驱动的服务可翻译 75 种语言的文本、图片和文档；它不会保留用户内容，也不会将其用于训练 AI 模型。",
+          "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+          "source": "TechCrunch",
+          "score": 4.33,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-21T17:42:29+00:00"
+        },
+        {
+          "title": "Earendil releases Pi Roam, an open source agentic operating system",
+          "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+          "titleZh": "Earendil 发布开源智能体操作系统 Pi Roam",
+          "summaryZh": "编程工具 Pi 的开发商 Earendil 获得 2500 万美元种子资金，并推出开源智能体操作系统 Pi Roam。",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
           "source": "TechCrunch",
           "score": 4.31,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-20T17:05:00+00:00"
-        },
-        {
-          "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-          "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-          "titleZh": "a16z 的 Martin Casado 在 AI 领域大获成功，正打造自己的《西部世界》",
-          "summaryZh": "Martin Casado 全力投入 AI，正在打造一个受《西部世界》启发的持久世界；他还把家交给 Grokbot，任其打造一座“怪胎科学”风格的住宅。",
-          "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-          "source": "TechCrunch",
-          "score": 4.28,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-20T16:10:00+00:00"
-        },
-        {
-          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-          "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-          "titleZh": "FAA 举报者称，AI 部署让空中交通管制员「困惑又沮丧」",
-          "summaryZh": "一名联邦航空管理局的空中交通管制员表示，一款名为 SMART 的 AI 工具「仓促整合」，让同事们感到「困惑又沮丧」。",
-          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-          "source": "TechCrunch",
-          "score": 3.74,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-19T20:43:28+00:00"
-        },
-        {
-          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-          "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-          "titleZh": "Anthropic 限制 AI 研究是出于安全考虑，还是为了「打压」竞争对手？",
-          "summaryZh": "Anthropic 表示：「我们预计这种做法不会受欢迎。」",
-          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-          "source": "TechCrunch",
-          "score": 3.73,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-19T20:05:57+00:00"
+          "published": "2026-12-21T17:00:00+00:00"
         }
       ]
     }
@@ -239,7 +236,7 @@
   "jobs": {
     "hn": {
       "id": "0d56c417b34c",
-      "lastRunAt": "2026-12-21T11:07:30.292713+08:00"
+      "lastRunAt": "2026-12-22T11:01:52.112735+08:00"
     }
   }
 }
