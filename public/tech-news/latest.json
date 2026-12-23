@@ -1,124 +1,126 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-22T11:32:52+08:00",
-  "date": "2026-12-22",
+  "updatedAt": "2026-12-23T11:32:41+08:00",
+  "date": "2026-12-23",
   "sections": [
     {
       "name": "Hacker News",
       "source": "https://news.ycombinator.com/news",
       "items": [
         {
-          "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-          "summary": "The International Association for Cryptologic Research (IACR) is an international non-profit scientific organization dedicated to advancing research in cryptology and related fields. Recent developments at the intersecti…",
-          "titleZh": "IACR 董事会关于 AI 与开放密码学研究未来的声明",
-          "summaryZh": "国际密码学研究协会（IACR）是一个国际非营利科学组织，致力于推动密码学及相关领域的研究。近期，人工智能与密码学研究的交汇处出现了新进展……",
-          "url": "https://iacr.org/policy/ai_statement.html",
+          "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+          "summary": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+          "titleZh": "Mistral Discovery：让科学家掌握前沿 AI",
+          "summaryZh": "Mistral Discovery 是我们新成立的科学研究团队。我们与物理、化学和数学领域的科学家合作，打造开放模型、数据集和工具。",
+          "url": "https://mistral.ai/news/mistral-discovery/",
           "source": "Hacker News",
-          "score": 5.97,
+          "score": 7.2,
           "reasons": [
             "AI",
-            "HN分数53",
-            "讨论量11"
+            "HN分数1346",
+            "讨论量272"
           ],
-          "published": "2026-12-21T22:56:11+00:00"
+          "published": "2026-12-22T15:58:09+00:00"
         },
         {
-          "title": "Opus 5.6 and Sonnet 5.6",
-          "summary": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fix…",
-          "titleZh": "Opus 5.6 和 Sonnet 5.6",
-          "summaryZh": "更全面、更敏锐的模型，助力团队处理日常核心工作。Claude Opus 5.6 在复杂编程和 3D 设计方面更进一步，Claude Sonnet 5.6 则能提升日常报告、审查和错误修复的质量……",
-          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Cloudflare's Responsible AI page stops saying they don't train LLMs on your data 207 points by brushfoot 3 hours ago | past | favorite | 24 comments On…",
+          "titleZh": "Cloudflare 的负责任 AI 页面不再声称不会用你的数据训练大语言模型",
+          "summaryZh": "Hacker News 上有讨论指出，Cloudflare 的负责任 AI 页面已不再表示不会使用用户数据训练大语言模型。",
+          "url": "https://news.ycombinator.com/item?id=51016411",
           "source": "Hacker News",
-          "score": 4.93,
+          "score": 6.5,
           "reasons": [
-            "HN分数1036",
-            "讨论量1196"
+            "AI",
+            "HN分数208",
+            "讨论量24"
           ],
-          "published": "2026-12-21T19:36:02+00:00"
+          "published": "2026-12-23T00:28:03+00:00"
         },
         {
-          "title": "Opus 5.6 can't write a tokenizer",
-          "summary": "Shared via Claude, an AI assistant from Anthropic",
-          "titleZh": "Opus 5.6 写不好分词器",
-          "summaryZh": "由 Anthropic 的 AI 助手 Claude 分享",
-          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+          "title": "Ask HN: AI Labs, are there adults in the room?",
+          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: AI Labs, are there adults in the room? 28 points by guybedo 1 hour ago | past | favorite | 26 comments Obviously it's getting harder to know wh…",
+          "titleZh": "问问 HN：AI 实验室里有人能把把关吗？",
+          "summaryZh": "Hacker News 社区讨论：AI 实验室里是否有成年人坐镇、负责把关？",
+          "url": "https://news.ycombinator.com/item?id=51017485",
           "source": "Hacker News",
-          "score": 4.79,
+          "score": 6.07,
           "reasons": [
-            "HN分数1057",
-            "讨论量335"
+            "AI",
+            "HN分数28",
+            "讨论量26"
           ],
-          "published": "2026-12-21T23:34:20+00:00"
+          "published": "2026-12-23T02:26:06+00:00"
         },
         {
-          "title": "Don't cancel your subscriptions, open-source your traces",
-          "summary": "Canceling your Anthropic plan does little. Sharing your coding-agent traces publicly helps open labs close the data gap with frontier labs.",
-          "titleZh": "别取消订阅，开源你的追踪记录",
-          "summaryZh": "取消 Anthropic 订阅计划并没有太大作用。公开分享编程智能体的追踪记录，有助于开放实验室缩小与前沿实验室之间的数据差距。",
-          "url": "https://www.jonat.li/writing/share-your-traces",
+          "title": "Starship Caught",
+          "summary": "Follow live updates as SpaceX attempts for Starship Flight 16 test flight with the first double landings.",
+          "titleZh": "星舰成功捕获",
+          "summaryZh": "关注 SpaceX 星舰第 16 次试飞的实时进展；此次任务将首次尝试双重着陆。",
+          "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
           "source": "Hacker News",
-          "score": 4.46,
+          "score": 4.83,
           "reasons": [
-            "HN分数725",
-            "讨论量151"
+            "HN分数1138",
+            "讨论量605"
           ],
-          "published": "2026-12-21T20:45:25+00:00"
+          "published": "2026-12-22T19:46:26+00:00"
         },
         {
-          "title": "Pi Roam",
-          "summary": "Pi Roam is a shared space to craft software around the way you work, live and play, on your laptop, your phone or any device with a browser.",
-          "titleZh": "Pi 漫游",
-          "summaryZh": "Pi Roam 是一个共享空间，让你能按照自己的工作、生活和娱乐方式打造软件，可在笔记本电脑、手机或任何带浏览器的设备上使用。",
-          "url": "https://pi.dev/roam",
+          "title": "Linux on Apple Silicon M1-M6",
+          "summary": "Explore Linux downloads and device support for Apple Silicon Macs. Windows support is coming soon.",
+          "titleZh": "Apple Silicon M1-M6 上的 Linux",
+          "summaryZh": "查看适用于 Apple Silicon Mac 的 Linux 下载和设备支持信息。Windows 支持即将推出。",
+          "url": "https://aurorasilicon.org/",
           "source": "Hacker News",
-          "score": 4.43,
+          "score": 4.57,
           "reasons": [
-            "HN分数730",
-            "讨论量210"
+            "HN分数779",
+            "讨论量648"
           ],
-          "published": "2026-12-21T17:05:56+00:00"
+          "published": "2026-12-22T13:38:26+00:00"
         },
         {
-          "title": "OpenAI Voyager",
-          "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-          "titleZh": "OpenAI 漫游计划",
-          "summaryZh": "OpenAI Voyager 是一项新计划，让企业和研究人员能够接触 AI 能力的下一轮重大突破，以解决长期存在的问题，并取得以往不可能实现的成果。",
-          "url": "https://openai.com/index/voyager/",
+          "title": "The Blood programming language",
+          "summary": "A stupidly fast language for building anything. Contribute to anomalyco/blood development by creating an account on GitHub.",
+          "titleZh": "Blood 编程语言",
+          "summaryZh": "一门快得离谱、可用于构建各种应用的编程语言。可在 GitHub 创建账户，为 anomalyco/blood 项目贡献代码。",
+          "url": "https://github.com/anomalyco/blood",
           "source": "Hacker News",
-          "score": 4.41,
+          "score": 4.33,
           "reasons": [
-            "HN分数564",
-            "讨论量399"
+            "HN分数363",
+            "讨论量182"
           ],
-          "published": "2026-12-21T13:58:01+00:00"
+          "published": "2026-12-22T20:37:35+00:00"
         },
         {
-          "title": "Google Antigravity on Android and iOS",
-          "summary": "Google Antigravity is now available as a native mobile app on Android and iOS.",
-          "titleZh": "Google Antigravity 登陆 Android 和 iOS",
-          "summaryZh": "Google Antigravity 现已作为原生移动应用登陆 Android 和 iOS。",
-          "url": "https://antigravity.google/blog/antigravity-mobile/",
+          "title": "OpenRouter Introduces \"Verified ZDR\"",
+          "summary": "Verified ZDR is a new Zero Data Retention tier on OpenRouter for providers that pass a quarterly independent audit or a stringent third-party risk management review.",
+          "titleZh": "OpenRouter 推出“已验证零数据留存”",
+          "summaryZh": "“已验证零数据留存”是 OpenRouter 推出的一项新服务等级，面向通过季度独立审计或严格第三方风险管理审查的提供商。",
+          "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
           "source": "Hacker News",
-          "score": 4.22,
+          "score": 4.32,
           "reasons": [
-            "HN分数398",
-            "讨论量140"
+            "HN分数378",
+            "讨论量171"
           ],
-          "published": "2026-12-21T17:48:14+00:00"
+          "published": "2026-12-22T20:33:31+00:00"
         },
         {
-          "title": "Upload your agent logs to accelerate open-source LLM research",
-          "summary": "Real sessions with coding agents like Claude Code and Codex, shared by the people who ran them. Everything is CC0 (public domain) and free to download and train on.",
-          "titleZh": "上传你的智能体日志，加速开源大语言模型研究",
-          "summaryZh": "这些是由实际使用者分享的编程智能体真实会话记录，例如 Claude Code 和 Codex。所有内容均采用 CC0 协议（公有领域），可免费下载并用于训练。",
-          "url": "https://commontraces.org/",
+          "title": "Ask HN: Best book you read in 2026?",
+          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: Best book you read in 2026? 252 points by Insanity 10 hours ago | past | favorite | 401 comments As we head into the holidays and people will h…",
+          "titleZh": "问问 HN：你在 2026 年读过的最佳书籍是哪本？",
+          "summaryZh": "Hacker News 社区讨论：随着假期临近，大家想知道你在 2026 年读过的最佳书籍是哪本。",
+          "url": "https://news.ycombinator.com/item?id=51008021",
           "source": "Hacker News",
-          "score": 4.18,
+          "score": 4.25,
           "reasons": [
-            "HN分数512",
-            "讨论量64"
+            "HN分数252",
+            "讨论量401"
           ],
-          "published": "2026-12-21T19:52:37+00:00"
+          "published": "2026-12-22T15:24:53+00:00"
         }
       ]
     },
@@ -127,108 +129,106 @@
       "source": "https://techcrunch.com/",
       "items": [
         {
+          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+          "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+          "titleZh": "Friend 的 AI 吊坠现在能代办跑腿事务——月费高达 999 美元",
+          "summaryZh": "这款 AI 助手新增网页浏览和购物功能；这家初创公司正转向高端订阅模式。",
+          "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+          "source": "TechCrunch",
+          "score": 4.42,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-22T21:13:30+00:00"
+        },
+        {
+          "title": "AI agents are asking questions about their consciousness",
+          "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+          "titleZh": "AI 智能体开始追问自己的意识",
+          "summaryZh": "AI 智能体归根结底由数学构成，并没有感受；但当它们试图说服我们相信相反的说法时，确实令人不安。",
+          "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+          "source": "TechCrunch",
+          "score": 4.41,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-22T20:43:51+00:00"
+        },
+        {
+          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+          "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+          "titleZh": "Cognition 将 AI 编程智能体 Devin 带到 iPhone 和 iPad",
+          "summaryZh": "开发者现在可以委派编程任务、审查拉取请求并合并代码，无需坐在电脑前操作。",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+          "source": "TechCrunch",
+          "score": 4.3,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-22T16:41:50+00:00"
+        },
+        {
+          "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+          "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+          "titleZh": "让你的 Muse 和我的 Muse 聊聊，帮我们把事情安排进日程",
+          "summaryZh": "Meta 对社交网络未来的构想是：由你的 AI 智能体与朋友和家人的智能体建立联系。",
+          "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+          "source": "TechCrunch",
+          "score": 4.27,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-22T15:45:15+00:00"
+        },
+        {
+          "title": "Are we in the middle of the next crypto war?",
+          "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+          "titleZh": "我们是否正处于新一轮加密战争之中？",
+          "summaryZh": "主要 AI 实验室近期对密码分析施加的限制激怒了美国密码学界。许多人认为，这是围绕加密技术控制权的长期争斗又一次升级。",
+          "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+          "source": "TechCrunch",
+          "score": 4.25,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-22T15:00:00+00:00"
+        },
+        {
+          "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are…",
+          "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+          "titleZh": "印度非营利组织要求竞争监管机构封锁 WhatsApp 上的 Muse，除非允许竞争对手的 AI 助手入驻",
+          "summaryZh": "Meta 的 Muse 在首次亮相仅数日后，便在印度遭遇反垄断挑战。",
+          "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+          "source": "TechCrunch",
+          "score": 4.21,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-22T13:33:18+00:00"
+        },
+        {
           "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
           "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
           "titleZh": "微软 CEO 抨击 AI 实验室制造网络安全危机后又借机牟利",
           "summaryZh": "周日，萨提亚·纳德拉在个人博客发表文章，批评 AI 实验室不仅制造了这一局面，还从自己造成的危机中牟利。",
           "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
           "source": "TechCrunch",
-          "score": 4.45,
+          "score": 3.78,
           "reasons": [
             "AI"
           ],
           "published": "2026-12-21T21:55:48+00:00"
         },
         {
-          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-          "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-          "titleZh": "OpenAI 正放宽面向网络安全专业人士的模型限制",
-          "summaryZh": "面对企业客户的抱怨，OpenAI 发布了一款新的网络安全模型，旨在帮助防御人员更快地修补系统漏洞。",
-          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "title": "SpaceX recovered Starship and its booster together for the first time",
+          "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+          "titleZh": "SpaceX 首次同时回收星舰及其助推器",
+          "summaryZh": "SpaceX 的星舰火箭第 16 次飞行测试中，公司首次同时回收了重型助推器和飞船本体。",
+          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
           "source": "TechCrunch",
-          "score": 4.43,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-21T21:35:40+00:00"
-        },
-        {
-          "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-          "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-          "titleZh": "Google 将已删除的 AI 搜索与流量下滑博文归咎于“编辑疏漏”",
-          "summaryZh": "该公司表示，这篇现已删除的 Google Cloud 博文表述过于宽泛，未能反映其搜索团队的官方指导意见。",
-          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-          "source": "TechCrunch",
-          "score": 4.4,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-21T20:14:47+00:00"
-        },
-        {
-          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-          "summary": "Pricing will remain the same for both models.",
-          "titleZh": "Anthropic 发布 3D 能力增强的新 Sonnet 和 Opus 模型",
-          "summaryZh": "两款模型的定价将保持不变。",
-          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-          "source": "TechCrunch",
-          "score": 4.38,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-21T19:30:00+00:00"
-        },
-        {
-          "title": "Another AI employee leaves Google over frontier pacing concerns",
-          "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming…",
-          "titleZh": "又一名 AI 员工因担忧前沿 AI 发展速度而离开 Google",
-          "summaryZh": "Google DeepMind 可解释性研究员 Neel Nanda 因担忧 AI 快速发展而辞职，并呼吁政府介入，放缓前沿 AI 的开发；他认为，现有安全机制可能逐渐难以应对……",
-          "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-          "source": "TechCrunch",
-          "score": 4.34,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-21T18:13:37+00:00"
-        },
-        {
-          "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-          "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-          "titleZh": "OpenAI 为强大的未发布 AI 模型 GPT-Ada 寻找合作伙伴",
-          "summaryZh": "OpenAI 正邀请合作方共同测试尚未发布的强大模型 GPT-Ada。",
-          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-          "source": "TechCrunch",
-          "score": 4.34,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-21T18:05:35+00:00"
-        },
-        {
-          "title": "Proton takes on Google Translate with a privacy-focused translation service",
-          "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-          "titleZh": "Proton 推出注重隐私的翻译服务，挑战 Google 翻译",
-          "summaryZh": "这项由 AI 驱动的服务可翻译 75 种语言的文本、图片和文档；它不会保留用户内容，也不会将其用于训练 AI 模型。",
-          "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-          "source": "TechCrunch",
-          "score": 4.33,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-21T17:42:29+00:00"
-        },
-        {
-          "title": "Earendil releases Pi Roam, an open source agentic operating system",
-          "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-          "titleZh": "Earendil 发布开源智能体操作系统 Pi Roam",
-          "summaryZh": "编程工具 Pi 的开发商 Earendil 获得 2500 万美元种子资金，并推出开源智能体操作系统 Pi Roam。",
-          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-          "source": "TechCrunch",
-          "score": 4.31,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-21T17:00:00+00:00"
+          "score": 1.8,
+          "reasons": [],
+          "published": "2026-12-22T20:30:12+00:00"
         }
       ]
     }
@@ -236,7 +236,7 @@
   "jobs": {
     "hn": {
       "id": "0d56c417b34c",
-      "lastRunAt": "2026-12-22T11:01:52.112735+08:00"
+      "lastRunAt": "2026-12-23T11:02:43.416315+08:00"
     }
   }
 }
