@@ -1,126 +1,125 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-23T11:32:41+08:00",
-  "date": "2026-12-23",
+  "updatedAt": "2026-12-24T11:31:11+08:00",
+  "date": "2026-12-24",
   "sections": [
     {
       "name": "Hacker News",
       "source": "https://news.ycombinator.com/news",
       "items": [
         {
-          "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-          "summary": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
-          "titleZh": "Mistral Discovery：让科学家掌握前沿 AI",
-          "summaryZh": "Mistral Discovery 是我们新成立的科学研究团队。我们与物理、化学和数学领域的科学家合作，打造开放模型、数据集和工具。",
-          "url": "https://mistral.ai/news/mistral-discovery/",
+          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "summary": "I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.",
+          "titleZh": "Show HN：追踪 HN 社区对 AI 实验室及其模型的情绪",
+          "summaryZh": "我想量化近期对 Anthropic 的情绪变化，因此开发了一个简单的分类器，用于按实验室和模型追踪情绪。",
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
           "source": "Hacker News",
-          "score": 7.2,
+          "score": 6.84,
           "reasons": [
             "AI",
-            "HN分数1346",
-            "讨论量272"
+            "HN分数362",
+            "讨论量175"
           ],
-          "published": "2026-12-22T15:58:09+00:00"
+          "published": "2026-12-23T17:46:50+00:00"
         },
         {
-          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Cloudflare's Responsible AI page stops saying they don't train LLMs on your data 207 points by brushfoot 3 hours ago | past | favorite | 24 comments On…",
-          "titleZh": "Cloudflare 的负责任 AI 页面不再声称不会用你的数据训练大语言模型",
-          "summaryZh": "Hacker News 上有讨论指出，Cloudflare 的负责任 AI 页面已不再表示不会使用用户数据训练大语言模型。",
-          "url": "https://news.ycombinator.com/item?id=51016411",
+          "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "summary": "Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.",
+          "titleZh": "Firecracker 与 gVisor：AI 智能体沙箱对比",
+          "summaryZh": "比较 Firecracker 和 gVisor 在 AI 智能体沙箱中的隔离能力、Linux 与 Docker 兼容性、2026 年安全披露、GPU 支持以及暂停与恢复功能。",
+          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
           "source": "Hacker News",
-          "score": 6.5,
+          "score": 6.45,
           "reasons": [
             "AI",
-            "HN分数208",
-            "讨论量24"
+            "HN分数127",
+            "讨论量68"
           ],
-          "published": "2026-12-23T00:28:03+00:00"
+          "published": "2026-12-23T19:56:25+00:00"
         },
         {
-          "title": "Ask HN: AI Labs, are there adults in the room?",
-          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: AI Labs, are there adults in the room? 28 points by guybedo 1 hour ago | past | favorite | 26 comments Obviously it's getting harder to know wh…",
-          "titleZh": "问问 HN：AI 实验室里有人能把把关吗？",
-          "summaryZh": "Hacker News 社区讨论：AI 实验室里是否有成年人坐镇、负责把关？",
-          "url": "https://news.ycombinator.com/item?id=51017485",
+          "title": "Shellvetica",
+          "summary": "a portable operating system that runs inside a font",
+          "titleZh": "Shellvetica",
+          "summaryZh": "一种在字体内部运行的便携式操作系统。",
+          "url": "https://eieio.games/shellvetica/",
           "source": "Hacker News",
-          "score": 6.07,
+          "score": 4.42,
           "reasons": [
-            "AI",
-            "HN分数28",
-            "讨论量26"
+            "HN分数968",
+            "讨论量135"
           ],
-          "published": "2026-12-23T02:26:06+00:00"
+          "published": "2026-12-23T17:13:48+00:00"
         },
         {
-          "title": "Starship Caught",
-          "summary": "Follow live updates as SpaceX attempts for Starship Flight 16 test flight with the first double landings.",
-          "titleZh": "星舰成功捕获",
-          "summaryZh": "关注 SpaceX 星舰第 16 次试飞的实时进展；此次任务将首次尝试双重着陆。",
-          "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+          "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Tell HN: OpenAI is nerfing their models too, even with Daybreak 479 points by stackghost 8 hours ago | past | favorite | 190 comments Today I have been…",
+          "titleZh": "告诉 HN：即使有 Daybreak，OpenAI 也在削弱模型",
+          "summaryZh": "Hacker News 最新 | 过往 | 评论 | 提问 | 展示 | 招聘 | 投稿 | 登录 告诉 HN：即使有 Daybreak，OpenAI 也在削弱模型 stackghost 发布于 8 小时前，获 479 点 | 过往 | 收藏 | 190 条评论 今天我……",
+          "url": "https://news.ycombinator.com/item?id=51027707",
           "source": "Hacker News",
-          "score": 4.83,
+          "score": 4.37,
           "reasons": [
-            "HN分数1138",
-            "讨论量605"
+            "HN分数479",
+            "讨论量190"
           ],
-          "published": "2026-12-22T19:46:26+00:00"
+          "published": "2026-12-23T19:26:21+00:00"
         },
         {
-          "title": "Linux on Apple Silicon M1-M6",
-          "summary": "Explore Linux downloads and device support for Apple Silicon Macs. Windows support is coming soon.",
-          "titleZh": "Apple Silicon M1-M6 上的 Linux",
-          "summaryZh": "查看适用于 Apple Silicon Mac 的 Linux 下载和设备支持信息。Windows 支持即将推出。",
-          "url": "https://aurorasilicon.org/",
-          "source": "Hacker News",
-          "score": 4.57,
-          "reasons": [
-            "HN分数779",
-            "讨论量648"
-          ],
-          "published": "2026-12-22T13:38:26+00:00"
-        },
-        {
-          "title": "The Blood programming language",
-          "summary": "A stupidly fast language for building anything. Contribute to anomalyco/blood development by creating an account on GitHub.",
-          "titleZh": "Blood 编程语言",
-          "summaryZh": "一门快得离谱、可用于构建各种应用的编程语言。可在 GitHub 创建账户，为 anomalyco/blood 项目贡献代码。",
-          "url": "https://github.com/anomalyco/blood",
+          "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+          "summary": "Inspired by a Hacker News comment, a few weeks back I had some fun making an Elo ranking for most condescending model. Of course Opus 5.5 came out on top. With the release of 5.6, I dusted it off. Sure enough the new mod…",
+          "titleZh": "Opus 5.6 超越 Opus 5.5，成为最居高临下的模型",
+          "summaryZh": "受 Hacker News 一条评论启发，几周前我做了个最居高临下模型的 Elo 排名玩玩。Opus 5.5 果然名列第一。5.6 发布后，我又重新整理了排名。果不其然，新模型……",
+          "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
           "source": "Hacker News",
           "score": 4.33,
           "reasons": [
-            "HN分数363",
-            "讨论量182"
+            "HN分数279",
+            "讨论量169"
           ],
-          "published": "2026-12-22T20:37:35+00:00"
+          "published": "2026-12-23T23:53:32+00:00"
         },
         {
-          "title": "OpenRouter Introduces \"Verified ZDR\"",
-          "summary": "Verified ZDR is a new Zero Data Retention tier on OpenRouter for providers that pass a quarterly independent audit or a stringent third-party risk management review.",
-          "titleZh": "OpenRouter 推出“已验证零数据留存”",
-          "summaryZh": "“已验证零数据留存”是 OpenRouter 推出的一项新服务等级，面向通过季度独立审计或严格第三方风险管理审查的提供商。",
-          "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+          "title": "Beating optimized CUDA with ordinary Rust",
+          "summary": "Rust written for the CPU can be fast on the GPU. We share our first performance results, including safe Rust that beats a state-of-the-art CUDA library.",
+          "titleZh": "用普通 Rust 击败优化后的 CUDA",
+          "summaryZh": "为 CPU 编写的 Rust 代码也能在 GPU 上高速运行。我们公布了首批性能结果，其中安全 Rust 的表现胜过一款业界领先的 CUDA 库。",
+          "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
           "source": "Hacker News",
-          "score": 4.32,
+          "score": 4.11,
           "reasons": [
-            "HN分数378",
-            "讨论量171"
+            "HN分数317",
+            "讨论量127"
           ],
-          "published": "2026-12-22T20:33:31+00:00"
+          "published": "2026-12-23T16:29:20+00:00"
         },
         {
-          "title": "Ask HN: Best book you read in 2026?",
-          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: Best book you read in 2026? 252 points by Insanity 10 hours ago | past | favorite | 401 comments As we head into the holidays and people will h…",
-          "titleZh": "问问 HN：你在 2026 年读过的最佳书籍是哪本？",
-          "summaryZh": "Hacker News 社区讨论：随着假期临近，大家想知道你在 2026 年读过的最佳书籍是哪本。",
-          "url": "https://news.ycombinator.com/item?id=51008021",
+          "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+          "summary": "Comments",
+          "titleZh": "DEA 规则永久允许通过远程医疗开具受管制药物处方",
+          "summaryZh": "评论",
+          "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
           "source": "Hacker News",
-          "score": 4.25,
+          "score": 3.93,
           "reasons": [
-            "HN分数252",
-            "讨论量401"
+            "HN分数137",
+            "讨论量77"
           ],
-          "published": "2026-12-22T15:24:53+00:00"
+          "published": "2026-12-23T21:18:15+00:00"
+        },
+        {
+          "title": "I Stand with ASML",
+          "summary": "An open letter from semiconductor engineers, researchers, and industry observers on the MATCH Act and scanner sale and servicing restrictions. Read it and add your signature.",
+          "titleZh": "我支持 ASML",
+          "summaryZh": "一封由半导体工程师、研究人员和行业观察人士联署的公开信，讨论 MATCH 法案以及光刻机销售和维修限制。欢迎阅读并签名。",
+          "url": "https://lithowar.com/stand-with-asml/",
+          "source": "Hacker News",
+          "score": 3.92,
+          "reasons": [
+            "HN分数122",
+            "讨论量64"
+          ],
+          "published": "2026-12-23T23:10:10+00:00"
         }
       ]
     },
@@ -129,13 +128,65 @@
       "source": "https://techcrunch.com/",
       "items": [
         {
+          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal gove…",
+          "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+          "titleZh": "萨姆·奥特曼提议成立新的联邦机构，称 AI 安全“需要联邦政府关注”",
+          "summaryZh": "奥特曼在 X 上发文称：“在一些重要方面，模型现在比人类更聪明。”",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "source": "TechCrunch",
+          "score": 4.46,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-23T22:19:38+00:00"
+        },
+        {
+          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+          "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the f…",
+          "titleZh": "走进 Anthropic：AI 智能体主导运作，人类努力追赶",
+          "summaryZh": "据员工和两份由驻场独立研究人员撰写的新报告称，Anthropic 是首家公开上市的 AI 公司，由数以万计的智能体运营，而人类正努力跟上……",
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "source": "TechCrunch",
+          "score": 4.36,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-23T18:51:10+00:00"
+        },
+        {
+          "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+          "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+          "titleZh": "Palo Alto Networks 将收购 Terra Security，以应对 AI 安全威胁",
+          "summaryZh": "Palo Alto Networks 表示，此次收购将帮助组织在 AI 攻击者利用安全漏洞之前修补漏洞。",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+          "source": "TechCrunch",
+          "score": 4.34,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-23T18:12:10+00:00"
+        },
+        {
+          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+          "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+          "titleZh": "Cloudflare 称，随着 AI 黑客攻击兴起，12 月网络攻击应对求助量激增 3,000%",
+          "summaryZh": "AI 驱动的黑客工具正帮助包括民族国家在内的攻击者加快行动，并利用被忽视的安全弱点。",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "source": "TechCrunch",
+          "score": 4.3,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-23T16:43:29+00:00"
+        },
+        {
           "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
           "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
           "titleZh": "Friend 的 AI 吊坠现在能代办跑腿事务——月费高达 999 美元",
           "summaryZh": "这款 AI 助手新增网页浏览和购物功能；这家初创公司正转向高端订阅模式。",
           "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
           "source": "TechCrunch",
-          "score": 4.42,
+          "score": 3.76,
           "reasons": [
             "AI"
           ],
@@ -148,7 +199,7 @@
           "summaryZh": "AI 智能体归根结底由数学构成，并没有感受；但当它们试图说服我们相信相反的说法时，确实令人不安。",
           "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
           "source": "TechCrunch",
-          "score": 4.41,
+          "score": 3.75,
           "reasons": [
             "AI"
           ],
@@ -161,74 +212,22 @@
           "summaryZh": "开发者现在可以委派编程任务、审查拉取请求并合并代码，无需坐在电脑前操作。",
           "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
           "source": "TechCrunch",
-          "score": 4.3,
+          "score": 3.63,
           "reasons": [
             "AI"
           ],
           "published": "2026-12-22T16:41:50+00:00"
         },
         {
-          "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-          "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-          "titleZh": "让你的 Muse 和我的 Muse 聊聊，帮我们把事情安排进日程",
-          "summaryZh": "Meta 对社交网络未来的构想是：由你的 AI 智能体与朋友和家人的智能体建立联系。",
-          "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+          "title": "Tesla delivers its first Cybercab to a private customer",
+          "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards…",
+          "titleZh": "特斯拉向私人客户交付首辆 Cybercab",
+          "summaryZh": "这是该公司首次向私人客户出售这款双座自动驾驶出租车；该车没有方向盘或踏板，但其是否符合安全标准仍在接受联邦调查……",
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
           "source": "TechCrunch",
-          "score": 4.27,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-22T15:45:15+00:00"
-        },
-        {
-          "title": "Are we in the middle of the next crypto war?",
-          "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-          "titleZh": "我们是否正处于新一轮加密战争之中？",
-          "summaryZh": "主要 AI 实验室近期对密码分析施加的限制激怒了美国密码学界。许多人认为，这是围绕加密技术控制权的长期争斗又一次升级。",
-          "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-          "source": "TechCrunch",
-          "score": 4.25,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-22T15:00:00+00:00"
-        },
-        {
-          "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are…",
-          "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-          "titleZh": "印度非营利组织要求竞争监管机构封锁 WhatsApp 上的 Muse，除非允许竞争对手的 AI 助手入驻",
-          "summaryZh": "Meta 的 Muse 在首次亮相仅数日后，便在印度遭遇反垄断挑战。",
-          "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-          "source": "TechCrunch",
-          "score": 4.21,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-22T13:33:18+00:00"
-        },
-        {
-          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-          "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-          "titleZh": "微软 CEO 抨击 AI 实验室制造网络安全危机后又借机牟利",
-          "summaryZh": "周日，萨提亚·纳德拉在个人博客发表文章，批评 AI 实验室不仅制造了这一局面，还从自己造成的危机中牟利。",
-          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-          "source": "TechCrunch",
-          "score": 3.78,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-21T21:55:48+00:00"
-        },
-        {
-          "title": "SpaceX recovered Starship and its booster together for the first time",
-          "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
-          "titleZh": "SpaceX 首次同时回收星舰及其助推器",
-          "summaryZh": "SpaceX 的星舰火箭第 16 次飞行测试中，公司首次同时回收了重型助推器和飞船本体。",
-          "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-          "source": "TechCrunch",
-          "score": 1.8,
+          "score": 1.78,
           "reasons": [],
-          "published": "2026-12-22T20:30:12+00:00"
+          "published": "2026-12-23T19:27:01+00:00"
         }
       ]
     }
@@ -236,7 +235,7 @@
   "jobs": {
     "hn": {
       "id": "0d56c417b34c",
-      "lastRunAt": "2026-12-23T11:02:43.416315+08:00"
+      "lastRunAt": "2026-12-24T11:01:37.974843+08:00"
     }
   }
 }
