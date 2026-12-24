@@ -1,133 +1,139 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T14:30:26+08:00",
-  "date": "2026-12-23",
+  "updatedAt": "2026-12-24T14:31:09+08:00",
+  "date": "2026-12-24",
   "period": "daily",
   "source": "https://github.com/trending?since=daily",
   "repositories": [
     {
       "rank": 1,
-      "fullName": "NVIDIA/NOCA",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "fullName": "mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "starsToday": 2518,
-      "totalStars": 9466,
-      "forks": 812,
-      "url": "https://github.com/NVIDIA/NOCA"
+      "starsToday": 14,
+      "totalStars": 29753,
+      "forks": 6812,
+      "url": "https://github.com/mlflow/mlflow"
     },
     {
       "rank": 2,
-      "fullName": "google/GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "fullName": "pydantic/pydantic",
+      "description": "Data validation using Python type hints",
       "language": "Python",
       "languageColor": "#3572A5",
-      "starsToday": 2312,
-      "totalStars": 8470,
-      "forks": 766,
-      "url": "https://github.com/google/GNM"
+      "starsToday": 34,
+      "totalStars": 30292,
+      "forks": 3411,
+      "url": "https://github.com/pydantic/pydantic"
     },
     {
       "rank": 3,
-      "fullName": "deepseek-ai/3FS",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "language": "C++",
-      "languageColor": "#F34B7D",
-      "starsToday": 568,
-      "totalStars": 12274,
-      "forks": 1296,
-      "url": "https://github.com/deepseek-ai/3FS"
+      "fullName": "apache/kafka",
+      "description": "Apache Kafka - A distributed event streaming platform",
+      "language": "Java",
+      "languageColor": "#B07219",
+      "starsToday": 17,
+      "totalStars": 34496,
+      "forks": 15793,
+      "url": "https://github.com/apache/kafka"
     },
     {
       "rank": 4,
-      "fullName": "google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 117,
-      "totalStars": 26847,
-      "forks": 2234,
-      "url": "https://github.com/google/skills"
+      "fullName": "solidjs/solid",
+      "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "starsToday": 1,
+      "totalStars": 37238,
+      "forks": 1265,
+      "url": "https://github.com/solidjs/solid"
     },
     {
       "rank": 5,
-      "fullName": "sickn33/agentic-awesome-skills",
-      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 828,
-      "totalStars": 54340,
-      "forks": 7786,
-      "url": "https://github.com/sickn33/agentic-awesome-skills"
+      "fullName": "sveltejs/svelte",
+      "description": "web development for the rest of us",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "starsToday": 24,
+      "totalStars": 90279,
+      "forks": 5442,
+      "url": "https://github.com/sveltejs/svelte"
     },
     {
       "rank": 6,
-      "fullName": "HKUDS/Vibe-Trading",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 838,
-      "totalStars": 42642,
-      "forks": 6763,
-      "url": "https://github.com/HKUDS/Vibe-Trading"
+      "fullName": "golang/go",
+      "description": "The Go programming language",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "starsToday": 45,
+      "totalStars": 138445,
+      "forks": 19595,
+      "url": "https://github.com/golang/go"
     },
     {
       "rank": 7,
-      "fullName": "NVIDIA/garak",
-      "description": "the LLM vulnerability scanner",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 1025,
-      "totalStars": 12641,
-      "forks": 1883,
-      "url": "https://github.com/NVIDIA/garak"
+      "fullName": "dmlc/xgboost",
+      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "language": "C++",
+      "languageColor": "#F34B7D",
+      "starsToday": 5,
+      "totalStars": 29205,
+      "forks": 9049,
+      "url": "https://github.com/dmlc/xgboost"
     },
     {
       "rank": 8,
-      "fullName": "google-research/harness2",
-      "description": "",
+      "fullName": "vllm-project/vllm",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "language": "Python",
       "languageColor": "#3572A5",
-      "starsToday": 510,
-      "totalStars": 32627,
-      "forks": 3219,
-      "url": "https://github.com/google-research/harness2"
+      "starsToday": 55,
+      "totalStars": 99464,
+      "forks": 26733,
+      "url": "https://github.com/vllm-project/vllm"
     },
     {
       "rank": 9,
-      "fullName": "alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "starsToday": 63,
-      "totalStars": 60112,
-      "forks": 4658,
-      "url": "https://github.com/alibaba/open-code-review"
+      "fullName": "n8n-io/n8n",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "starsToday": 139,
+      "totalStars": 215246,
+      "forks": 61973,
+      "url": "https://github.com/n8n-io/n8n"
     },
     {
       "rank": 10,
-      "fullName": "openhackai/OpenHack",
-      "description": "The #1 Open Source Pentest Harness",
-      "language": "TypeScript",
-      "languageColor": "#3178C6",
-      "starsToday": 1089,
-      "totalStars": 5200,
-      "forks": 802,
-      "url": "https://github.com/openhackai/OpenHack"
+      "fullName": "electron/electron",
+      "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "language": "C++",
+      "languageColor": "#F34B7D",
+      "starsToday": 17,
+      "totalStars": 124569,
+      "forks": 18011,
+      "url": "https://github.com/electron/electron"
     }
   ],
   "languages": [
     {
       "name": "Python",
-      "count": 7,
-      "share": 70,
+      "count": 3,
+      "share": 30,
       "color": "#3572A5"
     },
     {
       "name": "C++",
-      "count": 1,
-      "share": 10,
+      "count": 2,
+      "share": 20,
       "color": "#F34B7D"
+    },
+    {
+      "name": "TypeScript",
+      "count": 2,
+      "share": 20,
+      "color": "#3178C6"
     },
     {
       "name": "Go",
@@ -136,40 +142,44 @@
       "color": "#00ADD8"
     },
     {
-      "name": "TypeScript",
+      "name": "Java",
       "count": 1,
       "share": 10,
-      "color": "#3178C6"
+      "color": "#B07219"
+    },
+    {
+      "name": "JavaScript",
+      "count": 1,
+      "share": 10,
+      "color": "#F1E05A"
     }
   ],
   "themes": [
     {
-      "name": "Agent systems",
+      "name": "Data & systems",
       "count": 5,
       "repositories": [
-        "NVIDIA/NOCA",
-        "google/skills",
-        "sickn33/agentic-awesome-skills",
-        "HKUDS/Vibe-Trading"
+        "mlflow/mlflow",
+        "pydantic/pydantic",
+        "apache/kafka",
+        "dmlc/xgboost"
       ]
     },
     {
       "name": "AI infrastructure",
-      "count": 4,
+      "count": 3,
       "repositories": [
-        "deepseek-ai/3FS",
-        "sickn33/agentic-awesome-skills",
-        "NVIDIA/garak",
-        "alibaba/open-code-review"
+        "mlflow/mlflow",
+        "vllm-project/vllm",
+        "n8n-io/n8n"
       ]
     },
     {
       "name": "Developer tools",
-      "count": 3,
+      "count": 2,
       "repositories": [
-        "NVIDIA/NOCA",
-        "sickn33/agentic-awesome-skills",
-        "alibaba/open-code-review"
+        "mlflow/mlflow",
+        "n8n-io/n8n"
       ]
     }
   ]
