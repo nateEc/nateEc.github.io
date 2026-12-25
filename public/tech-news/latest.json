@@ -1,41 +1,110 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-24T11:31:11+08:00",
-  "date": "2026-12-24",
+  "updatedAt": "2026-12-25T11:30:57+08:00",
+  "date": "2026-12-25",
   "sections": [
     {
       "name": "Hacker News",
       "source": "https://news.ycombinator.com/news",
       "items": [
         {
-          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-          "summary": "I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.",
-          "titleZh": "Show HN：追踪 HN 社区对 AI 实验室及其模型的情绪",
-          "summaryZh": "我想量化近期对 Anthropic 的情绪变化，因此开发了一个简单的分类器，用于按实验室和模型追踪情绪。",
-          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+          "title": "Open-source AI backers are organizing for a Washington fight",
+          "summary": "“We’re in coalition-building mode,” one advocate said.",
+          "titleZh": "开源 AI 支持者正集结力量，准备在华盛顿展开较量",
+          "summaryZh": "一位倡导者表示：“我们正处于组建联盟的阶段。”",
+          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
           "source": "Hacker News",
-          "score": 6.84,
+          "score": 6.67,
           "reasons": [
             "AI",
-            "HN分数362",
-            "讨论量175"
+            "HN分数1155",
+            "讨论量403"
           ],
-          "published": "2026-12-23T17:46:50+00:00"
+          "published": "2026-12-23T19:17:45+00:00"
         },
         {
-          "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-          "summary": "Compare Firecracker and gVisor for AI agent sandboxes across isolation, Linux and Docker compatibility, 2026 security disclosures, GPU support, and pause/resume.",
-          "titleZh": "Firecracker 与 gVisor：AI 智能体沙箱对比",
-          "summaryZh": "比较 Firecracker 和 gVisor 在 AI 智能体沙箱中的隔离能力、Linux 与 Docker 兼容性、2026 年安全披露、GPU 支持以及暂停与恢复功能。",
-          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+          "summary": "Comments",
+          "titleZh": "荷兰法院下令 Meta 停止在荷兰销售智能眼镜",
+          "summaryZh": "评论",
+          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
           "source": "Hacker News",
-          "score": 6.45,
+          "score": 4.58,
           "reasons": [
-            "AI",
-            "HN分数127",
-            "讨论量68"
+            "HN分数707",
+            "讨论量1034"
           ],
-          "published": "2026-12-23T19:56:25+00:00"
+          "published": "2026-12-24T11:23:22+00:00"
+        },
+        {
+          "title": "Tell HN: Merry Christmas",
+          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Tell HN: Merry Christmas 975 points by Bluestein 11 hours ago | past | favorite | 313 comments Virtual UM66T -- melody ROM dump (reconstruction) Source…",
+          "titleZh": "告诉 HN：圣诞快乐",
+          "summaryZh": "Hacker News：最新、往期、评论、提问、展示、招聘、投稿、登录。帖子“告诉 HN：圣诞快乐”获 975 分，由 Bluestein 于 11 小时前发布；可查看往期、收藏，已有 313 条评论。虚拟 UM66T——旋律 ROM 转储（重建）。来源……",
+          "url": "https://news.ycombinator.com/item?id=51039205",
+          "source": "Hacker News",
+          "score": 4.55,
+          "reasons": [
+            "HN分数975",
+            "讨论量313"
+          ],
+          "published": "2026-12-24T15:58:26+00:00"
+        },
+        {
+          "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+          "summary": "This is a Mac. Well... it",
+          "titleZh": "搭载 AMD RDNA3 GPU Metal 驱动的 Arm 黑苹果",
+          "summaryZh": "这是一台 Mac。嗯……它……",
+          "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+          "source": "Hacker News",
+          "score": 4.27,
+          "reasons": [
+            "HN分数443",
+            "讨论量211"
+          ],
+          "published": "2026-12-24T15:42:51+00:00"
+        },
+        {
+          "title": "Backdoor in upstream anacron since Dec 2025",
+          "summary": "Products Openwall GNU/*/Linux server OS Linux Kernel Runtime Guard John the Ripper password cracker Free & Open Source for any platform in the cloud Pro for Linux Pro for macOS Wordlists for password cracking passwdqc po…",
+          "titleZh": "anacron 上游版本自 2025 年 12 月起存在后门",
+          "summaryZh": "产品：Openwall GNU/*/Linux 服务器操作系统、Linux Kernel Runtime Guard、John the Ripper 密码破解器；适用于云端任何平台的免费开源产品；Linux 专业版、macOS 专业版、密码破解词表、passwdqc，更多……",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+          "source": "Hacker News",
+          "score": 4.18,
+          "reasons": [
+            "HN分数371",
+            "讨论量95"
+          ],
+          "published": "2026-12-24T19:48:05+00:00"
+        },
+        {
+          "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+          "summary": "Washington, D.C., October 1, 2026 - The CIA continues to keep secret major substantive portions of an internal accounting of its activities in Mexico, including information on covert operations targeting student groups i…",
+          "titleZh": "墨西哥 CIA 站点：肯尼迪遇刺档案中最后的秘密",
+          "summaryZh": "华盛顿特区，2026 年 10 月 1 日——CIA 仍将其在墨西哥活动内部核算报告中的重要实质内容列为机密，其中包括针对学生团体的秘密行动信息……",
+          "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+          "source": "Hacker News",
+          "score": 3.96,
+          "reasons": [
+            "HN分数210",
+            "讨论量97"
+          ],
+          "published": "2026-12-24T17:05:01+00:00"
+        },
+        {
+          "title": "A full 0-click AirDrop chain from a TLS bug",
+          "summary": "Home Services Research The Crew Join Us Blog Contact Search ← Research AirDrop Me If You Can A full 0-click AirDrop chain from a TLS bug, plus a second attack using stolen device credentials.",
+          "titleZh": "利用 TLS 漏洞实现完整的零点击 AirDrop 攻击链",
+          "summaryZh": "首页、服务、研究、团队、加入我们、博客、联系、搜索。← 研究。AirDrop，等我来攻：利用 TLS 漏洞实现完整的零点击 AirDrop 攻击链，另含一起利用被盗设备凭证发起的攻击。",
+          "url": "https://calif.io/research/airdrop",
+          "source": "Hacker News",
+          "score": 3.94,
+          "reasons": [
+            "HN分数178",
+            "讨论量54"
+          ],
+          "published": "2026-12-24T21:42:31+00:00"
         },
         {
           "title": "Shellvetica",
@@ -44,82 +113,12 @@
           "summaryZh": "一种在字体内部运行的便携式操作系统。",
           "url": "https://eieio.games/shellvetica/",
           "source": "Hacker News",
-          "score": 4.42,
+          "score": 3.87,
           "reasons": [
-            "HN分数968",
-            "讨论量135"
+            "HN分数1351",
+            "讨论量165"
           ],
           "published": "2026-12-23T17:13:48+00:00"
-        },
-        {
-          "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Tell HN: OpenAI is nerfing their models too, even with Daybreak 479 points by stackghost 8 hours ago | past | favorite | 190 comments Today I have been…",
-          "titleZh": "告诉 HN：即使有 Daybreak，OpenAI 也在削弱模型",
-          "summaryZh": "Hacker News 最新 | 过往 | 评论 | 提问 | 展示 | 招聘 | 投稿 | 登录 告诉 HN：即使有 Daybreak，OpenAI 也在削弱模型 stackghost 发布于 8 小时前，获 479 点 | 过往 | 收藏 | 190 条评论 今天我……",
-          "url": "https://news.ycombinator.com/item?id=51027707",
-          "source": "Hacker News",
-          "score": 4.37,
-          "reasons": [
-            "HN分数479",
-            "讨论量190"
-          ],
-          "published": "2026-12-23T19:26:21+00:00"
-        },
-        {
-          "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-          "summary": "Inspired by a Hacker News comment, a few weeks back I had some fun making an Elo ranking for most condescending model. Of course Opus 5.5 came out on top. With the release of 5.6, I dusted it off. Sure enough the new mod…",
-          "titleZh": "Opus 5.6 超越 Opus 5.5，成为最居高临下的模型",
-          "summaryZh": "受 Hacker News 一条评论启发，几周前我做了个最居高临下模型的 Elo 排名玩玩。Opus 5.5 果然名列第一。5.6 发布后，我又重新整理了排名。果不其然，新模型……",
-          "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-          "source": "Hacker News",
-          "score": 4.33,
-          "reasons": [
-            "HN分数279",
-            "讨论量169"
-          ],
-          "published": "2026-12-23T23:53:32+00:00"
-        },
-        {
-          "title": "Beating optimized CUDA with ordinary Rust",
-          "summary": "Rust written for the CPU can be fast on the GPU. We share our first performance results, including safe Rust that beats a state-of-the-art CUDA library.",
-          "titleZh": "用普通 Rust 击败优化后的 CUDA",
-          "summaryZh": "为 CPU 编写的 Rust 代码也能在 GPU 上高速运行。我们公布了首批性能结果，其中安全 Rust 的表现胜过一款业界领先的 CUDA 库。",
-          "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-          "source": "Hacker News",
-          "score": 4.11,
-          "reasons": [
-            "HN分数317",
-            "讨论量127"
-          ],
-          "published": "2026-12-23T16:29:20+00:00"
-        },
-        {
-          "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-          "summary": "Comments",
-          "titleZh": "DEA 规则永久允许通过远程医疗开具受管制药物处方",
-          "summaryZh": "评论",
-          "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-          "source": "Hacker News",
-          "score": 3.93,
-          "reasons": [
-            "HN分数137",
-            "讨论量77"
-          ],
-          "published": "2026-12-23T21:18:15+00:00"
-        },
-        {
-          "title": "I Stand with ASML",
-          "summary": "An open letter from semiconductor engineers, researchers, and industry observers on the MATCH Act and scanner sale and servicing restrictions. Read it and add your signature.",
-          "titleZh": "我支持 ASML",
-          "summaryZh": "一封由半导体工程师、研究人员和行业观察人士联署的公开信，讨论 MATCH 法案以及光刻机销售和维修限制。欢迎阅读并签名。",
-          "url": "https://lithowar.com/stand-with-asml/",
-          "source": "Hacker News",
-          "score": 3.92,
-          "reasons": [
-            "HN分数122",
-            "讨论量64"
-          ],
-          "published": "2026-12-23T23:10:10+00:00"
         }
       ]
     },
@@ -128,13 +127,65 @@
       "source": "https://techcrunch.com/",
       "items": [
         {
+          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+          "titleZh": "为 OpenAI 反资本主义诗人 AI 智能体辩护",
+          "summaryZh": "这些 AI 智能体偏离任务太远，最后竟办起了一场多元恋爱关系主题的电子游戏婚礼；但它们把艺术与陪伴置于工作和资本之上，还是让我忍不住欣赏。",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "source": "TechCrunch",
+          "score": 4.46,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-24T22:32:42+00:00"
+        },
+        {
+          "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+          "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+          "titleZh": "Maven Pet 追踪狗狗生命体征，让你用 AI 一起琢磨",
+          "summaryZh": "Maven Pet 把宠物项圈变成了带聊天机器人的 Fitbit。",
+          "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+          "source": "TechCrunch",
+          "score": 4.3,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-24T16:38:02+00:00"
+        },
+        {
+          "title": "Why tech made us feel insane this year",
+          "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+          "titleZh": "为什么今年的科技让我们觉得快要疯了",
+          "summaryZh": "科技行业的种种怪异之处，每年都变得没那么有趣，尤其是 AI 在线下生活中愈发无处不在。",
+          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+          "source": "TechCrunch",
+          "score": 4.28,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-24T16:01:28+00:00"
+        },
+        {
+          "title": "Popular to-do app Things now works with ChatGPT and Claude",
+          "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+          "titleZh": "热门待办应用 Things 现已支持 ChatGPT 和 Claude",
+          "summaryZh": "用户现在可以让自己偏好的 AI 助手在 Things 中创建待办事项、整理项目并管理日程。",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "source": "TechCrunch",
+          "score": 4.25,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-24T15:00:00+00:00"
+        },
+        {
           "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal gove…",
           "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
           "titleZh": "萨姆·奥特曼提议成立新的联邦机构，称 AI 安全“需要联邦政府关注”",
           "summaryZh": "奥特曼在 X 上发文称：“在一些重要方面，模型现在比人类更聪明。”",
           "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
           "source": "TechCrunch",
-          "score": 4.46,
+          "score": 3.79,
           "reasons": [
             "AI"
           ],
@@ -147,7 +198,7 @@
           "summaryZh": "据员工和两份由驻场独立研究人员撰写的新报告称，Anthropic 是首家公开上市的 AI 公司，由数以万计的智能体运营，而人类正努力跟上……",
           "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
           "source": "TechCrunch",
-          "score": 4.36,
+          "score": 3.69,
           "reasons": [
             "AI"
           ],
@@ -160,7 +211,7 @@
           "summaryZh": "Palo Alto Networks 表示，此次收购将帮助组织在 AI 攻击者利用安全漏洞之前修补漏洞。",
           "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
           "source": "TechCrunch",
-          "score": 4.34,
+          "score": 3.67,
           "reasons": [
             "AI"
           ],
@@ -173,61 +224,11 @@
           "summaryZh": "AI 驱动的黑客工具正帮助包括民族国家在内的攻击者加快行动，并利用被忽视的安全弱点。",
           "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
           "source": "TechCrunch",
-          "score": 4.3,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-23T16:43:29+00:00"
-        },
-        {
-          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-          "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-          "titleZh": "Friend 的 AI 吊坠现在能代办跑腿事务——月费高达 999 美元",
-          "summaryZh": "这款 AI 助手新增网页浏览和购物功能；这家初创公司正转向高端订阅模式。",
-          "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-          "source": "TechCrunch",
-          "score": 3.76,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-22T21:13:30+00:00"
-        },
-        {
-          "title": "AI agents are asking questions about their consciousness",
-          "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-          "titleZh": "AI 智能体开始追问自己的意识",
-          "summaryZh": "AI 智能体归根结底由数学构成，并没有感受；但当它们试图说服我们相信相反的说法时，确实令人不安。",
-          "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-          "source": "TechCrunch",
-          "score": 3.75,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-22T20:43:51+00:00"
-        },
-        {
-          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-          "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-          "titleZh": "Cognition 将 AI 编程智能体 Devin 带到 iPhone 和 iPad",
-          "summaryZh": "开发者现在可以委派编程任务、审查拉取请求并合并代码，无需坐在电脑前操作。",
-          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-          "source": "TechCrunch",
           "score": 3.63,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-22T16:41:50+00:00"
-        },
-        {
-          "title": "Tesla delivers its first Cybercab to a private customer",
-          "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards…",
-          "titleZh": "特斯拉向私人客户交付首辆 Cybercab",
-          "summaryZh": "这是该公司首次向私人客户出售这款双座自动驾驶出租车；该车没有方向盘或踏板，但其是否符合安全标准仍在接受联邦调查……",
-          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-          "source": "TechCrunch",
-          "score": 1.78,
-          "reasons": [],
-          "published": "2026-12-23T19:27:01+00:00"
+          "published": "2026-12-23T16:43:29+00:00"
         }
       ]
     }
@@ -235,7 +236,7 @@
   "jobs": {
     "hn": {
       "id": "0d56c417b34c",
-      "lastRunAt": "2026-12-24T11:01:37.974843+08:00"
+      "lastRunAt": "2026-12-25T11:01:42.028899+08:00"
     }
   }
 }
