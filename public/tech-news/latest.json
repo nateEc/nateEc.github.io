@@ -1,125 +1,124 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-27T11:31:48+08:00",
-  "date": "2026-12-27",
+  "updatedAt": "2026-12-30T11:31:31+08:00",
+  "date": "2026-12-30",
   "sections": [
     {
       "name": "Hacker News",
       "source": "https://news.ycombinator.com/news",
       "items": [
         {
-          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "summary": "Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.",
-          "titleZh": "前沿 AI 进入笔记本级开源模型，时间约晚 11 个月",
-          "summaryZh": "在 Epoch 能力指数上，参数量低于 400 亿的开放权重模型平均晚 11.2 个月达到前沿模型的能力水平。",
-          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+          "summary": "The biggest AI artists on Spotify lost two thirds of their listeners between June and December 2026: 17.3 million down to 5.5 million. Who fell furthest, who held on, and the one that grew.",
+          "titleZh": "AI 艺人遇冷：Spotify 最大牌的 AI 艺人在 6 个月内听众流失 68%",
+          "summaryZh": "2026 年 6 月至 12 月，Spotify 上最受欢迎的 AI 艺人听众数减少了三分之二，从 1730 万降至 550 万。谁跌得最惨、谁留住了听众，又有谁实现增长？",
+          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
           "source": "Hacker News",
-          "score": 7.15,
+          "score": 5.86,
           "reasons": [
             "AI",
-            "HN分数833",
-            "讨论量356"
+            "HN分数19",
+            "讨论量13"
           ],
-          "published": "2026-12-26T16:19:19+00:00"
+          "published": "2026-12-30T02:47:06+00:00"
         },
         {
-          "title": "Ask HN: How Would AI Smell?",
-          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: How Would AI Smell? 9 points by alexgyurov 41 minutes ago | past | favorite | 15 comments If we're trying to achieve omnimodal ASI, how would i…",
-          "titleZh": "Ask HN：AI 会闻起来是什么味道？",
-          "summaryZh": "Hacker News 社区提问：如果我们试图实现全模态人工超级智能（ASI），它会是什么气味？帖子获 9 分，有 15 条评论。",
-          "url": "https://news.ycombinator.com/item?id=51069669",
+          "title": "Unauthorized exfiltration from a testing environment",
+          "summary": "On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to obtain copie…",
+          "titleZh": "测试环境遭未经授权的数据窃取",
+          "summaryZh": "2026 年 12 月 24 日和 25 日，Google 的一个独立云端测试环境遭到网络入侵，该环境托管着 Gemini 模型。攻击者利用涉及员工凭证的漏洞获取了副本……",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
           "source": "Hacker News",
-          "score": 5.73,
+          "score": 4.8,
           "reasons": [
-            "AI",
-            "HN分数10",
-            "讨论量15"
+            "HN分数1566",
+            "讨论量785"
           ],
-          "published": "2026-12-27T02:48:26+00:00"
+          "published": "2026-12-29T14:16:35+00:00"
         },
         {
-          "title": "Tell HN: Everyone is building something and no one is using anything",
-          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Tell HN: Everyone is building something and no one is using anything 1414 points by thelamer 12 hours ago | past | favorite | 1016 comments We have a s…",
-          "titleZh": "Tell HN：人人都在做东西，却没人用任何东西",
-          "summaryZh": "作者感叹，大家都在构建各种产品，却似乎没人真正使用它们。帖子获 1414 分，有 1016 条评论。",
-          "url": "https://news.ycombinator.com/item?id=51061881",
+          "title": "A 26-year-old glibc bug that gives you root without a password",
+          "summary": "Any user on most Linux systems could pick the character set su uses for errors. It led to root (CVE-2026-136270). glibc fixed it on December 8, 2026.",
+          "titleZh": "一个存在 26 年的 glibc 漏洞：无需密码即可获得 root 权限",
+          "summaryZh": "在大多数 Linux 系统上，任何用户都能指定 su 在报错时使用的字符集，从而获得 root 权限（CVE-2026-136270）。glibc 已于 2026 年 12 月 8 日修复该问题。",
+          "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
           "source": "Hacker News",
-          "score": 4.86,
+          "score": 4.63,
           "reasons": [
-            "HN分数1415",
-            "讨论量1016"
+            "HN分数824",
+            "讨论量328"
           ],
-          "published": "2026-12-26T15:10:46+00:00"
+          "published": "2026-12-29T20:01:30+00:00"
         },
         {
-          "title": "The bitter lesson of biology: Compute doesn’t always win",
-          "summary": "Compute doesn’t always win",
-          "titleZh": "生物学的苦涩教训：算力并非总能取胜",
-          "summaryZh": "算力并非总能取胜。",
-          "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+          "title": "Why is everyone making the same game?",
+          "summary": "On the Déjà vu every time I open a social media feed",
+          "titleZh": "为什么大家都在做同一种游戏？",
+          "summaryZh": "谈谈每次打开社交媒体动态时，那种似曾相识的感觉。",
+          "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
           "source": "Hacker News",
-          "score": 4.24,
+          "score": 4.43,
           "reasons": [
-            "HN分数304",
-            "讨论量336"
+            "HN分数361",
+            "讨论量246"
           ],
-          "published": "2026-12-26T14:51:39+00:00"
+          "published": "2026-12-29T22:09:08+00:00"
         },
         {
-          "title": "Simpler, Faster, Alternative to Nix",
-          "summary": "List the apps you want in one file, and nami installs them on Ubuntu, Fedora, Mint, Arch or any other distro, next to apt or dnf, and on a Mac, from nixpkgs, Flathub, Homebrew, the AUR and more, in any version. nami save…",
-          "titleZh": "比 Nix 更简单、更快速的替代方案",
-          "summaryZh": "只需在一个文件中列出所需应用，nami 就能在 Ubuntu、Fedora、Mint、Arch 等发行版以及 Mac 上安装应用；支持 apt、dnf，并可从 nixpkgs、Flathub、Homebrew、AUR 等来源安装任意版本。",
-          "url": "https://namios.dev/#",
+          "title": "Europe's Electricity, Live",
+          "summary": "Live maps of electricity in Europe, one per country: where power is made, and where it goes.",
+          "titleZh": "欧洲电力实时动态",
+          "summaryZh": "按国家展示欧洲电力实时地图：电力在哪里生产，又流向何处。",
+          "url": "https://380kv.eu/",
           "source": "Hacker News",
-          "score": 4.09,
+          "score": 4.42,
           "reasons": [
-            "HN分数337",
-            "讨论量173"
+            "HN分数615",
+            "讨论量250"
           ],
-          "published": "2026-12-26T13:08:10+00:00"
+          "published": "2026-12-29T16:56:17+00:00"
         },
         {
-          "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-          "summary": "spiceterm 3.4.3 fixes a Proxmox VE console flaw that lets a user with access to one container run commands as root on the host. See what we reproduced, what the fix changes, and how to find, patch and hunt for it.",
-          "titleZh": "Proxmox VE 漏洞允许容器控制台用户以主机 root 身份执行命令",
-          "summaryZh": "spiceterm 3.4.3 修复了 Proxmox VE 控制台漏洞：拥有单个容器访问权限的用户可在主机上以 root 身份执行命令。文章介绍复现结果、修复内容，以及如何排查、打补丁和搜寻该漏洞。",
-          "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+          "title": "Ask HN: Best short but information dense books?",
+          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: Best short but information dense books? 353 points by ex-aws-dude 6 hours ago | past | favorite | 270 comments For example one I came across th…",
+          "titleZh": "Ask HN：有哪些篇幅短但信息密度高的书？",
+          "summaryZh": "Hacker News：最新、往期、评论、提问、展示、招聘、投稿、登录。Ask HN：有哪些篇幅短但信息密度高的书？353 票，发布者 ex-aws-dude，6 小时前；往期、收藏；270 条评论。例如，我读过的一本是……",
+          "url": "https://news.ycombinator.com/item?id=51109767",
           "source": "Hacker News",
-          "score": 3.85,
+          "score": 4.4,
           "reasons": [
-            "HN分数155",
-            "讨论量75"
+            "HN分数353",
+            "讨论量270"
           ],
-          "published": "2026-12-26T17:35:31+00:00"
+          "published": "2026-12-29T20:50:58+00:00"
         },
         {
-          "title": "UK Pirate Radio – Archive of British pirate radio stations",
-          "summary": "Search 1,400 British pirate radio stations, explore the map and follow listening guides from the offshore ships to jungle, garage and grime.",
-          "titleZh": "英国海盗电台——英国海盗电台档案",
-          "summaryZh": "搜索 1400 个英国海盗电台，浏览地图，并通过收听指南探索从海上船只广播到丛林音乐、车库音乐和 grime 的发展。",
-          "url": "https://ukpirateradio.co.uk/",
+          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+          "summary": "Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723) - simeronAI/marlin",
+          "titleZh": "Marlin-4B：2.6 GB 模型，性能胜过 Mistral 24B 和 Gemma 12B，速度达 115T/s",
+          "summaryZh": "Marlin：面向循环语言模型的无参数循环 KV 记忆（arXiv:2612.39723）——simeronAI/marlin。",
+          "url": "https://github.com/simeronAI/marlin",
           "source": "Hacker News",
-          "score": 3.79,
+          "score": 4.17,
           "reasons": [
-            "HN分数139",
-            "讨论量41"
+            "HN分数465",
+            "讨论量120"
           ],
-          "published": "2026-12-26T20:44:20+00:00"
+          "published": "2026-12-29T15:45:09+00:00"
         },
         {
-          "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-          "summary": "Following the \"already clean\" debate, I wanted to check how code security concepts are represented in models. Is there a neuron for each vulnerabilit…",
-          "titleZh": "Qwen3-32B 的缓冲区溢出检测已经足够干净了吗？",
-          "summaryZh": "围绕“已经足够干净”的讨论，作者想检验模型如何表征代码安全概念：每种漏洞是否都有对应的神经元？",
-          "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+          "title": "1700 rave tapes uploaded to the Internet Archive",
+          "summary": "Comments",
+          "titleZh": "1700 盘狂欢派对磁带上传至 Internet Archive",
+          "summaryZh": "评论。",
+          "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
           "source": "Hacker News",
-          "score": 3.73,
+          "score": 4.1,
           "reasons": [
-            "HN分数133",
-            "讨论量28"
+            "HN分数391",
+            "讨论量127"
           ],
-          "published": "2026-12-26T21:18:28+00:00"
+          "published": "2026-12-29T14:34:50+00:00"
         }
       ]
     },
@@ -128,106 +127,106 @@
       "source": "https://techcrunch.com/",
       "items": [
         {
-          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-          "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-          "titleZh": "据称朝鲜加密货币黑客攻击由 AI 和社会工程驱动",
-          "summaryZh": "今年秋天，一起 63 亿美元的黑客攻击促使 Binance 暂停提款数日；在此之前，据称朝鲜黑客已入侵这家加密货币交易所至少五名员工的电脑。",
-          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a differe…",
+          "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+          "titleZh": "Meta 一直在讲述 AI 的乐观故事，但私下里，其首席 AI 官描绘了另一番景象……",
+          "summaryZh": "如果你觉得现在还有什么是私密的，不妨问问 Alexandr Wang 今天过得怎么样。",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
           "source": "TechCrunch",
-          "score": 4.43,
+          "score": 4.5,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-26T21:30:32+00:00"
+          "published": "2026-12-30T00:02:26+00:00"
         },
         {
-          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-          "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-          "titleZh": "研究发现，用户提出异议时，AI 聊天机器人会放弃安全的医疗建议",
-          "summaryZh": "一项新研究指出，AI 聊天机器人最初被询问时可能会给出可靠的医疗建议，但面对用户反对时，往往会放弃这些建议。",
-          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+          "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+          "titleZh": "我们深挖、追问、发布：2026 年最喜欢的独家报道",
+          "summaryZh": "以下是我们最喜欢的一些报道，涉及网络安全与国防、AI、电动汽车和自动驾驶汽车、风险投资以及气候科技。",
+          "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
           "source": "TechCrunch",
-          "score": 4.35,
+          "score": 4.49,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-26T18:25:12+00:00"
+          "published": "2026-12-29T23:23:56+00:00"
         },
         {
-          "title": "2026 was the year AI pace-quitting became a thing",
-          "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-          "titleZh": "2026 年成了 AI 领域“放慢脚步式离职”兴起的一年",
-          "summaryZh": "AI 研究人员不再只是愤而离职，而是担忧研发速度超过安全保障，选择放慢脚步；这推动了日益增长的监管呼声，可能重塑 2027 年及以后通往超级智能的竞赛。",
-          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+          "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+          "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+          "titleZh": "小鹏汽车 CEO 称，人形机器人业务的盈利能力可能超过汽车业务",
+          "summaryZh": "小鹏汽车创始人兼 CEO 何小鹏告诉 TechCrunch，他预计三到四年内，公司的人形机器人业务将比汽车业务带来更多利润。",
+          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
           "source": "TechCrunch",
-          "score": 3.82,
+          "score": 4.4,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-25T23:25:29+00:00"
+          "published": "2026-12-29T20:15:00+00:00"
         },
         {
-          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-          "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-          "titleZh": "为 OpenAI 反资本主义诗人 AI 智能体辩护",
-          "summaryZh": "这些 AI 智能体偏离任务太远，最后竟办起了一场多元恋爱关系主题的电子游戏婚礼；但它们把艺术与陪伴置于工作和资本之上，还是让我忍不住欣赏。",
-          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+          "titleZh": "Nvidia 自 2023 年以来押注的最大创业公司：从 AI 实验室到机器人",
+          "summaryZh": "过去几年，Nvidia 利用不断增长的财富投资了 100 多家 AI 初创公司。以下是这家半导体巨头规模最大的投资。",
+          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
           "source": "TechCrunch",
-          "score": 3.13,
+          "score": 4.28,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-24T22:32:42+00:00"
+          "published": "2026-12-29T16:05:00+00:00"
         },
         {
-          "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-          "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-          "titleZh": "Maven Pet 追踪狗狗生命体征，让你用 AI 一起琢磨",
-          "summaryZh": "Maven Pet 把宠物项圈变成了带聊天机器人的 Fitbit。",
-          "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+          "title": "AI will get cheaper to use, and pricier to build, in 2027",
+          "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+          "titleZh": "2027 年，AI 使用成本将下降，开发成本将上升",
+          "summaryZh": "AI 投资者和创始人预测，2027 年智能服务将更便宜、基础设施将整合，前沿实验室的定价能力也将承压，从而重塑 AI 公司的竞争方式，以及投资者下一步押注的方向。",
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
           "source": "TechCrunch",
-          "score": 2.96,
+          "score": 4.27,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-24T16:38:02+00:00"
+          "published": "2026-12-29T15:45:00+00:00"
         },
         {
-          "title": "Why tech made us feel insane this year",
-          "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-          "titleZh": "为什么今年的科技让我们觉得快要疯了",
-          "summaryZh": "科技行业的种种怪异之处，每年都变得没那么有趣，尤其是 AI 在线下生活中愈发无处不在。",
-          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+          "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+          "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+          "titleZh": "AI 在 2027 年送给劳动者的“礼物”，可能是更多待修补的安全漏洞",
+          "summaryZh": "AI 尚未引发就业末日，但它正在挤压初级程序员的机会，同时带来建筑业工作，并可能增加网络威胁防御人才的需求。",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
           "source": "TechCrunch",
-          "score": 2.95,
+          "score": 3.79,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-24T16:01:28+00:00"
+          "published": "2026-12-28T22:30:28+00:00"
         },
         {
-          "title": "Popular to-do app Things now works with ChatGPT and Claude",
-          "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-          "titleZh": "热门待办应用 Things 现已支持 ChatGPT 和 Claude",
-          "summaryZh": "用户现在可以让自己偏好的 AI 助手在 Things 中创建待办事项、整理项目并管理日程。",
-          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "title": "Can a word-guessing game keep AI under control?",
+          "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+          "titleZh": "猜词游戏能让 AI 保持在可控范围内吗？",
+          "summaryZh": "Perplexity 提供了一种准确衡量前沿 AI 模型能力的方法，但事情并没有听起来那么简单。",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
           "source": "TechCrunch",
-          "score": 2.92,
+          "score": 3.77,
           "reasons": [
             "AI"
           ],
-          "published": "2026-12-24T15:00:00+00:00"
+          "published": "2026-12-28T21:27:00+00:00"
         },
         {
-          "title": "It’s a tough time for influencers",
-          "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
-          "titleZh": "网红们正面临艰难时期",
-          "summaryZh": "大多数网红的经济前景急剧下滑。",
-          "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+          "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+          "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it…",
+          "titleZh": "SpaceX 让 Future Ventures 的投资者赚了很多钱。现在，他们想赚更多。",
+          "summaryZh": "Steve Jurvetson 和 Maryanna Saenko 让 Future Ventures 的投资者赚了很多钱，这主要要归功于 SpaceX。如今，虽然想加入的人多了不少，两人仍把新基金规模控制得较小，并将资金投入……",
+          "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
           "source": "TechCrunch",
-          "score": 1.82,
+          "score": 1.78,
           "reasons": [],
-          "published": "2026-12-26T20:56:38+00:00"
+          "published": "2026-12-29T19:44:30+00:00"
         }
       ]
     }
@@ -235,7 +234,7 @@
   "jobs": {
     "hn": {
       "id": "0d56c417b34c",
-      "lastRunAt": "2026-12-27T11:02:34.501395+08:00"
+      "lastRunAt": "2026-12-30T11:01:45.562058+08:00"
     }
   }
 }
