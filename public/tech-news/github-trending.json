@@ -1,119 +1,119 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T14:30:34+08:00",
-  "date": "2026-12-30",
+  "updatedAt": "2026-12-31T14:30:43+08:00",
+  "date": "2026-12-31",
   "period": "daily",
   "source": "https://github.com/trending?since=daily",
   "repositories": [
     {
       "rank": 1,
+      "fullName": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "starsToday": 2574,
+      "totalStars": 33212,
+      "forks": 3526,
+      "url": "https://github.com/cursor/plugins"
+    },
+    {
+      "rank": 2,
       "fullName": "0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "starsToday": 2086,
-      "totalStars": 13660,
-      "forks": 1110,
+      "starsToday": 2326,
+      "totalStars": 15119,
+      "forks": 1211,
       "url": "https://github.com/0x0funky/agent-sprite-forge"
     },
     {
-      "rank": 2,
-      "fullName": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 2508,
-      "totalStars": 30833,
-      "forks": 5424,
-      "url": "https://github.com/BitterSecurity/Decepticon"
-    },
-    {
       "rank": 3,
-      "fullName": "Thysrael/Horizon",
-      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 1197,
-      "totalStars": 24102,
-      "forks": 3109,
-      "url": "https://github.com/Thysrael/Horizon"
-    },
-    {
-      "rank": 4,
-      "fullName": "thisnick/agent-wechat",
-      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "language": "Rust",
-      "languageColor": "#DEA584",
-      "starsToday": 1877,
-      "totalStars": 5451,
-      "forks": 2220,
-      "url": "https://github.com/thisnick/agent-wechat"
-    },
-    {
-      "rank": 5,
-      "fullName": "shinyobjectz/raea",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "language": "TypeScript",
-      "languageColor": "#3178C6",
-      "starsToday": 295,
-      "totalStars": 8238,
-      "forks": 618,
-      "url": "https://github.com/shinyobjectz/raea"
-    },
-    {
-      "rank": 6,
-      "fullName": "infiniflow/ragflow",
-      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "starsToday": 280,
-      "totalStars": 96841,
-      "forks": 11875,
-      "url": "https://github.com/infiniflow/ragflow"
-    },
-    {
-      "rank": 7,
-      "fullName": "Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 1676,
-      "totalStars": 130667,
-      "forks": 11721,
-      "url": "https://github.com/Panniantong/Agent-Reach"
-    },
-    {
-      "rank": 8,
       "fullName": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89E051",
-      "starsToday": 1134,
-      "totalStars": 361255,
-      "forks": 30566,
+      "starsToday": 1689,
+      "totalStars": 362738,
+      "forks": 30671,
       "url": "https://github.com/mattpocock/skills"
     },
     {
-      "rank": 9,
+      "rank": 4,
+      "fullName": "OpenBMB/VoxCPM",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "starsToday": 495,
+      "totalStars": 46919,
+      "forks": 5302,
+      "url": "https://github.com/OpenBMB/VoxCPM"
+    },
+    {
+      "rank": 5,
       "fullName": "pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#DEA584",
-      "starsToday": 561,
-      "totalStars": 133264,
-      "forks": 8164,
+      "starsToday": 1065,
+      "totalStars": 134252,
+      "forks": 8210,
       "url": "https://github.com/pbakaus/impeccable"
     },
     {
-      "rank": 10,
-      "fullName": "HeyPuter/everything",
-      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "rank": 6,
+      "fullName": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "starsToday": 2052,
+      "totalStars": 32443,
+      "forks": 5699,
+      "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+      "rank": 7,
+      "fullName": "infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "starsToday": 635,
+      "totalStars": 97351,
+      "forks": 11926,
+      "url": "https://github.com/infiniflow/ragflow"
+    },
+    {
+      "rank": 8,
+      "fullName": "thisnick/agent-wechat",
+      "description": "Paused. Updates: thisnick.me/updates",
+      "language": "HTML",
+      "languageColor": "#E34C26",
+      "starsToday": 1024,
+      "totalStars": 5812,
+      "forks": 2352,
+      "url": "https://github.com/thisnick/agent-wechat"
+    },
+    {
+      "rank": 9,
+      "fullName": "coreyhaines31/marketingskills",
+      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#F1E05A",
-      "starsToday": 692,
-      "totalStars": 18024,
-      "forks": 1724,
-      "url": "https://github.com/HeyPuter/everything"
+      "starsToday": 313,
+      "totalStars": 70128,
+      "forks": 10500,
+      "url": "https://github.com/coreyhaines31/marketingskills"
+    },
+    {
+      "rank": 10,
+      "fullName": "opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "starsToday": 403,
+      "totalStars": 89992,
+      "forks": 7243,
+      "url": "https://github.com/opendatalab/MinerU"
     }
   ],
   "languages": [
@@ -124,22 +124,28 @@
       "color": "#3572A5"
     },
     {
-      "name": "Rust",
-      "count": 2,
-      "share": 20,
-      "color": "#DEA584"
-    },
-    {
       "name": "Go",
       "count": 1,
       "share": 10,
       "color": "#00ADD8"
     },
     {
+      "name": "HTML",
+      "count": 1,
+      "share": 10,
+      "color": "#E34C26"
+    },
+    {
       "name": "JavaScript",
       "count": 1,
       "share": 10,
       "color": "#F1E05A"
+    },
+    {
+      "name": "Rust",
+      "count": 1,
+      "share": 10,
+      "color": "#DEA584"
     },
     {
       "name": "Shell",
@@ -160,28 +166,27 @@
       "count": 7,
       "repositories": [
         "0x0funky/agent-sprite-forge",
-        "BitterSecurity/Decepticon",
-        "thisnick/agent-wechat",
-        "infiniflow/ragflow"
+        "mattpocock/skills",
+        "pbakaus/impeccable",
+        "BitterSecurity/Decepticon"
       ]
     },
     {
       "name": "AI infrastructure",
-      "count": 6,
+      "count": 4,
       "repositories": [
-        "Thysrael/Horizon",
-        "thisnick/agent-wechat",
-        "shinyobjectz/raea",
-        "infiniflow/ragflow"
+        "pbakaus/impeccable",
+        "infiniflow/ragflow",
+        "coreyhaines31/marketingskills",
+        "opendatalab/MinerU"
       ]
     },
     {
       "name": "Developer tools",
-      "count": 3,
+      "count": 2,
       "repositories": [
-        "thisnick/agent-wechat",
-        "Panniantong/Agent-Reach",
-        "pbakaus/impeccable"
+        "pbakaus/impeccable",
+        "coreyhaines31/marketingskills"
       ]
     }
   ]
