@@ -1,119 +1,119 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T14:30:43+08:00",
-  "date": "2026-12-31",
+  "updatedAt": "2027-01-01T14:30:14+08:00",
+  "date": "2027-01-01",
   "period": "daily",
   "source": "https://github.com/trending?since=daily",
   "repositories": [
     {
       "rank": 1,
-      "fullName": "cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "language": "TypeScript",
-      "languageColor": "#3178C6",
-      "starsToday": 2574,
-      "totalStars": 33212,
-      "forks": 3526,
-      "url": "https://github.com/cursor/plugins"
-    },
-    {
-      "rank": 2,
       "fullName": "0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "starsToday": 2326,
-      "totalStars": 15119,
-      "forks": 1211,
+      "starsToday": 1260,
+      "totalStars": 16162,
+      "forks": 1311,
       "url": "https://github.com/0x0funky/agent-sprite-forge"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "fullName": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89E051",
-      "starsToday": 1689,
-      "totalStars": 362738,
-      "forks": 30671,
+      "starsToday": 1489,
+      "totalStars": 363813,
+      "forks": 30764,
       "url": "https://github.com/mattpocock/skills"
     },
     {
+      "rank": 3,
+      "fullName": "KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "starsToday": 207,
+      "totalStars": 56098,
+      "forks": 6623,
+      "url": "https://github.com/KeygraphHQ/shannon"
+    },
+    {
       "rank": 4,
-      "fullName": "OpenBMB/VoxCPM",
-      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 495,
-      "totalStars": 46919,
-      "forks": 5302,
-      "url": "https://github.com/OpenBMB/VoxCPM"
-    },
-    {
-      "rank": 5,
-      "fullName": "pbakaus/impeccable",
-      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "language": "Rust",
-      "languageColor": "#DEA584",
-      "starsToday": 1065,
-      "totalStars": 134252,
-      "forks": 8210,
-      "url": "https://github.com/pbakaus/impeccable"
-    },
-    {
-      "rank": 6,
-      "fullName": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "starsToday": 2052,
-      "totalStars": 32443,
-      "forks": 5699,
-      "url": "https://github.com/BitterSecurity/Decepticon"
-    },
-    {
-      "rank": 7,
-      "fullName": "infiniflow/ragflow",
-      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "starsToday": 635,
-      "totalStars": 97351,
-      "forks": 11926,
-      "url": "https://github.com/infiniflow/ragflow"
-    },
-    {
-      "rank": 8,
-      "fullName": "thisnick/agent-wechat",
-      "description": "Paused. Updates: thisnick.me/updates",
-      "language": "HTML",
-      "languageColor": "#E34C26",
-      "starsToday": 1024,
-      "totalStars": 5812,
-      "forks": 2352,
-      "url": "https://github.com/thisnick/agent-wechat"
-    },
-    {
-      "rank": 9,
-      "fullName": "coreyhaines31/marketingskills",
-      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-      "language": "JavaScript",
-      "languageColor": "#F1E05A",
-      "starsToday": 313,
-      "totalStars": 70128,
-      "forks": 10500,
-      "url": "https://github.com/coreyhaines31/marketingskills"
-    },
-    {
-      "rank": 10,
       "fullName": "opendatalab/MinerU",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "starsToday": 403,
-      "totalStars": 89992,
-      "forks": 7243,
+      "starsToday": 968,
+      "totalStars": 90742,
+      "forks": 7283,
       "url": "https://github.com/opendatalab/MinerU"
+    },
+    {
+      "rank": 5,
+      "fullName": "soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "starsToday": 152,
+      "totalStars": 43108,
+      "forks": 3585,
+      "url": "https://github.com/soxoj/maigret"
+    },
+    {
+      "rank": 6,
+      "fullName": "firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "starsToday": 1189,
+      "totalStars": 227562,
+      "forks": 11870,
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "rank": 7,
+      "fullName": "shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "starsToday": 318,
+      "totalStars": 9811,
+      "forks": 701,
+      "url": "https://github.com/shinyobjectz/raea"
+    },
+    {
+      "rank": 8,
+      "fullName": "hatchet-dev/hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "starsToday": 35,
+      "totalStars": 8839,
+      "forks": 603,
+      "url": "https://github.com/hatchet-dev/hatchet"
+    },
+    {
+      "rank": 9,
+      "fullName": "bytedance/deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "starsToday": 376,
+      "totalStars": 88402,
+      "forks": 12665,
+      "url": "https://github.com/bytedance/deer-flow"
+    },
+    {
+      "rank": 10,
+      "fullName": "physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "language": "Rust",
+      "languageColor": "#DEA584",
+      "starsToday": 1774,
+      "totalStars": 8069,
+      "forks": 566,
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
     }
   ],
   "languages": [
@@ -124,22 +124,16 @@
       "color": "#3572A5"
     },
     {
+      "name": "TypeScript",
+      "count": 3,
+      "share": 30,
+      "color": "#3178C6"
+    },
+    {
       "name": "Go",
       "count": 1,
       "share": 10,
       "color": "#00ADD8"
-    },
-    {
-      "name": "HTML",
-      "count": 1,
-      "share": 10,
-      "color": "#E34C26"
-    },
-    {
-      "name": "JavaScript",
-      "count": 1,
-      "share": 10,
-      "color": "#F1E05A"
     },
     {
       "name": "Rust",
@@ -152,41 +146,34 @@
       "count": 1,
       "share": 10,
       "color": "#89E051"
-    },
-    {
-      "name": "TypeScript",
-      "count": 1,
-      "share": 10,
-      "color": "#3178C6"
     }
   ],
   "themes": [
     {
-      "name": "Agent systems",
-      "count": 7,
-      "repositories": [
-        "0x0funky/agent-sprite-forge",
-        "mattpocock/skills",
-        "pbakaus/impeccable",
-        "BitterSecurity/Decepticon"
-      ]
-    },
-    {
       "name": "AI infrastructure",
       "count": 4,
       "repositories": [
-        "pbakaus/impeccable",
-        "infiniflow/ragflow",
-        "coreyhaines31/marketingskills",
-        "opendatalab/MinerU"
+        "KeygraphHQ/shannon",
+        "opendatalab/MinerU",
+        "shinyobjectz/raea",
+        "hatchet-dev/hatchet"
+      ]
+    },
+    {
+      "name": "Agent systems",
+      "count": 4,
+      "repositories": [
+        "0x0funky/agent-sprite-forge",
+        "mattpocock/skills",
+        "firecrawl/firecrawl",
+        "hatchet-dev/hatchet"
       ]
     },
     {
       "name": "Developer tools",
-      "count": 2,
+      "count": 1,
       "repositories": [
-        "pbakaus/impeccable",
-        "coreyhaines31/marketingskills"
+        "KeygraphHQ/shannon"
       ]
     }
   ]
