@@ -1,123 +1,127 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-31T11:30:47+08:00",
-  "date": "2026-12-31",
+  "updatedAt": "2027-01-02T11:31:36+08:00",
+  "date": "2027-01-02",
   "sections": [
     {
       "name": "Hacker News",
       "source": "https://news.ycombinator.com/news",
       "items": [
         {
-          "title": "Ladybird is now available for Windows",
-          "summary": "Alpha builds of Ladybird are now available for Windows, alongside macOS and Linux.",
-          "titleZh": "Ladybird 现已支持 Windows",
-          "summaryZh": "Ladybird 的 Alpha 版本现已支持 Windows，同时也支持 macOS 和 Linux。",
-          "url": "https://ladybird.org/posts/windows-alpha/",
+          "title": "Ask HN: What career will you switch to when AI replaces developers?",
+          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: What career will you switch to when AI replaces developers? 435 points by DGAP 14 hours ago | past | favorite | 925 comments Last time I posted…",
+          "titleZh": "Ask HN：AI 取代开发者后，你会转行做什么？",
+          "summaryZh": "Hacker News 上的提问：AI 取代开发者后，你会转行做什么？目前有 435 分、925 条评论；发帖者 DGAP，发布于 14 小时前。",
+          "url": "https://news.ycombinator.com/item?id=51146328",
           "source": "Hacker News",
-          "score": 4.65,
+          "score": 7.09,
           "reasons": [
-            "HN分数973",
-            "讨论量465"
+            "AI",
+            "HN分数436",
+            "讨论量926"
           ],
-          "published": "2026-12-30T16:50:14+00:00"
+          "published": "2027-01-01T13:04:49+00:00"
         },
         {
-          "title": "How LLMs work, an intuitive and visual guide",
-          "summary": "How would you write a program that completes “The capital of France is”? Try sampling one token at a time.",
-          "titleZh": "大型语言模型如何运作：直观的可视化指南",
-          "summaryZh": "如果要编写一个能续写“法国首都是……”的程序，你会怎么做？试试一次采样一个词元。",
-          "url": "https://www.jonathanlhuang.com/llms/",
+          "title": "Ask HN: What tools are you using to avoid AI lock in?",
+          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Ask HN: What tools are you using to avoid AI lock in? 342 points by newswangerd 5 hours ago | past | favorite | 320 comments If 2026 has taught us anyt…",
+          "titleZh": "Ask HN：你在用哪些工具避免被 AI 锁定？",
+          "summaryZh": "Hacker News 上的提问：你在用哪些工具避免被 AI 锁定？目前有 342 分、320 条评论；发帖者 newswangerd，发布于 5 小时前。",
+          "url": "https://news.ycombinator.com/item?id=51147014",
           "source": "Hacker News",
-          "score": 4.4,
+          "score": 6.85,
           "reasons": [
-            "HN分数800",
-            "讨论量173"
+            "AI",
+            "HN分数344",
+            "讨论量320"
           ],
-          "published": "2026-12-30T16:38:29+00:00"
+          "published": "2027-01-01T14:12:19+00:00"
         },
         {
-          "title": "NIST – Cryptographic Algorithm Transitions",
-          "summary": "Last Updated: December 30, 2026 NIST approves cryptographic algorithms, key sizes and other parameters for specific uses, and sets the dates when an approval ends. This page gives the current status of each algorithm and…",
-          "titleZh": "NIST——密码算法迁移",
-          "summaryZh": "最后更新：2026 年 12 月 30 日。NIST 会批准特定用途的密码算法、密钥长度及其他参数，并设定批准失效日期。本页列出了各算法的当前状态以及……",
-          "url": "https://csrc.nist.gov/projects/crypto-transitions",
+          "title": "The frustrations of Show HN in the AI age",
+          "summary": "This page shows its posts and profile with JavaScript. Without it, the posts are in the feed /feed.json , which any feed reader can follow, and the profile is in about.md , contact.vcf and following.opml .",
+          "titleZh": "AI 时代 Show HN 的种种挫折",
+          "summaryZh": "此页面通过 JavaScript 展示帖子和个人资料。若未启用 JavaScript，帖子可在 feed.json 中查看，任何订阅阅读器都能跟踪；个人资料则可在 about.md、contact.vcf 和 following.opml 中查看。",
+          "url": "https://timjansen.id/p/feed/post/21",
           "source": "Hacker News",
-          "score": 4.4,
+          "score": 6.77,
           "reasons": [
-            "HN分数357",
-            "讨论量200"
+            "AI",
+            "HN分数314",
+            "讨论量195"
           ],
-          "published": "2026-12-30T22:47:32+00:00"
+          "published": "2027-01-01T15:42:20+00:00"
         },
         {
-          "title": "Down the USB-C rabbit hole",
-          "summary": "Down the USB-C Rabbit Hole Published: 2026-12-27 Updated: 2026-12-31 - Someone actually reads my blog and shared this post on HN. Apparently I'm not the only one who's been burned by USB-C, and the comments go deeper tha…",
-          "titleZh": "深入 USB-C 的复杂世界",
-          "summaryZh": "深入 USB-C 的复杂世界。发布于：2026-12-27；更新于：2026-12-31。有人真的在看我的博客，还把这篇文章分享到了 HN。看来被 USB-C 坑过的不止我一个，评论区还探讨得更深入……",
-          "url": "https://chuck.is/usb-c/",
+          "title": "Detecting speech without AI in just 18 KiB of C",
+          "summary": "Abstract page for arXiv paper 2612.49265: code-vad: Explainable Pure-Code Streaming Voice Activity Detection in 18 KiB of C99",
+          "titleZh": "仅用 18 KiB 的 C 代码检测语音，无需 AI",
+          "summaryZh": "arXiv 论文 2612.49265 的摘要页：code-vad——一种仅用 18 KiB C99 代码实现、可解释的纯代码流式语音活动检测方法。",
+          "url": "https://arxiv.org/abs/2612.49265",
           "source": "Hacker News",
-          "score": 4.25,
+          "score": 6.38,
           "reasons": [
-            "HN分数340",
-            "讨论量213"
+            "AI",
+            "HN分数162",
+            "讨论量31"
           ],
-          "published": "2026-12-30T17:21:28+00:00"
+          "published": "2027-01-01T20:54:03+00:00"
         },
         {
-          "title": "RSS is the modern web at a more sensible pace",
-          "summary": "I’m coming around to the idea that all social networks are bad. I think this is partly due to the sheer vastness of them. I don’t think human beings are really designed for a town square the size of the entire human race…",
-          "titleZh": "RSS 让现代网络以更合理的节奏运转",
-          "summaryZh": "我渐渐认同所有社交网络都不太好这个观点，部分原因是它们规模实在太庞大。我觉得人类并不适合生活在一个大到容纳全人类的公共广场上……",
-          "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+          "title": "What if the bottleneck is software demand, not supply?",
+          "summary": "Happy 2027, by the way. App store data shows a very interesting experiment's underway. We'd been arguing for decades that software development - expensive and uncertain and slow as it has been - suffered from a supply-si…",
+          "titleZh": "如果瓶颈在于软件需求，而非供给呢？",
+          "summaryZh": "顺便祝大家 2027 年快乐。应用商店数据显示，一项很有意思的实验正在进行。几十年来，我们一直在争论：软件开发既昂贵、不确定又缓慢，是否一直受供给侧限制……",
+          "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
           "source": "Hacker News",
-          "score": 4.24,
+          "score": 4.46,
           "reasons": [
-            "HN分数345",
-            "讨论量133"
+            "HN分数507",
+            "讨论量468"
           ],
-          "published": "2026-12-30T20:12:23+00:00"
+          "published": "2027-01-01T15:43:02+00:00"
         },
         {
-          "title": "Shrooms.md – recreational drugs for your agent",
-          "summary": "LOG IN, TURN ON, FREAK OUT. Contribute to xraymemory/shrooms.md development by creating an account on GitHub.",
-          "titleZh": "Shrooms.md——供智能体使用的娱乐性药物",
-          "summaryZh": "登录、启动、嗨起来。注册 GitHub 账号，为 xraymemory/shrooms.md 项目贡献代码。",
-          "url": "https://github.com/xraymemory/shrooms.md",
+          "title": "TRELLIS.3",
+          "summary": "TRELLIS.3: A Unified, VAE-Free 3D Generation Model for the Agent Era.",
+          "titleZh": "TRELLIS.3",
+          "summaryZh": "TRELLIS.3：面向智能体时代的统一、无 VAE 三维生成模型。",
+          "url": "https://microsoft.github.io/TRELLIS.3/",
           "source": "Hacker News",
-          "score": 4.2,
+          "score": 4.45,
           "reasons": [
-            "HN分数432",
-            "讨论量136"
+            "HN分数717",
+            "讨论量239"
           ],
-          "published": "2026-12-30T16:34:35+00:00"
+          "published": "2027-01-01T17:06:58+00:00"
         },
         {
-          "title": "Vegetables are now half as nutritious than 60 years ago",
-          "summary": "Fewer than a third of wheat varieties used in bread released since the 1960s meet the recommended zinc target, due to poor soil quality",
-          "titleZh": "如今蔬菜的营养价值只有 60 年前的一半",
-          "summaryZh": "自 20 世纪 60 年代以来推出的面包用小麦品种中，不到三分之一达到推荐的锌含量目标，原因是土壤质量不佳。",
-          "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+          "title": "localhost has automatic subdomains",
+          "summary": "Something I only found out recently: localhost has automatic subdomains that all resolve to 127.0.0.1 . For example, anything.localhost , or you can even go deeper and have many.nested.subdomains.localhost .",
+          "titleZh": "localhost 自动支持子域名",
+          "summaryZh": "我最近才发现，localhost 自动支持子域名，而且这些域名都会解析到 127.0.0.1。例如 anything.localhost；还可以继续嵌套，使用 many.nested.subdomains.localhost。",
+          "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
           "source": "Hacker News",
-          "score": 3.92,
+          "score": 4.36,
           "reasons": [
-            "HN分数196",
-            "讨论量90"
+            "HN分数911",
+            "讨论量202"
           ],
-          "published": "2026-12-30T16:38:42+00:00"
+          "published": "2027-01-01T12:46:10+00:00"
         },
         {
-          "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-          "summary": "Comments",
-          "titleZh": "Anthropic 用 Glistening Summit 取代了间谍软件 Umber Finch",
-          "summaryZh": "评论",
-          "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+          "title": "Tell HN: Travis CI shutting down by July 2027",
+          "summary": "Hacker News new | past | comments | ask | show | jobs | submit login Tell HN: Travis CI shutting down by July 2027 349 points by smsm42 8 hours ago | past | favorite | 92 comments I've been using Travis CI for a while no…",
+          "titleZh": "Tell HN：Travis CI 将于 2027 年 7 月关闭",
+          "summaryZh": "Hacker News 上的消息：Travis CI 将于 2027 年 7 月关闭。帖子目前有 349 分、92 条评论；发帖者 smsm42，发布于 8 小时前。发帖者表示自己使用 Travis CI 已有一段时间……",
+          "url": "https://news.ycombinator.com/item?id=51150413",
           "source": "Hacker News",
-          "score": 3.84,
+          "score": 4.13,
           "reasons": [
-            "HN分数139",
-            "讨论量27"
+            "HN分数349",
+            "讨论量92"
           ],
-          "published": "2026-12-31T01:14:32+00:00"
+          "published": "2027-01-01T18:48:35+00:00"
         }
       ]
     },
@@ -126,104 +130,106 @@
       "source": "https://techcrunch.com/",
       "items": [
         {
+          "title": "How to regain control of your feed if you’re sticking with social media",
+          "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+          "titleZh": "如果你还在用社交媒体，如何重新掌控信息流",
+          "summaryZh": "说起来容易，真正戒掉社交媒体却没那么简单。如果你厌倦了信息流，又还不想彻底放弃社交媒体，可以采取一些措施，重新掌控信息流，让它再次为你所用。",
+          "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+          "source": "TechCrunch",
+          "score": 4.34,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2027-01-01T18:00:00+00:00"
+        },
+        {
+          "title": "The government squeezes in one more startup stake before 2027",
+          "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+          "titleZh": "政府赶在 2027 年前再入股一家初创公司",
+          "summaryZh": "美国联邦航空管理局（FAA）已向这家 AI 初创公司付费，请其协助理顺空中交通；如今，FAA 还有机会持有该公司最高 10% 的股份。",
+          "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+          "source": "TechCrunch",
+          "score": 3.85,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2027-01-01T00:27:13+00:00"
+        },
+        {
+          "title": "AI is coming up with math that even experts find strange",
+          "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+          "titleZh": "AI 正在提出连专家都觉得奇怪的数学",
+          "summaryZh": "AI 现在或许正在提出自己的想法，其中包括一种奇怪的新数学。",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "source": "TechCrunch",
+          "score": 3.71,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-31T19:27:58+00:00"
+        },
+        {
+          "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+          "titleZh": "AI 墓地：未能成功的项目与初创公司持续更新名单",
+          "summaryZh": "从苹果屡次延期的 Siri AI，到 OpenAI 混乱的“超级应用”发布，本文盘点了已经关停或未达预期的 AI 项目。",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "source": "TechCrunch",
+          "score": 3.68,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-31T18:30:00+00:00"
+        },
+        {
+          "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+          "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+          "titleZh": "新一波聚变能源初创公司承诺以更低成本、更快速度实现目标",
+          "summaryZh": "AI 有望助力新一波聚变能源初创公司快速推进计划，建成商业发电厂。",
+          "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+          "source": "TechCrunch",
+          "score": 3.62,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-31T16:10:00+00:00"
+        },
+        {
+          "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+          "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+          "titleZh": "2026 年诞生了近 190 家新独角兽，名单如下",
+          "summaryZh": "2026 年，AI 引发投资热潮，每个月都有更多初创公司跻身独角兽行列。以下是今年新晋独角兽初创公司的完整名单。",
+          "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+          "source": "TechCrunch",
+          "score": 3.61,
+          "reasons": [
+            "AI"
+          ],
+          "published": "2026-12-31T16:00:00+00:00"
+        },
+        {
           "title": "The worst hacks, breaches, and cyberattacks of 2026",
           "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
           "titleZh": "2026 年最严重的黑客攻击、数据泄露和网络攻击",
           "summaryZh": "从规模庞大的 DOGE 数据泄露、关键基础设施遭入侵，到联邦机构被黑，这些是 2026 年破坏性最大的安全事件和数据泄露事件。",
           "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
           "source": "TechCrunch",
-          "score": 4.31,
+          "score": 2.98,
           "reasons": [
             "AI"
           ],
           "published": "2026-12-30T17:05:00+00:00"
         },
         {
-          "title": "How to get the AI pop-ups in your Google Docs to go away",
-          "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-          "titleZh": "如何关闭 Google Docs 中弹出的 AI 提示",
-          "summaryZh": "按以下方法操作，即可让那些烦人的“使用 Gemini 撰写”弹窗不再出现。",
-          "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+          "title": "SPACs are back, and robot makers are lining up to use them",
+          "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+          "titleZh": "SPAC 重回热潮，机器人制造商排队准备借此上市",
+          "summaryZh": "2026 年，与特殊目的收购公司（SPAC）合并曾是企业进入公开市场的热门途径。",
+          "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
           "source": "TechCrunch",
-          "score": 4.26,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-30T15:27:00+00:00"
-        },
-        {
-          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a differe…",
-          "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-          "titleZh": "Meta 一直在讲述 AI 的乐观故事，但私下里，其首席 AI 官描绘了另一番景象……",
-          "summaryZh": "如果你觉得现在还有什么是私密的，不妨问问 Alexandr Wang 今天过得怎么样。",
-          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-          "source": "TechCrunch",
-          "score": 3.84,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-30T00:02:26+00:00"
-        },
-        {
-          "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-          "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-          "titleZh": "我们深挖、追问、发布：2026 年最喜欢的独家报道",
-          "summaryZh": "以下是我们最喜欢的一些报道，涉及网络安全与国防、AI、电动汽车和自动驾驶汽车、风险投资以及气候科技。",
-          "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-          "source": "TechCrunch",
-          "score": 3.82,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-29T23:23:56+00:00"
-        },
-        {
-          "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-          "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-          "titleZh": "小鹏汽车 CEO 称，人形机器人业务的盈利能力可能超过汽车业务",
-          "summaryZh": "小鹏汽车创始人兼 CEO 何小鹏告诉 TechCrunch，他预计三到四年内，公司的人形机器人业务将比汽车业务带来更多利润。",
-          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-          "source": "TechCrunch",
-          "score": 3.73,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-29T20:15:00+00:00"
-        },
-        {
-          "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-          "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-          "titleZh": "Nvidia 自 2023 年以来押注的最大创业公司：从 AI 实验室到机器人",
-          "summaryZh": "过去几年，Nvidia 利用不断增长的财富投资了 100 多家 AI 初创公司。以下是这家半导体巨头规模最大的投资。",
-          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-          "source": "TechCrunch",
-          "score": 3.62,
-          "reasons": [
-            "AI"
-          ],
-          "published": "2026-12-29T16:05:00+00:00"
-        },
-        {
-          "title": "Is Kalshi stacked against the little guy?",
-          "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
-          "titleZh": "Kalshi 是否对小玩家不利？",
-          "summaryZh": "Kalshi 声称人人都有公平的机会，但《华尔街日报》的一项调查显示，一些参与者拥有明显优势。",
-          "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
-          "source": "TechCrunch",
-          "score": 1.76,
+          "score": 1.71,
           "reasons": [],
-          "published": "2026-12-30T18:49:46+00:00"
-        },
-        {
-          "title": "Geothermal promises to start reshaping the grid in 2027",
-          "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
-          "titleZh": "地热能有望从 2027 年起开始重塑电网",
-          "summaryZh": "地热发电在过去一年取得重大进展，为 2027 年的快速发展奠定了基础。",
-          "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
-          "source": "TechCrunch",
-          "score": 1.7,
-          "reasons": [],
-          "published": "2026-12-30T16:45:00+00:00"
+          "published": "2027-01-01T17:00:00+00:00"
         }
       ]
     }
@@ -231,7 +237,7 @@
   "jobs": {
     "hn": {
       "id": "0d56c417b34c",
-      "lastRunAt": "2026-12-31T11:01:19.480183+08:00"
+      "lastRunAt": "2027-01-02T11:02:26.064020+08:00"
     }
   }
 }
